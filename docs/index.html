@@ -2,8 +2,8 @@
 <html lang="zh-Hant-MO"><head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="theme-color" content="#080f1e"><meta name="description" content="澳門非高等教育學校的公開招標及詢價，按學校、採購內容、發佈日期及截標狀態查閱。">
-<title>澳門學校招標一覽</title><link rel="icon" href="./mark.svg"><link rel="stylesheet" href="./style.css?v=2">
-<script defer src="./data.js?v=2"></script><script defer src="./app.js?v=2"></script></head>
+<title>澳門學校招標一覽</title><link rel="icon" href="./mark.svg"><link rel="stylesheet" href="./style.css?v=f219c647f">
+<script defer src="./data.js?v=f219c647f"></script><script defer src="./app.js?v=f219c647f"></script></head>
 <body>
 <a class="skip" href="#main">跳至內容</a>
 <header><button class="menu" data-action="menu" aria-label="開關選單" aria-expanded="false" data-icon="menu"></button>
@@ -31,12 +31,12 @@
 <div class="analytics">
 <div class="control"><div class="seg" id="metric"><button data-metric="items" class="on">項目數</button><button data-metric="schools">學校數</button></div>
 <div class="seg" id="period"><button data-range="7">7 天</button><button data-range="30">30 天</button><button data-range="90">90 天</button><button data-range="0" class="on">全部</button></div><span id="range"></span></div>
-<div class="plots"><section><h2>招標發佈趨勢</h2><div id="line"></div></section><section><h2>招標內容分佈</h2><div id="distribution"></div></section></div>
+<div class="plots"><section><h2>招標趨勢</h2><div id="line"></div></section><section><h2>招標內容分佈</h2><div id="distribution"></div></section></div>
 </div>
 </section>
 <section class="listing" id="listing"><div class="headline"><div><h1 id="title">招標公告</h1><p id="desc"></p></div><button class="export" data-action="csv"><i data-icon="down"></i>匯出 CSV</button></div>
 <div id="tools" class="tools"><label class="search"><i data-icon="search"></i><input type="search" id="search" autocomplete="off" aria-label="搜尋" placeholder="搜尋學校或項目"></label><select id="filter" aria-label="類別"></select><select id="method" aria-label="採購方式"></select><select id="stage" aria-label="狀態"></select><select id="month" aria-label="發佈月份"></select><select id="sort" aria-label="排序"></select></div>
-<div class="summary"><strong id="result" aria-live="polite"></strong><button data-action="reset" id="reset">清除篩選</button><span id="updated"></span></div>
+<div class="summary"><strong id="result" aria-live="polite"></strong><button data-action="reset" id="reset">清除篩選</button><label id="dateLabel"><input type="checkbox" id="dateKnown">只看已知發佈日</label><span id="sinceLabel" hidden></span><span id="updated"></span></div>
 <div id="list"></div><div id="pages"></div></section>
 <footer><span>非官方整理 · 項目詳情及最新更正以校方原文為準</span><a href="https://appl.dsedj.gov.mo/eduenquiry/edu/eduweb/schinf/schlistmain.jsp" target="_blank" rel="noopener noreferrer">教青局學校資料查詢 ↗</a></footer>
 <noscript>請啟用 JavaScript 查閱學校和公告。</noscript>
