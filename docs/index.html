@@ -1,35 +1,44 @@
 <!doctype html>
-<html lang="zh-Hant-MO">
-<head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="theme-color" content="#075748">
-<title>澳門學校招標一覽</title>
-<meta name="description" content="逐校查閱澳門非高等教育學校的公開招標、書面詢價和原始公告。">
-<link rel="icon" href="./mark.svg" type="image/svg+xml">
-<link rel="stylesheet" href="./style.css">
-<script defer src="./data.js"></script>
-<script defer src="./app.js"></script>
-</head>
+<html lang="zh-Hant-MO"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#080f1e"><meta name="description" content="澳門非高等教育學校的公開招標及詢價，按學校、採購內容、發佈日期及截標狀態查閱。">
+<title>澳門學校招標一覽</title><link rel="icon" href="./mark.svg"><link rel="stylesheet" href="./style.css?v=2">
+<script defer src="./data.js?v=2"></script><script defer src="./app.js?v=2"></script></head>
 <body>
 <a class="skip" href="#main">跳至內容</a>
-<header><div class="wrap bar">
-<a class="brand" href="./"><img src="./mark.svg" width="37" height="37" alt="">澳門學校招標</a>
-<nav aria-label="主選單"><a href="#schools" data-tab="schools">學校名錄</a><a href="#notices" data-tab="notices">招標公告</a></nav>
-<button type="button" id="about" class="help"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><path d="M12 11v5m0-9v.3"/></svg><span>資料說明</span></button>
-</div></header>
-<main id="main">
-<section class="hero"><div class="wrap heading"><img alt="" src="./macau.svg" class="art"><div class="intro">
-<div class="kicker"><i></i> 2026 / 2027 學年</div>
-<h1 id="title">學校名錄</h1><p id="summary"></p>
-</div></div></section>
-<div class="wrap content">
-<div class="tools"><label class="search"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="10" cy="10" r="7"/><path d="m15 15 6 6"/></svg><input id="search" type="search" aria-label="搜尋學校" placeholder="搜尋學校名稱、編號或地址…" autocomplete="off"></label><select id="filter" aria-label="篩選學校"><option value="">全部學校</option><option value="url">已列網址</option><option value="missing">未列網址</option></select></div>
-<div class="line"><h2 id="result" aria-live="polite"></h2><span id="updated"></span></div>
-<div id="list"></div>
-<noscript>請啟用 JavaScript 以瀏覽學校名錄。</noscript>
+<header><button class="menu" data-action="menu" aria-label="開關選單" aria-expanded="false" data-icon="menu"></button>
+<a href="#home" class="brand"><img width="36" height="36" alt="" src="./mark.svg">澳門學校招標</a>
+<nav><a href="#home">概覽</a><a href="#notices">招標公告</a><a href="#schools">學校名錄</a></nav>
+<div class="topright"><span class="status" id="topstatus"></span><button data-action="theme" id="theme" aria-label="切換顏色主題" data-icon="sun"></button><button data-action="help" class="info" aria-label="資料說明"><i data-icon="info"></i><b>資料說明</b></button></div></header>
+<div id="shade"></div>
+<aside id="rail" aria-label="側欄選單"><div class="sidemenu">
+<a href="#home"><i data-icon="dash"></i>數據看板</a>
+<div class="mini">查閱公告</div>
+<a href="#notices"><i data-icon="doc"></i>全部招標</a>
+<a href="#open"><i data-icon="clock"></i>尚未截止<span id="openN"></span></a>
+<a href="#saved"><i data-icon="save"></i>我的收藏</a>
+<div class="mini">學校資料</div>
+<a href="#schools"><i data-icon="school"></i>學校名錄</a>
+<a href="#sources"><i data-icon="globe"></i>核對進度</a>
+<div class="mini">工具</div>
+<button data-action="csv"><i data-icon="down"></i>匯出清單</button>
+<button data-action="help"><i data-icon="info"></i>資料說明</button></div>
+<div class="sidebottom"><button data-action="menu" aria-label="收起側欄"><i data-icon="menu"></i>收起側欄</button><div class="dirnote">澳門時間 · UTC+8<small id="synced"></small></div></div></aside>
+<main id="main" tabindex="-1">
+<section id="overview">
+<div class="hero"><div><div class="eyebrow">MACAO &nbsp; / &nbsp; SCHOOL TENDERS</div><h1>澳門學校招標一覽</h1><p id="scope"></p><a href="#open" class="cta"><i data-icon="arrow"></i>查看未截止項目</a></div><div class="year">2026<br>08 — 12</div></div>
+<div class="cards" id="cards"></div>
+<div class="analytics">
+<div class="control"><div class="seg" id="metric"><button data-metric="items" class="on">項目數</button><button data-metric="schools">學校數</button></div>
+<div class="seg" id="period"><button data-range="7">7 天</button><button data-range="30">30 天</button><button data-range="90">90 天</button><button data-range="0" class="on">全部</button></div><span id="range"></span></div>
+<div class="plots"><section><h2>招標發佈趨勢</h2><div id="line"></div></section><section><h2>招標內容分佈</h2><div id="distribution"></div></section></div>
 </div>
+</section>
+<section class="listing" id="listing"><div class="headline"><div><h1 id="title">招標公告</h1><p id="desc"></p></div><button class="export" data-action="csv"><i data-icon="down"></i>匯出 CSV</button></div>
+<div id="tools" class="tools"><label class="search"><i data-icon="search"></i><input type="search" id="search" autocomplete="off" aria-label="搜尋" placeholder="搜尋學校或項目"></label><select id="filter" aria-label="類別"></select><select id="method" aria-label="採購方式"></select><select id="stage" aria-label="狀態"></select><select id="month" aria-label="發佈月份"></select><select id="sort" aria-label="排序"></select></div>
+<div class="summary"><strong id="result" aria-live="polite"></strong><button data-action="reset" id="reset">清除篩選</button><span id="updated"></span></div>
+<div id="list"></div><div id="pages"></div></section>
+<footer><span>非官方整理 · 項目詳情及最新更正以校方原文為準</span><a href="https://appl.dsedj.gov.mo/eduenquiry/edu/eduweb/schinf/schlistmain.jsp" target="_blank" rel="noopener noreferrer">教青局學校資料查詢 ↗</a></footer>
+<noscript>請啟用 JavaScript 查閱學校和公告。</noscript>
 </main>
-<footer><div class="wrap"><span>澳門學校招標一覽 · 非官方資訊整理</span><a href="https://appl.dsedj.gov.mo/eduenquiry/edu/eduweb/schinf/schlistmain.jsp" target="_blank" rel="noopener noreferrer">教青局學校資料查詢 ↗</a></div></footer>
-<dialog id="dialog"><form method="dialog"><button aria-label="關閉" class="close">×</button></form><div id="details"></div></dialog>
-</body></html>
+<dialog id="dialog"><form method="dialog"><button class="close" aria-label="關閉">×</button></form><div id="details"></div></dialog></body></html>
