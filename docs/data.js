@@ -1,5 +1,5 @@
 window.BOARD={
- "updated": "2026-12-23 21:10",
+ "updated": "2026-12-23 21:12",
  "start": "2026-08-01",
  "end": "2026-12-23",
  "final": false,
@@ -415,10 +415,11 @@ window.BOARD={
     "http://www.chongtak.edu.mo"
    ],
    "sources": [
-    "https://www.chongtak.edu.mo/list-64"
+    "https://www.chongtak.edu.mo/list-64",
+    "https://www.chongtak.edu.mo/list-64?&p=2"
    ],
-   "state": "partial",
-   "note": "校方 12 月 18 日圖書詢價頁面的附件僅見書單。"
+   "state": "checked",
+   "note": "已核對 2026/2027 學年兩頁公告。12 月圖書詢價的遞交要求見附件第 11 頁。"
   },
   {
    "id": "006",
@@ -878,9 +879,10 @@ window.BOARD={
    "method": "書面詢價",
    "category": "圖書教材",
    "published": "2026-12-18",
+   "deadline": "2026-12-30T17:00",
    "title": "閱讀推廣紙本圖書購置",
    "url": "https://www.chongtak.edu.mo/list-64/531",
-   "note": "校網標示的附件連結均指向同一份書單，未能核實截標時間。",
+   "note": "詢價期為 12 月 19 至 30 日。詳見附件第 11 頁第 13 點，須公司蓋章及授權代表簽名，可密封交校或以電郵報價。",
    "file": "https://www.chongtak.edu.mo/uploads/ueditor/file/20261218/1797581527844610.pdf"
   },
   {
@@ -1447,6 +1449,19 @@ window.BOARD={
    "url": "https://www.edsf.edu.mo/index.php?id=4251",
    "file": "https://www.edsf.edu.mo/data/upload/image/20261104/1793764243466225.xlsx",
    "label": "已公佈甄選結果"
+  },
+  {
+   "id": "ccece1ad7a7",
+   "school": "046",
+   "method": "公開招標",
+   "category": "資訊及人工智能",
+   "published": "2026-10-16",
+   "deadline": "2026-11-06T17:00",
+   "title": "資訊設備購置",
+   "url": "https://www.chongtak.edu.mo/list-64/502",
+   "note": "須帶同公章親臨漁翁街 90 號遞交。",
+   "file": "https://www.chongtak.edu.mo/uploads/ueditor/file/20261015/1792045086812213.pdf",
+   "label": "已公佈判給結果"
   },
   {
    "id": "f3499eb0b61",
@@ -2252,6 +2267,19 @@ window.BOARD={
    "title": "教師外訪及姐妹學校交流（附屬小學）",
    "url": "https://www.louhau.edu.mo/www/bidding/p/2026-2027%E5%AD%B8%E5%B9%B4%E6%95%99%E5%B8%AB%E5%A4%96%E8%A8%AA%E6%8B%9B%E6%A8%99%E6%A8%99%E6%9B%B8.pdf",
    "basis": "招標開始",
+   "label": "已公佈判給結果"
+  },
+  {
+   "id": "b7febd48019",
+   "school": "046",
+   "method": "書面詢價",
+   "category": "資訊及人工智能",
+   "published": "2026-08-07",
+   "deadline": "2026-08-17T16:00",
+   "title": "暑期資訊設備購置",
+   "url": "https://www.chongtak.edu.mo/list-64/492",
+   "note": "SC26-1190281。",
+   "file": "https://www.chongtak.edu.mo/uploads/ueditor/file/20260807/1786072727437374.pdf",
    "label": "已公佈判給結果"
   },
   {
