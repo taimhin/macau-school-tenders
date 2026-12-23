@@ -1,5 +1,5 @@
 window.BOARD={
- "updated": "2026-12-23 21:14",
+ "updated": "2026-12-23 21:24",
  "start": "2026-08-01",
  "end": "2026-12-23",
  "final": false,
@@ -571,7 +571,11 @@ window.BOARD={
    "urls": [
     "http://www.esp.edu.mo"
    ],
-   "state": "pending"
+   "sources": [
+    "https://www.esp.edu.mo/Pages/%E6%8B%9B%E6%A8%99%E5%85%AC%E5%91%8A.aspx"
+   ],
+   "state": "checked",
+   "note": "已核對招標公告及附件。數智體育設備首輪流標後重新招標。4 項未載發佈日，按校方原檔更新日標示。"
   },
   {
    "id": "074",
@@ -893,6 +897,45 @@ window.BOARD={
    "url": "https://www.chongtak.edu.mo/list-64/531",
    "note": "詢價期為 12 月 19 至 30 日。詳見附件第 11 頁第 13 點，須公司蓋章及授權代表簽名，可密封交校或以電郵報價。",
    "file": "https://www.chongtak.edu.mo/uploads/ueditor/file/20261218/1797581527844610.pdf"
+  },
+  {
+   "id": "5ed2aeb955e",
+   "school": "087",
+   "method": "公開招標",
+   "category": "交流及旅行",
+   "published": "2026-12-17",
+   "deadline": "2027-01-07T10:00",
+   "title": "中學江西文化及生活體驗六天團",
+   "url": "https://www.esp.edu.mo/Pages/%E6%8B%9B%E6%A8%99%E5%85%AC%E5%91%8A.aspx",
+   "note": "M26-0005920997。交至黑沙環斜路 12–14 號會計部，當日中午開標。",
+   "file": "https://www.esp.edu.mo/Documents/2026-2027%e6%8b%9b%e6%a8%99%e5%85%ac%e5%91%8a/%e5%8f%83%e8%a8%aa%e6%88%96%e5%ad%b8%e7%bf%92%e4%ba%a4%e6%b5%81%e6%b4%bb%e5%8b%95%e5%8f%8a%e6%95%b8%e6%99%ba%e9%ab%94%e8%82%b2%e8%a8%ad%e5%82%99%e5%85%ac%e9%96%8b%e6%8b%9b%e6%a8%99%e5%bb%a3%e5%91%8a.pdf",
+   "basis": "招標開始"
+  },
+  {
+   "id": "75dc5d95aab",
+   "school": "087",
+   "method": "公開招標",
+   "category": "交流及旅行",
+   "published": "2026-12-17",
+   "deadline": "2027-01-07T10:00",
+   "title": "中學杭州 AI 科普生態及高校參訪六天團",
+   "url": "https://www.esp.edu.mo/Pages/%E6%8B%9B%E6%A8%99%E5%85%AC%E5%91%8A.aspx",
+   "note": "M26-0005924454。與江西團及智慧體育設備同一公告，行程規格見校網 SP-2026/27004。",
+   "file": "https://www.esp.edu.mo/Documents/2026-2027%e6%8b%9b%e6%a8%99%e5%85%ac%e5%91%8a/%e5%8f%83%e8%a8%aa%e6%88%96%e5%ad%b8%e7%bf%92%e4%ba%a4%e6%b5%81%e6%b4%bb%e5%8b%95%e5%8f%8a%e6%95%b8%e6%99%ba%e9%ab%94%e8%82%b2%e8%a8%ad%e5%82%99%e5%85%ac%e9%96%8b%e6%8b%9b%e6%a8%99%e5%bb%a3%e5%91%8a.pdf",
+   "basis": "招標開始"
+  },
+  {
+   "id": "9451e4b1c88",
+   "school": "087",
+   "method": "公開招標",
+   "category": "體育用品",
+   "published": "2026-12-17",
+   "deadline": "2027-01-07T10:00",
+   "title": "智慧體育設備（重新招標）",
+   "url": "https://www.esp.edu.mo/Pages/%E6%8B%9B%E6%A8%99%E5%85%AC%E5%91%8A.aspx",
+   "note": "M26-0005934903。12 月 4 日截止的上一輪已流標。本輪交至黑沙環斜路 12–14 號會計部。",
+   "file": "https://www.esp.edu.mo/Documents/2026-2027%e6%8b%9b%e6%a8%99%e5%85%ac%e5%91%8a/%e5%8f%83%e8%a8%aa%e6%88%96%e5%ad%b8%e7%bf%92%e4%ba%a4%e6%b5%81%e6%b4%bb%e5%8b%95%e5%8f%8a%e6%95%b8%e6%99%ba%e9%ab%94%e8%82%b2%e8%a8%ad%e5%82%99%e5%85%ac%e9%96%8b%e6%8b%9b%e6%a8%99%e5%bb%a3%e5%91%8a.pdf",
+   "basis": "招標開始"
   },
   {
    "id": "2e96cb0d09d",
@@ -1272,6 +1315,21 @@ window.BOARD={
    "note": "校方邀請四間公司提交報價。"
   },
   {
+   "id": "d4a0c57812e",
+   "school": "087",
+   "method": "公開招標",
+   "category": "體育用品",
+   "published": "2026-11-12",
+   "deadline": "2026-12-04T10:00",
+   "title": "數智體育管理系統、AI 運動驛站及體測平台",
+   "url": "https://www.esp.edu.mo/Pages/%E6%8B%9B%E6%A8%99%E5%85%AC%E5%91%8A.aspx",
+   "note": "校方 12 月 16 日宣佈流標。日期取自校方檔案更新時間，未列正式發佈日。",
+   "file": "https://www.esp.edu.mo/Documents/2026-2027%e6%8b%9b%e6%a8%99%e5%85%ac%e5%91%8a/2026-2027%e6%95%b8%e6%99%ba%e9%ab%94%e8%82%b2%e8%a8%ad%e5%82%99%e6%8b%9b%e6%a8%99.pdf",
+   "closed": true,
+   "basis": "文件更新",
+   "label": "流標結果"
+  },
+  {
    "id": "87125cdb5a8",
    "school": "046",
    "method": "書面詢價",
@@ -1485,6 +1543,20 @@ window.BOARD={
    "label": "已公佈甄選結果"
   },
   {
+   "id": "d78323efe7c",
+   "school": "087",
+   "method": "招標",
+   "category": "交流及旅行",
+   "published": "2026-10-23",
+   "deadline": "2026-11-12T10:00",
+   "title": "順德、中山、雲南及重慶學習交流團",
+   "url": "https://www.esp.edu.mo/Pages/%E6%8B%9B%E6%A8%99%E5%85%AC%E5%91%8A.aspx",
+   "note": "校方已分別公佈四團中標結果。",
+   "file": "https://www.esp.edu.mo/Documents/2026-2027%e6%8b%9b%e6%a8%99%e5%85%ac%e5%91%8a/%e5%8f%83%e8%a8%aa%e6%88%96%e5%ad%b8%e7%bf%92%e4%ba%a4%e6%b5%81%e6%b4%bb%e5%8b%95%e6%8b%9b%e6%a8%99%e5%bb%a3%e5%91%8a.pdf",
+   "basis": "招標開始",
+   "label": "已公佈中標結果"
+  },
+  {
    "id": "ccece1ad7a7",
    "school": "046",
    "method": "公開招標",
@@ -1618,6 +1690,19 @@ window.BOARD={
    "url": "https://www.puiva.edu.mo/index.php/2024-02-26-03-42-09/2024-02-26-03-25-28/1861-2026-2029",
    "file": "https://www.puiva.edu.mo/attachments/article/1861/2026-2027%E5%AD%B8%E5%B9%B4%E5%B0%8F%E5%B9%BC%E9%83%A8%E9%96%B1%E8%AE%80%E6%8E%A8%E5%BB%A3-%E6%9B%B8%E9%9D%A2%E8%A9%A2%E5%83%B9.pdf",
    "label": "已公佈判給結果"
+  },
+  {
+   "id": "4b546a14034",
+   "school": "087",
+   "method": "書面詢價",
+   "category": "體育用品",
+   "published": "2026-10-09",
+   "deadline": "2026-10-19T12:00",
+   "title": "活力校園體育用品及設備",
+   "url": "https://www.esp.edu.mo/Pages/%E6%8B%9B%E6%A8%99%E5%85%AC%E5%91%8A.aspx",
+   "note": "可就全部或部分項目報價，報價有效期不少於 180 日。",
+   "file": "https://www.esp.edu.mo/Documents/2026-2027%e6%8b%9b%e6%a8%99%e5%85%ac%e5%91%8a/26-27%e8%b3%bc%e7%bd%ae%e9%ab%94%e8%82%b2%e7%94%a8%e5%93%81%e8%a8%ad%e5%82%99%e6%9b%b8%e9%9d%a2%e8%a9%a2%e5%83%b9%e6%a8%99%e6%9b%b8.pdf",
+   "basis": "詢價開始"
   },
   {
    "id": "d55d36246fa",
@@ -2099,6 +2184,48 @@ window.BOARD={
    "label": "已公佈招標結果"
   },
   {
+   "id": "0f53d4e08fc",
+   "school": "087",
+   "method": "公開招標",
+   "category": "資訊及人工智能",
+   "published": "2026-09-08",
+   "deadline": "2026-09-29T10:00",
+   "title": "資訊科技及科普設備（含 AI 教學平台、無人機及機械人）",
+   "url": "https://www.esp.edu.mo/Pages/%E6%8B%9B%E6%A8%99%E5%85%AC%E5%91%8A.aspx",
+   "note": "共九項，另含軟件授權、網絡維護、投影機、3D 打印機及編程開發板。校方未列正式發佈日。",
+   "file": "https://www.esp.edu.mo/Documents/2026-2027%e6%8b%9b%e6%a8%99%e5%85%ac%e5%91%8a/2026-2027%e8%b3%87%e8%a8%8a%e7%a7%91%e6%8a%80%e8%a8%ad%e5%82%99%e5%8f%8a%e7%a7%91%e6%99%ae%e8%a8%ad%e5%82%99%e6%8b%9b%e6%a8%99V1.pdf",
+   "basis": "文件更新",
+   "label": "已公佈中標結果"
+  },
+  {
+   "id": "144594a2275",
+   "school": "087",
+   "method": "招標",
+   "category": "交流及旅行",
+   "published": "2026-09-08",
+   "deadline": "2026-09-29T10:00",
+   "title": "高三畢業旅行北京五天文化學習團",
+   "url": "https://www.esp.edu.mo/Pages/%E6%8B%9B%E6%A8%99%E5%85%AC%E5%91%8A.aspx",
+   "note": "SP-2026/27002，截止時間見報價須知第 6.3 條。校方未列正式發佈日。",
+   "file": "https://www.esp.edu.mo/Documents/2026-2027%e6%8b%9b%e6%a8%99%e5%85%ac%e5%91%8a/%e5%8c%97%e4%ba%ac%e4%ba%94%e5%a4%a9%e6%96%87%e5%8c%96%e5%ad%b8%e7%bf%92%e5%9c%98%e5%a4%96%e5%87%ba%e4%ba%a4%e6%b5%81%e6%a8%99%e6%9b%b8.pdf",
+   "basis": "文件更新",
+   "label": "已公佈中標結果"
+  },
+  {
+   "id": "fda994ad65e",
+   "school": "087",
+   "method": "招標",
+   "category": "交流及旅行",
+   "published": "2026-09-08",
+   "deadline": "2026-09-28T10:00",
+   "title": "小學生訪四川姊妹學校五天交流團",
+   "url": "https://www.esp.edu.mo/Pages/%E6%8B%9B%E6%A8%99%E5%85%AC%E5%91%8A.aspx",
+   "note": "M26-0005925305。校方未列正式發佈日。",
+   "file": "https://www.esp.edu.mo/Documents/2026-2027%e6%8b%9b%e6%a8%99%e5%85%ac%e5%91%8a/%e5%b0%8f%e5%ad%b8%e7%94%9f%e8%a8%aa%e5%9b%9b%e5%b7%9d%e5%a7%8a%e5%a6%b9%e5%ad%b8%e6%a0%a1%e4%ba%94%e5%a4%a9%e4%ba%a4%e6%b5%81%e5%9c%98%e6%8b%9b%e6%a8%99%e5%bb%a3%e5%91%8a.pdf",
+   "basis": "文件更新",
+   "label": "已公佈中標結果"
+  },
+  {
    "id": "c29fb1dcc52",
    "school": "108",
    "method": "公開招標",
@@ -2170,6 +2297,20 @@ window.BOARD={
    "deadline": "2026-09-11T12:00",
    "title": "學校交通服務",
    "url": "https://ism.edu.mo/tendering/view/382"
+  },
+  {
+   "id": "72a693195a6",
+   "school": "087",
+   "method": "書面詢價",
+   "category": "圖書教材",
+   "published": "2026-09-07",
+   "deadline": "2026-09-18T17:00",
+   "title": "圖書館第一次圖書購置",
+   "url": "https://www.esp.edu.mo/Pages/%E6%8B%9B%E6%A8%99%E5%85%AC%E5%91%8A.aspx",
+   "note": "中文圖書 1,169 項及幼班圖書 21 項。",
+   "file": "https://www.esp.edu.mo/Documents/2026-2027%e6%8b%9b%e6%a8%99%e5%85%ac%e5%91%8a/2627%e7%ac%ac%e4%b8%80%e6%ac%a1%e5%9c%96%e6%9b%b8%e6%8b%9b%e6%a8%99.pdf",
+   "basis": "詢價開始",
+   "label": "已公佈中標結果"
   },
   {
    "id": "3f4129087d6",
@@ -2368,6 +2509,20 @@ window.BOARD={
    "note": "SC26-1190281。",
    "file": "https://www.chongtak.edu.mo/uploads/ueditor/file/20260807/1786072727437374.pdf",
    "label": "已公佈判給結果"
+  },
+  {
+   "id": "796447b1c85",
+   "school": "087",
+   "method": "公開招標",
+   "category": "校舍工程",
+   "published": "2026-08-05",
+   "deadline": "2026-08-14T10:00",
+   "title": "林家駿紀念大樓天台修葺工程",
+   "url": "https://www.esp.edu.mo/Pages/%E6%8B%9B%E6%A8%99%E5%85%AC%E5%91%8A.aspx",
+   "note": "校方其後宣佈流標，終止本次招標。",
+   "file": "https://www.esp.edu.mo/Documents/2025-2026%e6%8b%9b%e6%a8%99%e5%85%ac%e5%91%8a/202607/%e9%98%b2%e6%b0%b4%e5%b7%a5%e7%a8%8b%e6%8b%9b%e6%a8%99%e5%bb%a3%e5%91%8a.pdf",
+   "closed": true,
+   "label": "流標結果"
   },
   {
    "id": "941ae6e72b6",
