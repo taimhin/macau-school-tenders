@@ -1,5 +1,5 @@
 window.BOARD={
- "updated": "2026-12-23 21:50",
+ "updated": "2026-12-23 21:53",
  "start": "2026-08-01",
  "end": "2026-12-23",
  "final": false,
@@ -757,7 +757,12 @@ window.BOARD={
    "urls": [
     "http://www.lfpc.edu.mo"
    ],
-   "state": "pending"
+   "sources": [
+    "https://lfpc.edu.mo/middle_2026121401.html",
+    "https://lfpc.edu.mo/news202611191.html"
+   ],
+   "state": "partial",
+   "note": "已核對校網消息和報價須知。首頁只展示少量消息，9 月人工智能設備判給沒有另計。"
   },
   {
    "id": "182",
@@ -1443,6 +1448,19 @@ window.BOARD={
    "url": "https://www.choinong.edu.mo/bidlist.php",
    "note": "SC26-1191220，按招標文件第一條列作書面詢價，12 月 9 日公佈判給結果。",
    "file": "https://www.choinong.edu.mo/bids/26-27/2026-2027%E8%8F%9C%E8%BE%B2%E5%AD%90%E5%BC%9F%E5%AD%B8%E6%A0%A1(002%E6%A0%A1%E9%83%A8)%E5%AD%B8%E5%B9%B4%E5%AD%B8%E6%A0%A1%E7%99%BC%E5%B1%95%E8%A8%88%E5%8A%83%E9%96%B1%E8%AE%80%E6%8E%A8%E5%BB%A3%E5%9C%96%E6%9B%B8%E8%B3%BC%E7%BD%AE%E6%8B%9B%E6%A8%99%E6%96%87%E4%BB%B6.pdf",
+   "label": "已公佈判給結果"
+  },
+  {
+   "id": "c3cd3aac605",
+   "school": "022",
+   "method": "書面報價",
+   "category": "體育用品",
+   "published": "2026-11-19",
+   "deadline": "2026-12-03T16:00",
+   "title": "活力校園智慧體育一體機及管理系統",
+   "url": "https://lfpc.edu.mo/news202611191.html",
+   "note": "M26-0005916098。只接受紙本報價，須密封並蓋公司印章，交至蓮峰廟側校址。",
+   "file": "https://lfpc.edu.mo/files/2627BB/%E4%B8%80%E9%AB%94%E6%A9%9F%E6%9B%B8%E9%9D%A2%E5%A0%B1%E5%83%B9%E5%8F%8A%E9%9C%80%E7%9F%A5.pdf",
    "label": "已公佈判給結果"
   },
   {
