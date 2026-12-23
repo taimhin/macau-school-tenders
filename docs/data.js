@@ -1,5 +1,5 @@
 window.BOARD={
- "updated": "2026-12-23 21:44",
+ "updated": "2026-12-23 21:48",
  "start": "2026-08-01",
  "end": "2026-12-23",
  "final": false,
@@ -839,7 +839,11 @@ window.BOARD={
    "urls": [
     "http://www.dbyw.edu.mo/"
    ],
-   "state": "pending"
+   "sources": [
+    "https://www.dbyw.edu.mo/?page_id=40112&lang=zh"
+   ],
+   "state": "checked",
+   "note": "已按原始文件核對，8 月公佈的暑期判給結果沒有重複計算。"
   }
  ],
  "notices": [
@@ -1674,6 +1678,20 @@ window.BOARD={
    "note": "001-2627-037RICCI。",
    "file": "https://www.ricci.edu.mo/wp-content/uploads/2026/10/001-2627-037RICCI-%E5%88%A9%E7%91%AA%E7%AB%87%E4%B8%AD%E5%AD%B8_%E6%A0%A1%E8%88%8D%E4%BF%AE%E8%91%BA%E5%8F%8A%E8%A8%AD%E5%82%99%E8%B3%BC%E7%BD%AE-%E6%A0%A1%E8%88%8D%E4%BF%AE%E8%91%BA___%E5%85%AC%E5%91%8A.pdf",
    "label": "已公佈開標結果"
+  },
+  {
+   "id": "1972b7861d8",
+   "school": "110",
+   "method": "書面詢價",
+   "category": "圖書教材",
+   "published": "2026-10-27",
+   "deadline": "2026-11-17T16:00",
+   "title": "閱讀推廣圖書購置",
+   "url": "https://www.dbyw.edu.mo/?page_id=40112&lang=zh",
+   "note": "標書未列公告日，日期取自校方文件更新時間。交至校務處，11 月 20 日已公佈判給。",
+   "file": "https://www.dbyw.edu.mo/wp-content/uploads/2026/10/2026-2027%E5%AD%B8%E5%B9%B4-%E9%96%B1%E8%AE%80%E6%8E%A8%E5%BB%A3%E5%9C%96%E6%9B%B8%E8%B3%BC%E7%BD%AE%E6%9B%B8%E9%9D%A2%E8%A9%A2%E5%83%B9%E6%96%87%E4%BB%B6.pdf",
+   "basis": "文件更新",
+   "label": "已公佈判給結果"
   },
   {
    "id": "c5d0c968895",
@@ -2720,6 +2738,20 @@ window.BOARD={
    "url": "https://www.edsf.edu.mo/index.php?id=4181",
    "file": "https://www.edsf.edu.mo/data/upload/image/20260903/1788419508681776.pdf",
    "label": "已公佈甄選結果"
+  },
+  {
+   "id": "62be88f7732",
+   "school": "110",
+   "method": "書面詢價",
+   "category": "科普及教學設備",
+   "published": "2026-09-01",
+   "deadline": "2026-09-14T16:00",
+   "title": "綜合科學實驗室設備及用品（含大型雪櫃）",
+   "url": "https://www.dbyw.edu.mo/?page_id=40112&lang=zh",
+   "note": "M26-0005922912。校網連結標為公開招標，原件第二條列明書面詢價，9 月 17 日公佈判給。",
+   "file": "https://www.dbyw.edu.mo/wp-content/uploads/2026/09/2026-2027-M26-0005922912%E7%B6%9C%E5%90%88%E7%A7%91%E5%AD%B8%E5%AF%A6%E9%A9%97%E5%AE%A4%E5%AF%A6%E9%A9%97%E5%AE%A4%E8%A8%AD%E5%82%99%E5%8F%8A%E7%94%A8%E5%93%81%E5%85%AC%E9%96%8B%E6%8B%9B%E6%A8%99%E6%96%87%E4%BB%B6.pdf",
+   "basis": "收標開始",
+   "label": "已公佈判給結果"
   },
   {
    "id": "abb67432dd6",
