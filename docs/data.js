@@ -1,5 +1,5 @@
 window.BOARD={
- "updated": "2026-12-23 21:30",
+ "updated": "2026-12-23 21:36",
  "start": "2026-08-01",
  "end": "2026-12-23",
  "final": false,
@@ -650,7 +650,12 @@ window.BOARD={
    "urls": [
     "http://www.madalena.edu.mo"
    ],
-   "state": "pending"
+   "sources": [
+    "https://www.madalena.edu.mo/index.php?catid=173",
+    "https://www.madalena.edu.mo/index.php?id=1692"
+   ],
+   "state": "checked",
+   "note": "正校及分校按報價表分開列出。已套用接載服務最新補充說明，同一計劃的預告、開標及判給結果不另計。"
   },
   {
    "id": "082",
@@ -2107,6 +2112,71 @@ window.BOARD={
    "url": "https://ism.edu.mo/tendering/view/385"
   },
   {
+   "id": "223a4b67e60",
+   "school": "089",
+   "method": "公開招標",
+   "category": "資訊及人工智能",
+   "published": "2026-09-18",
+   "deadline": "2026-10-07T12:00",
+   "title": "正校資訊設備、課室電腦及網絡更新",
+   "url": "https://www.madalena.edu.mo/index.php?id=1643",
+   "note": "027 校部，14.1。包括儲存設備、交換機、軟件、打印機、充電車及禮堂投影幕。",
+   "file": "https://www.madalena.edu.mo/data/upload/image/20260918/1789722867192983.pdf",
+   "label": "已公佈判給結果"
+  },
+  {
+   "id": "0e24c18614b",
+   "school": "089",
+   "method": "公開招標",
+   "category": "影音及監控",
+   "published": "2026-09-18",
+   "deadline": "2026-10-07T12:00",
+   "title": "正校課室、禮堂及操場音響",
+   "url": "https://www.madalena.edu.mo/index.php?id=1643",
+   "note": "027 校部，14.3。10 月 27 日公佈判給。",
+   "file": "https://www.madalena.edu.mo/data/upload/image/20260918/1789723182327917.pdf",
+   "label": "已公佈判給結果"
+  },
+  {
+   "id": "f8c7cf65dbd",
+   "school": "089",
+   "method": "公開招標",
+   "category": "資訊及人工智能",
+   "published": "2026-09-18",
+   "deadline": "2026-10-07T12:00",
+   "title": "分校電腦、平板、網絡及教學設備",
+   "url": "https://www.madalena.edu.mo/index.php?id=1643",
+   "note": "178 校部，14.1。包括軟件、3D 打印機、鐳射雕刻機及投影設備。",
+   "file": "https://www.madalena.edu.mo/data/upload/image/20260918/1789722917802116.pdf",
+   "label": "已公佈判給結果"
+  },
+  {
+   "id": "1626af300be",
+   "school": "089",
+   "method": "公開招標",
+   "category": "影音及監控",
+   "published": "2026-09-18",
+   "deadline": "2026-10-07T12:00",
+   "title": "分校課室、禮堂音響及監控更換",
+   "url": "https://www.madalena.edu.mo/index.php?id=1643",
+   "note": "178 校部，14.8。校網另附樓層攝像機位置圖。",
+   "file": "https://www.madalena.edu.mo/data/upload/image/20260918/1789693548856674.pdf",
+   "label": "已公佈判給結果"
+  },
+  {
+   "id": "ed3af46a1ab",
+   "school": "089",
+   "method": "公開招標",
+   "category": "資訊及人工智能",
+   "published": "2026-09-18",
+   "deadline": "2026-10-07T12:00",
+   "title": "分校人工智能實驗教室、網上學習平台及硬件",
+   "url": "https://www.madalena.edu.mo/index.php?id=1643",
+   "note": "178 校部，16.1。包括人工智慧教學活動用硬體套裝。",
+   "file": "https://www.madalena.edu.mo/data/upload/image/20260918/1789693548396137.pdf",
+   "label": "已公佈判給結果"
+  },
+  {
    "id": "cf0572ef7ce",
    "school": "095",
    "method": "招標",
@@ -2155,6 +2225,19 @@ window.BOARD={
    "deadline": "2026-09-30T12:00",
    "title": "教學家具、科普、特別室、藝術設備及人工智能實驗教室",
    "url": "https://www.asum.edu.mo/uploads/ueditor/file/20260915/1789454662474831.pdf",
+   "label": "已公佈判給結果"
+  },
+  {
+   "id": "4463cc611b8",
+   "school": "089",
+   "method": "公開招標",
+   "category": "交流及旅行",
+   "published": "2026-09-15",
+   "deadline": "2026-10-07T17:00",
+   "title": "教學人員學習及弘揚中國歷史文化團",
+   "url": "https://www.madalena.edu.mo/index.php?id=1642",
+   "note": "027 及 178 校部共用公告。校網列公開招標，附件為邀請報價公函。",
+   "file": "https://www.madalena.edu.mo/data/upload/image/20260915/1789443021351465.pdf",
    "label": "已公佈判給結果"
   },
   {
@@ -2562,6 +2645,19 @@ window.BOARD={
    "note": "含 WhalesBot AI Module 5s 十套。與科普教育設備同一公告，可分項競投，校方要求預先登記。",
    "file": "https://www.srleng.edu.mo/uploads/attachment/2026/10/202610226ad98e19afbe5.pdf",
    "label": "已公佈評標結果"
+  },
+  {
+   "id": "0ecaac02e2b",
+   "school": "089",
+   "method": "書面詢價",
+   "category": "交通服務",
+   "published": "2026-08-28",
+   "deadline": "2026-09-22T15:00",
+   "title": "活力校園校外活動接載服務（澳門）",
+   "url": "https://www.madalena.edu.mo/index.php?id=1632",
+   "note": "M26-0005916364。原定 9 月 18 日截止，校方更新附件二服務明細並延長交件期至 9 月 22 日下午 3 時。",
+   "file": "https://www.madalena.edu.mo/data/upload/image/20260915/1789443906264879.pdf",
+   "label": "已公佈甄標結果"
   },
   {
    "id": "2cc4c403d80",
