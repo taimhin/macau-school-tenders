@@ -1,5 +1,5 @@
 window.BOARD={
- "updated": "2026-12-23 21:12",
+ "updated": "2026-12-23 21:13",
  "start": "2026-08-01",
  "end": "2026-12-23",
  "final": false,
@@ -354,7 +354,12 @@ window.BOARD={
    "urls": [
     "http://www.fcp.edu.mo"
    ],
-   "state": "pending"
+   "sources": [
+    "https://www.fcp.edu.mo/xiaozhaowenjian.html",
+    "https://www.fcp.edu.mo/xiaozhaowenjian/show/790.html"
+   ],
+   "state": "checked",
+   "note": "已核對 12 月彙列的個別文件，7 月已結束的家具詢價不計入。"
   },
   {
    "id": "098",
@@ -1935,6 +1940,19 @@ window.BOARD={
    "url": "https://ism.edu.mo/tendering/view/385"
   },
   {
+   "id": "cf0572ef7ce",
+   "school": "095",
+   "method": "招標",
+   "category": "交流及旅行",
+   "published": "2026-09-18",
+   "deadline": "2026-10-23T17:00",
+   "title": "教職員及學生參訪或學習交流活動",
+   "url": "https://www.fcp.edu.mo/xiaozhaowenjian/show/792.html",
+   "note": "招標信落款 9 月 18 日，校網於 12 月 11 日彙列招標及判給文件。",
+   "file": "https://www.fcp.edu.mo/public/static/uploads/file/20260918/1789721110950865.pdf",
+   "label": "已公佈判給結果"
+  },
+  {
    "id": "e943f34a240",
    "school": "168",
    "method": "書面詢價",
@@ -1986,6 +2004,19 @@ window.BOARD={
    "label": "已公佈判給結果"
   },
   {
+   "id": "4b424036989",
+   "school": "095",
+   "method": "公開招標",
+   "category": "體育用品",
+   "published": "2026-09-14",
+   "deadline": "2026-10-06T12:00",
+   "title": "體育設備購置",
+   "url": "https://www.fcp.edu.mo/xiaozhaowenjian/show/795.html",
+   "note": "SC26-1191697，可投全部或部分項目。",
+   "file": "https://www.fcp.edu.mo/public/static/uploads/file/20260914/1789375906336395.pdf",
+   "label": "已公佈判給結果"
+  },
+  {
    "id": "58d5be15219",
    "school": "030",
    "method": "公開招標",
@@ -2010,6 +2041,20 @@ window.BOARD={
    "note": "M26-0005926117。",
    "file": "https://www.puiva.edu.mo/attachments/article/1819/M26-0005926117%20AI%E5%AF%A6%E9%A9%97%E5%AE%A4%E9%80%B2%E9%9A%8E%E7%AE%97%E5%8A%9B%E9%9B%BB%E8%85%A6%EF%BC%88%E9%87%8D%E6%96%B0%E6%8B%9B%E6%A8%99%EF%BC%89_%20%E5%85%AC%E9%96%8B%E6%8B%9B%E6%A8%99.pdf",
    "label": "已公佈招標結果"
+  },
+  {
+   "id": "31e2be8d90f",
+   "school": "095",
+   "method": "書面詢價",
+   "category": "校舍工程",
+   "published": "2026-09-11",
+   "deadline": "2026-09-21T12:00",
+   "title": "校舍修葺",
+   "url": "https://www.fcp.edu.mo/xiaozhaowenjian/show/792.html",
+   "note": "SC26-1190537，可密封交校或以電郵發送報價單。",
+   "file": "https://www.fcp.edu.mo/public/static/uploads/file/20261211/1796951094155213.pdf",
+   "basis": "詢價開始",
+   "label": "已公佈判給結果"
   },
   {
    "id": "eb36e6bdb4a",
