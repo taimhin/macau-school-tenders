@@ -1,5 +1,5 @@
 window.BOARD={
- "updated": "2026-12-23 21:07",
+ "updated": "2026-12-23 21:08",
  "start": "2026-08-01",
  "end": "2026-12-23",
  "final": false,
@@ -462,10 +462,11 @@ window.BOARD={
     "https://www.asum.edu.mo"
    ],
    "sources": [
-    "https://www.asum.edu.mo/tender"
+    "https://www.asum.edu.mo/tender",
+    "https://www.asum.edu.mo/tender?&p=2"
    ],
-   "state": "partial",
-   "note": ""
+   "state": "checked",
+   "note": "已核對招標資訊兩頁，包括 12 月兩項設備採購。"
   },
   {
    "id": "068",
@@ -1960,6 +1961,18 @@ window.BOARD={
    "deadline": "2026-09-11T12:00",
    "title": "學校交通服務",
    "url": "https://ism.edu.mo/tendering/view/382"
+  },
+  {
+   "id": "90d50b9a32f",
+   "school": "131",
+   "method": "公開招標",
+   "category": "交流及旅行",
+   "published": "2026-09-07",
+   "deadline": "2026-09-28T16:00",
+   "title": "參訪或學習交流行程規劃及組織服務",
+   "url": "https://www.asum.edu.mo/uploads/ueditor/file/20260904/1788487080612175.pdf",
+   "note": "校方於 10 月 14 日公佈判給結果。",
+   "label": "已公佈判給結果"
   },
   {
    "id": "1fe0e6fb6f8",
