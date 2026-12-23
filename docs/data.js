@@ -1,5 +1,5 @@
 window.BOARD={
- "updated": "2026-12-23 21:13",
+ "updated": "2026-12-23 21:14",
  "start": "2026-08-01",
  "end": "2026-12-23",
  "final": false,
@@ -718,7 +718,11 @@ window.BOARD={
    "urls": [
     "http://www.choinong.edu.mo"
    ],
-   "state": "pending"
+   "sources": [
+    "https://www.choinong.edu.mo/bidlist.php"
+   ],
+   "state": "checked",
+   "note": "12 月 8 日兩份更新附件已合併至 11 月 21 日的交流公告。"
   },
   {
    "id": "022",
@@ -1180,6 +1184,31 @@ window.BOARD={
    "deadline": "2026-12-12T17:00",
    "title": "姐妹學校交流行程（第一類別）",
    "url": "https://wp.pooito.edu.mo/inquiry/wp-content/uploads/sites/5/2026/11/2026-2027%E5%AD%B8%E5%B9%B4%E5%8F%83%E8%A8%AA%E6%88%96%E5%AD%B8%E7%BF%92%E4%BA%A4%E6%B5%81-%E5%A7%90%E5%A6%B9%E5%AD%B8%E6%A0%A1%E4%BA%A4%E6%B5%81%E7%AC%AC%E4%B8%80%E9%A1%9E%E5%88%A5%E5%85%AC%E9%96%8B%E6%8B%9B%E6%A8%99-final-2026-11-23.pdf"
+  },
+  {
+   "id": "abce5883e44",
+   "school": "099",
+   "method": "公開招標",
+   "category": "交流及旅行",
+   "published": "2026-11-21",
+   "deadline": "2026-12-14T17:30",
+   "title": "參訪或學習交流行程（002 及 175 校部）",
+   "url": "https://www.choinong.edu.mo/bidlist.php",
+   "note": "校方於 12 月 8 日更新兩個校部的附件。12 月 28 日上午 10 時為開標會議。",
+   "file": "https://www.choinong.edu.mo/bids/26-27/2.1%E5%8F%83%E8%A8%AA%E6%88%96%E5%AD%B8%E7%BF%92%E4%BA%A4%E6%B5%81%E5%85%AC%E9%96%8B%E6%8B%9B%E6%A8%99%E5%85%AC%E5%91%8A(002&175).pdf"
+  },
+  {
+   "id": "550babeb898",
+   "school": "099",
+   "method": "書面詢價",
+   "category": "圖書教材",
+   "published": "2026-11-20",
+   "deadline": "2026-12-06T13:00",
+   "title": "閱讀推廣圖書購置（002 校部）",
+   "url": "https://www.choinong.edu.mo/bidlist.php",
+   "note": "SC26-1191220，按招標文件第一條列作書面詢價，12 月 9 日公佈判給結果。",
+   "file": "https://www.choinong.edu.mo/bids/26-27/2026-2027%E8%8F%9C%E8%BE%B2%E5%AD%90%E5%BC%9F%E5%AD%B8%E6%A0%A1(002%E6%A0%A1%E9%83%A8)%E5%AD%B8%E5%B9%B4%E5%AD%B8%E6%A0%A1%E7%99%BC%E5%B1%95%E8%A8%88%E5%8A%83%E9%96%B1%E8%AE%80%E6%8E%A8%E5%BB%A3%E5%9C%96%E6%9B%B8%E8%B3%BC%E7%BD%AE%E6%8B%9B%E6%A8%99%E6%96%87%E4%BB%B6.pdf",
+   "label": "已公佈判給結果"
   },
   {
    "id": "f797367fb1e",
@@ -2141,6 +2170,19 @@ window.BOARD={
    "deadline": "2026-09-11T12:00",
    "title": "學校交通服務",
    "url": "https://ism.edu.mo/tendering/view/382"
+  },
+  {
+   "id": "3f4129087d6",
+   "school": "099",
+   "method": "公開招標",
+   "category": "交流及旅行",
+   "published": "2026-09-07",
+   "deadline": "2026-09-28T17:00",
+   "title": "高中畢業旅行及姐妹學校交流（002 校部）",
+   "url": "https://www.choinong.edu.mo/bidlist.php",
+   "note": "10 月 15 日公佈判給結果。",
+   "file": "https://www.choinong.edu.mo/bids/26-27/%E8%8F%9C%E8%BE%B2%E5%AD%90%E5%BC%9F%E5%AD%B8%E6%A0%A1(002%E6%A0%A1%E9%83%A8)2026-2027%E5%B9%B4%E5%BA%A6%E5%AD%B8%E6%A0%A1%E7%99%BC%E5%B1%95%E8%A8%88%E5%8A%83%E8%B3%87%E5%8A%A9%E4%B9%8B%E9%AB%98%E4%B8%AD%E7%95%A2%E6%A5%AD%E6%97%85%E8%A1%8C%E5%8F%8A%E5%A7%90%E5%A6%B9%E5%AD%B8%E6%A0%A1%E4%BA%A4%E6%B5%81%E6%8B%9B%E6%A8%99%E6%96%87%E4%BB%B6.pdf",
+   "label": "已公佈判給結果"
   },
   {
    "id": "90d50b9a32f",
