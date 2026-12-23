@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="zh-Hant-MO">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#075748">
+<title>澳門學校招標一覽</title>
+<meta name="description" content="逐校查閱澳門非高等教育學校的公開招標、書面詢價和原始公告。">
+<link rel="icon" href="./mark.svg" type="image/svg+xml">
+<link rel="stylesheet" href="./style.css">
+<script defer src="./data.js"></script>
+<script defer src="./app.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳至內容</a>
+<header><div class="wrap bar">
+<a class="brand" href="./"><img src="./mark.svg" width="37" height="37" alt="">澳門學校招標</a>
+<nav aria-label="主選單"><a href="#schools" data-tab="schools">學校名錄</a><a href="#notices" data-tab="notices">招標公告</a></nav>
+<button type="button" id="about" class="help"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><path d="M12 11v5m0-9v.3"/></svg><span>資料說明</span></button>
+</div></header>
+<main id="main">
+<section class="hero"><div class="wrap heading"><img alt="" src="./macau.svg" class="art"><div class="intro">
+<div class="kicker"><i></i> 2026 / 2027 學年</div>
+<h1 id="title">學校名錄</h1><p id="summary"></p>
+</div></div></section>
+<div class="wrap content">
+<div class="tools"><label class="search"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="10" cy="10" r="7"/><path d="m15 15 6 6"/></svg><input id="search" type="search" aria-label="搜尋學校" placeholder="搜尋學校名稱、編號或地址…" autocomplete="off"></label><select id="filter" aria-label="篩選學校"><option value="">全部學校</option><option value="url">已列網址</option><option value="missing">未列網址</option></select></div>
+<div class="line"><h2 id="result" aria-live="polite"></h2><span id="updated"></span></div>
+<div id="list"></div>
+<noscript>請啟用 JavaScript 以瀏覽學校名錄。</noscript>
+</div>
+</main>
+<footer><div class="wrap"><span>澳門學校招標一覽 · 非官方資訊整理</span><a href="https://appl.dsedj.gov.mo/eduenquiry/edu/eduweb/schinf/schlistmain.jsp" target="_blank" rel="noopener noreferrer">教青局學校資料查詢 ↗</a></div></footer>
+<dialog id="dialog"><form method="dialog"><button aria-label="關閉" class="close">×</button></form><div id="details"></div></dialog>
+</body></html>
