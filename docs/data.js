@@ -1,5 +1,5 @@
 window.BOARD={
- "updated": "2026-12-23 21:36",
+ "updated": "2026-12-23 21:42",
  "start": "2026-08-01",
  "end": "2026-12-23",
  "final": false,
@@ -793,7 +793,11 @@ window.BOARD={
    "urls": [
     "http://www.phcsuc.edu.mo"
    ],
-   "state": "pending"
+   "sources": [
+    "https://www.phcsuc.edu.mo/?page_id=24177"
+   ],
+   "state": "checked",
+   "note": "已核對 2026/2027 招標資訊，暑期兩項工程、資訊及體育設備均在 6 月截標。"
   },
   {
    "id": "018",
@@ -2036,6 +2040,20 @@ window.BOARD={
    "note": "校方於 10 月 9 日補充交流項目資料，10 月 28 日公佈評標結果。短連結附件未能讀取。",
    "closed": true,
    "label": "已公佈評標結果"
+  },
+  {
+   "id": "0e502b2effb",
+   "school": "043",
+   "method": "公開招標",
+   "category": "交流及旅行",
+   "published": "2026-09-21",
+   "deadline": "2026-10-12T16:00",
+   "title": "教學人員學習及弘揚中國歷史文化行程服務",
+   "url": "https://www.phcsuc.edu.mo/?page_id=24177",
+   "note": "031/26/004。須帶公司印章到分校校務處遞交，校方另有開標及判給結果。",
+   "file": "https://www.phcsuc.edu.mo/wp-content/uploads/2026/09/031-26-0042026-2027_%E5%85%AC%E9%96%8B%E6%8B%9B%E6%A8%99%E6%96%87%E4%BB%B6_%E5%8F%83%E8%A8%AA%E6%88%96%E5%AD%B8%E7%BF%92%E4%BA%A4%E6%B5%81%E6%B4%BB%E5%8B%95-%E6%95%99%E5%AD%B8%E4%BA%BA%E5%93%A1%E5%AD%B8%E7%BF%92%E5%8F%8A%E5%BC%98%E6%8F%9A%E4%B8%AD%E5%9C%8B%E6%AD%B7%E5%8F%B2%E6%96%87%E5%8C%96.pdf",
+   "basis": "收標開始",
+   "label": "已公佈判給結果"
   },
   {
    "id": "84d32a8ab9e",
