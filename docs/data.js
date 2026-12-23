@@ -1,5 +1,5 @@
 window.BOARD={
- "updated": "2026-12-23 21:08",
+ "updated": "2026-12-23 21:09",
  "start": "2026-08-01",
  "end": "2026-12-23",
  "final": false,
@@ -520,10 +520,11 @@ window.BOARD={
     "http://www.houkong.edu.mo"
    ],
    "sources": [
-    "https://houkong.edu.mo/announcement"
+    "https://houkong.edu.mo/announcement",
+    "https://houkong.edu.mo/announcement?p=2"
    ],
-   "state": "partial",
-   "note": "各校部公告分頁，部分資料仍在核對。"
+   "state": "checked",
+   "note": "已核對校本部、附屬小學、幼稚園及英才學校公告。校方一份圖書文件的截止年份有誤，已標註。"
   },
   {
    "id": "195",
@@ -1343,6 +1344,20 @@ window.BOARD={
    "label": "已公佈判給結果"
   },
   {
+   "id": "9e1e86b6fac",
+   "school": "108",
+   "method": "書面詢價",
+   "category": "圖書教材",
+   "published": "2026-10-30",
+   "deadline": "2026-11-13",
+   "title": "閱讀推廣圖書購置（附屬英才學校，第一期）",
+   "url": "https://houkong.edu.mo/psa/announcement/1226",
+   "note": "可選全部或部分項目。原文寫「上午 12 時」，僅列日期。",
+   "file": "https://houkong.edu.mo/psa/uploads/ueditor/file/20261030/1793329467541763.pdf",
+   "closed": true,
+   "label": "已公佈判給結果"
+  },
+  {
    "id": "b7393ee3fe9",
    "school": "066",
    "method": "公開招標",
@@ -1433,6 +1448,34 @@ window.BOARD={
    "label": "已公佈甄選結果"
   },
   {
+   "id": "f3499eb0b61",
+   "school": "108",
+   "method": "書面詢價",
+   "category": "圖書教材",
+   "published": "2026-10-16",
+   "title": "閱讀推廣紙本圖書（附屬小學）",
+   "url": "https://houkong.edu.mo/hkps/announcement/963",
+   "note": "文件註明 2026 年 10 月 16 日開始，截止年份寫成 2025 年，未採用有矛盾的截止日期。校方另有判給結果。",
+   "file": "https://houkong.edu.mo/hkps/uploads/ueditor/file/20261016/1792112567470355.pdf",
+   "closed": true,
+   "basis": "詢價開始",
+   "label": "已公佈判給結果"
+  },
+  {
+   "id": "5532d51fc6d",
+   "school": "108",
+   "method": "書面詢價",
+   "category": "資訊及人工智能",
+   "published": "2026-10-16",
+   "deadline": "2026-10-30T12:00",
+   "title": "圖書館系統更新（附屬小學）",
+   "url": "https://houkong.edu.mo/hkps/announcement/962",
+   "file": "https://houkong.edu.mo/hkps/uploads/ueditor/file/20261016/1792112335471835.pdf",
+   "closed": true,
+   "basis": "詢價開始",
+   "label": "已公佈判給結果"
+  },
+  {
    "id": "8468f6329e4",
    "school": "046",
    "method": "公開招標",
@@ -1477,6 +1520,19 @@ window.BOARD={
    "deadline": "2026-11-13T17:00",
    "title": "閱讀推廣圖書購置",
    "url": "https://www.asum.edu.mo/uploads/ueditor/file/20261014/1791949437710234.pdf",
+   "label": "已公佈判給結果"
+  },
+  {
+   "id": "bf43d6cf6a6",
+   "school": "108",
+   "method": "公開招標",
+   "category": "設備及家具",
+   "published": "2026-10-15",
+   "deadline": "2026-10-29T12:00",
+   "title": "化學科普設備、教師電腦、3D 打印機及運動場廣播系統（第三次招標）",
+   "url": "https://houkong.edu.mo/hkhs/announcement/1016",
+   "note": "015 校部設備購置，包括物理實驗室使用的 3D 打印機耗材。",
+   "file": "https://houkong.edu.mo/hkhs/uploads/ueditor/file/20261015/1792025786634824.pdf",
    "label": "已公佈判給結果"
   },
   {
@@ -1951,6 +2007,69 @@ window.BOARD={
    "note": "中學部和小幼部公佈同一份招標文件。",
    "file": "https://www.puiva.edu.mo/attachments/article/1815/2026-2027%E5%AD%B8%E5%B9%B4%E5%8F%83%E8%A8%AA%E6%88%96%E5%AD%B8%E7%BF%92%E4%BA%A4%E6%B5%81%E9%A0%85%E7%9B%AE%EF%BC%88%E4%B8%8A%E5%AD%B8%E6%9C%9F%EF%BC%89-%E5%85%AC%E9%96%8B%E6%8B%9B%E6%A8%99116_174.pdf",
    "label": "已公佈招標結果"
+  },
+  {
+   "id": "c29fb1dcc52",
+   "school": "108",
+   "method": "公開招標",
+   "category": "設備及家具",
+   "published": "2026-09-08",
+   "deadline": "2026-09-22T12:00",
+   "title": "校本部科普、電腦、電子教學系統及廣播設備（9 月）",
+   "url": "https://houkong.edu.mo/hkhs/announcement/999",
+   "note": "包含化學科普設備、智慧教育支援、電子教學系統使用費、教師電腦、3D 打印機及耗材與運動場廣播。",
+   "file": "https://houkong.edu.mo/psa/uploads/ueditor/file/20260908/1788833557480668.pdf",
+   "label": "已公佈判給結果"
+  },
+  {
+   "id": "1f1dd01a6eb",
+   "school": "108",
+   "method": "公開招標",
+   "category": "交流及旅行",
+   "published": "2026-09-08",
+   "deadline": "2026-09-22T12:00",
+   "title": "智能科技研學、姐妹學校交流及高中畢業旅行（校本部）",
+   "url": "https://houkong.edu.mo/hkhs/announcement/999",
+   "note": "包括灣區研學、跟崗研修、青海及惠州文化學習、四川與山東姐妹學校交流及高中畢業旅行等。",
+   "file": "https://houkong.edu.mo/psa/uploads/ueditor/file/20260908/1788833557480668.pdf",
+   "label": "已公佈判給結果"
+  },
+  {
+   "id": "8f9d2d3ed77",
+   "school": "108",
+   "method": "公開招標",
+   "category": "交流及旅行",
+   "published": "2026-09-08",
+   "deadline": "2026-09-22T12:00",
+   "title": "參訪或學習交流行程服務（附屬小學）",
+   "url": "https://houkong.edu.mo/hkps/announcement/960",
+   "file": "https://houkong.edu.mo/hkps/uploads/ueditor/file/20260908/1788829058408448.pdf",
+   "label": "已公佈判給結果"
+  },
+  {
+   "id": "36c0577b5de",
+   "school": "108",
+   "method": "公開招標",
+   "category": "交流及旅行",
+   "published": "2026-09-08",
+   "deadline": "2026-09-22T12:00",
+   "title": "參訪或學習交流行程服務（附屬英才學校）",
+   "url": "https://houkong.edu.mo/psa/announcement/1206",
+   "note": "118 校部。",
+   "file": "https://houkong.edu.mo/psa/uploads/ueditor/file/20260908/1788833557480668.pdf"
+  },
+  {
+   "id": "7d9a6c0dc0c",
+   "school": "108",
+   "method": "公開招標",
+   "category": "交流及旅行",
+   "published": "2026-09-08",
+   "deadline": "2026-09-22T12:00",
+   "title": "參訪或學習交流行程服務（附屬幼稚園）",
+   "url": "https://houkong.edu.mo/hkk/announcement/310",
+   "note": "013 校部。",
+   "file": "https://houkong.edu.mo/hkk/uploads/ueditor/file/20260908/1788828724603659.pdf",
+   "label": "已公佈判給結果"
   },
   {
    "id": "57b32db08c6",
