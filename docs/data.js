@@ -1,5 +1,5 @@
 window.BOARD={
- "updated": "2026-12-23 21:09",
+ "updated": "2026-12-23 21:10",
  "start": "2026-08-01",
  "end": "2026-12-23",
  "final": false,
@@ -190,10 +190,11 @@ window.BOARD={
    ],
    "sources": [
     "https://www.puiva.edu.mo/index.php/2024-02-26-03-42-09/2024-02-26-03-20-33",
+    "https://www.puiva.edu.mo/index.php/2024-02-26-03-42-09/2024-02-26-03-20-33?start=10",
     "https://www.puiva.edu.mo/index.php/2024-02-26-03-42-09/2024-02-26-03-25-28"
    ],
-   "state": "partial",
-   "note": ""
+   "state": "checked",
+   "note": "已核對中學部和小幼部公告，共用的交流招標只列一次。"
   },
   {
    "id": "167",
@@ -2266,6 +2267,31 @@ window.BOARD={
    "file": "https://www.mss.edu.mo/images/tender/2026080501/%E5%85%AC%E9%96%8B%E6%8B%9B%E6%A8%99%E9%82%80%E8%AB%8B%E5%87%BD_2026-2027_%E6%A0%A1%E8%88%8D%E8%88%88%E5%BB%BA%E8%88%87%E4%BF%AE%E8%91%BA%E5%8F%8A%E8%A8%AD%E5%82%99%E8%B3%BC%E7%BD%AE%20-%20[SC26-1189334]%EF%BC%8D%E8%B3%87%E8%A8%8A%E8%A8%AD%E5%82%99(%E6%9A%91%E6%9C%9F).pdf",
    "closed": true,
    "label": "已公佈判給結果"
+  },
+  {
+   "id": "9fa08b71e87",
+   "school": "054",
+   "method": "公開招標",
+   "category": "資訊及人工智能",
+   "published": "2026-08-03",
+   "deadline": "2026-08-24T12:00",
+   "title": "暑期設備重招、人工智能實驗教室及體育設備（中學部）",
+   "url": "https://www.puiva.edu.mo/index.php/2024-02-26-03-42-09/2024-02-26-03-20-33/1795-2026-2031",
+   "note": "9 月 9 日校方公佈 AI 實驗室進階算力電腦子項目因中標公司放棄執行而須重招，9 月 12 日的重招另列。",
+   "file": "https://www.puiva.edu.mo/attachments/article/1795/2627%E5%AD%B8%E5%B9%B4%E6%9A%91%E6%9C%9F%E8%A8%AD%E5%82%99%E9%87%8D%E6%8B%9B%E3%80%81%E4%BA%BA%E5%B7%A5%E6%99%BA%E8%83%BD%E5%AF%A6%E9%A9%97%E6%95%99%E5%AE%A4%E5%8F%8A%E9%AB%94%E8%82%B2%E8%A8%AD%E5%82%99%EF%BC%88%E4%B8%AD%E5%AD%B8%E9%83%A8%EF%BC%89_%20%E5%85%AC%E9%96%8B%E6%8B%9B%E6%A8%99.pdf",
+   "label": "已公佈招標結果"
+  },
+  {
+   "id": "df0c80e4603",
+   "school": "054",
+   "method": "書面詢價",
+   "category": "交通服務",
+   "published": "2026-08-03",
+   "deadline": "2026-08-24T12:00",
+   "title": "校外活動接載服務（中學部）",
+   "url": "https://www.puiva.edu.mo/index.php/2024-02-26-03-42-09/2024-02-26-03-20-33/1793-2627-116",
+   "note": "包含橫琴體育競賽課、餘暇活動及澳門高中大課分層的接載服務，按每程單價報價。",
+   "file": "https://www.puiva.edu.mo/attachments/article/1793/2627%E6%A0%A1%E5%A4%96%E6%B4%BB%E5%8B%95%E6%8E%A5%E8%BC%89%E6%9C%8D%E5%8B%99116-%E6%9B%B8%E9%9D%A2%E8%A9%A2%E5%83%B9(1).pdf"
   },
   {
    "id": "0138af7aa70",
