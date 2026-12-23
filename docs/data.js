@@ -1,5 +1,5 @@
 window.BOARD={
- "updated": "2026-12-23 21:48",
+ "updated": "2026-12-23 21:50",
  "start": "2026-08-01",
  "end": "2026-12-23",
  "final": false,
@@ -549,7 +549,11 @@ window.BOARD={
    "urls": [
     "http://www.efk.edu.mo"
    ],
-   "state": "pending"
+   "sources": [
+    "https://www.efk.edu.mo/bidding.html"
+   ],
+   "state": "checked",
+   "note": "第一次招標於 7 月已有結果。第二次招標的設備以兩份標書第 8 節為準。"
   },
   {
    "id": "021",
@@ -2545,6 +2549,32 @@ window.BOARD={
    "note": "中學部和小幼部公佈同一份招標文件。",
    "file": "https://www.puiva.edu.mo/attachments/article/1815/2026-2027%E5%AD%B8%E5%B9%B4%E5%8F%83%E8%A8%AA%E6%88%96%E5%AD%B8%E7%BF%92%E4%BA%A4%E6%B5%81%E9%A0%85%E7%9B%AE%EF%BC%88%E4%B8%8A%E5%AD%B8%E6%9C%9F%EF%BC%89-%E5%85%AC%E9%96%8B%E6%8B%9B%E6%A8%99116_174.pdf",
    "label": "已公佈招標結果"
+  },
+  {
+   "id": "2ce980b182f",
+   "school": "049",
+   "method": "公開招標",
+   "category": "資訊及人工智能",
+   "published": "2026-09-10",
+   "deadline": "2026-09-17",
+   "title": "3D 掃描器、3D 打印機、充電車及鐳射雕刻機",
+   "url": "https://www.efk.edu.mo/bidding.html",
+   "note": "SC26-1190841，多維掃描及全息照相方案 2 套、打印機 4 套、充電車和雕刻機各 1 台。截止為當日辦公時間內，標書未列鐘點。",
+   "file": "https://www.efk.edu.mo/public/static/uploads/file/20260909/1788942208495190.pdf",
+   "label": "已公佈判給結果"
+  },
+  {
+   "id": "c0bb3191660",
+   "school": "049",
+   "method": "公開招標",
+   "category": "資訊及人工智能",
+   "published": "2026-09-10",
+   "deadline": "2026-09-17",
+   "title": "人工智能實驗教室人型智能機械狗 4 套（第二次招標）",
+   "url": "https://www.efk.edu.mo/bidding.html",
+   "note": "SC26-1190299。須就全部項目報價，截止為當日辦公時間內，標書未列鐘點。",
+   "file": "https://www.efk.edu.mo/public/static/uploads/file/20260909/1788942344119378.pdf",
+   "label": "已公佈判給結果"
   },
   {
    "id": "0f53d4e08fc",
