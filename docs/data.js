@@ -1,5 +1,5 @@
 window.BOARD={
- "updated": "2026-12-23 21:26",
+ "updated": "2026-12-23 21:28",
  "start": "2026-08-01",
  "end": "2026-12-23",
  "final": false,
@@ -602,7 +602,11 @@ window.BOARD={
    "urls": [
     "http://www.edjp.edu.mo"
    ],
-   "state": "pending"
+   "sources": [
+    "https://www.edjp.edu.mo/%e6%a0%a1%e5%9c%92%e8%b3%87%e8%a8%8a/%e8%a9%a2%e5%83%b9%e5%8f%8a%e6%8b%9b%e6%a8%99/"
+   ],
+   "state": "checked",
+   "note": "8 月及 9 月的人工智能實驗教室和體育設備只有判給結果，原招標在 7 月前後已開標。"
   },
   {
    "id": "023",
@@ -1481,6 +1485,19 @@ window.BOARD={
    "note": "可選全部或部分項目。原文寫「上午 12 時」，僅列日期。",
    "file": "https://houkong.edu.mo/psa/uploads/ueditor/file/20261030/1793329467541763.pdf",
    "closed": true,
+   "label": "已公佈判給結果"
+  },
+  {
+   "id": "601157416a0",
+   "school": "090",
+   "method": "公開招標",
+   "category": "交流及旅行",
+   "published": "2026-10-28",
+   "deadline": "2026-11-16T13:00",
+   "title": "香港故宮文化博物館及生態露營兩日一夜行程",
+   "url": "https://www.edjp.edu.mo/%e6%a0%a1%e5%9c%92%e8%b3%87%e8%a8%8a/%e8%a9%a2%e5%83%b9%e5%8f%8a%e6%8b%9b%e6%a8%99/",
+   "note": "EDJP2627Q001「愛我中華．親近自然」，預計 36 名學生及 4 名教師。公告所載開標月份與校網 11 月 17 日公佈的開標結果有出入，11 月 18 日已公佈判給。",
+   "file": "https://www.edjp.edu.mo/wp-content/uploads/2026/10/26-27%E5%85%AC%E9%96%8B%E6%8B%9B%E6%A8%99%E6%96%87%E4%BB%B6_%E8%AA%8D%E8%AD%98%E7%A5%96%E5%9C%8B%E3%80%81%E6%84%9B%E6%88%91%E4%B8%AD%E8%8F%AF.pdf",
    "label": "已公佈判給結果"
   },
   {
