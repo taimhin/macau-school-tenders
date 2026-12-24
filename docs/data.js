@@ -395,10 +395,14 @@ window.BOARD={
    "urls": [
     "http://www.efk.edu.mo"
    ],
-   "state": "pending",
+   "state": "checked",
    "campuses": [
     "082"
-   ]
+   ],
+   "sources": [
+    "https://www.efk.edu.mo/bidding.html"
+   ],
+   "note": "已核對招標文件頁及相關招標、判給 PDF；期內第二次招標 2 項，均於 2026-10-07 公佈判給結果。第一次招標於 7 月截止及判給，不屬本期。"
   },
   {
    "id": "051",
@@ -4905,6 +4909,34 @@ window.BOARD={
    "label": "已公佈判給結果",
    "closed": true,
    "id": "n095ba10ef2c"
+  },
+  {
+   "school": "049",
+   "method": "公開招標",
+   "category": "資訊及人工智能",
+   "published": "2026-09-10",
+   "deadline": "2026-09-17",
+   "title": "3D 掃描器、3D 打印機、充電車及鐳射雕刻機",
+   "url": "https://www.efk.edu.mo/bidding.html",
+   "note": "SC26-1190841；3D 掃描器／多維掃描與全息照相方案 2 套、3D 打印機 4 套、充電車及鐳射雕刻機各 1 台；標書日期 9 月 10 日，即日起至 9 月 17 日辦公時間內截止（未列鐘點）；10 月 7 日判給藍點科普教育（掃描器、打印機、雕刻機）及祺創科技工程（充電車）。",
+   "file": "https://www.efk.edu.mo/public/static/uploads/file/20260909/1788942208495190.pdf",
+   "label": "已公佈判給結果",
+   "closed": true,
+   "id": "n0496b2f526a"
+  },
+  {
+   "school": "049",
+   "method": "公開招標",
+   "category": "資訊及人工智能",
+   "published": "2026-09-10",
+   "deadline": "2026-09-17",
+   "title": "人工智能實驗教室人型智能機械狗 4 套（第二次招標）",
+   "url": "https://www.efk.edu.mo/bidding.html",
+   "note": "SC26-1190299；人型智能機械狗 4 套，須就全部項目報價；標書日期 9 月 10 日，即日起至 9 月 17 日辦公時間內截止（未列鐘點）；10 月 7 日判給匯盈科技有限公司。",
+   "file": "https://www.efk.edu.mo/public/static/uploads/file/20260909/1788942344119378.pdf",
+   "label": "已公佈判給結果",
+   "closed": true,
+   "id": "n049de024892"
   },
   {
    "school": "075",
