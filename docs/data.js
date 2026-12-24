@@ -1,5 +1,5 @@
 window.BOARD={
- "updated": "2026-12-24 21:47",
+ "updated": "2026-12-24 21:48",
  "start": "2026-08-01",
  "end": "2026-12-24",
  "final": false,
@@ -580,7 +580,11 @@ window.BOARD={
    "urls": [
     "http://www.elctp.k12.edu.mo/"
    ],
-   "state": "pending"
+   "state": "checked",
+   "sources": [
+    "https://www.elctp.k12.edu.mo/news.php"
+   ],
+   "note": "已核對消息公告全部 6 頁，未見招標或採購公告。"
   },
   {
    "id": "131",
