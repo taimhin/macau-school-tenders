@@ -1,5 +1,5 @@
 window.BOARD={
- "updated": "2026-12-24 21:44",
+ "updated": "2026-12-24 21:46",
  "start": "2026-08-01",
  "end": "2026-12-24",
  "final": false,
@@ -12,7 +12,12 @@ window.BOARD={
     "https://www.puiching.edu.mo",
     "https://coloane.puiching.edu.mo/"
    ],
-   "state": "pending"
+   "state": "checked",
+   "sources": [
+    "https://www.puiching.edu.mo/site/category/tenders/",
+    "https://coloane.puiching.edu.mo/other-information-and-procurement/"
+   ],
+   "note": "已核對高士德校部及路環校部公告（2610、2611、2612 及路環校部圖書書面詢價）；2612 兩校部共用同一公告。"
   },
   {
    "id": "004",
@@ -676,5 +681,234 @@ window.BOARD={
    "state": "pending"
   }
  ],
- "notices": []
+ "notices": [
+  {
+   "school": "002",
+   "method": "公開招標",
+   "category": "資訊及人工智能",
+   "published": "2026-12-18",
+   "deadline": "2027-01-07T16:00",
+   "title": "人工智能實驗教室設備（高士德校部）",
+   "url": "https://www.puiching.edu.mo/site/2026-2027%e6%be%b3%e9%96%80%e5%9f%b9%e6%ad%a3%e4%b8%ad%e5%ad%b8%e6%8e%a1%e8%b3%bc%e8%a8%ad%e5%82%99%e5%8f%8a%e6%9c%8d%e5%8b%99%e6%8b%9b%e6%a8%992612/",
+   "note": "招標編號 2612 的第 1 項（共 4 項）。可部分競投，每個子項目標書放於獨立信封，交至高士德大馬路 7 號培正中學總務處。開標：2027-01-08 15:00。",
+   "file": "https://www.puiching.edu.mo/site/wp-content/uploads/2026/12/1-2026%E5%B9%B4%E5%BA%A6%E5%9F%B9%E6%AD%A3%E4%B8%AD%E5%AD%B8%E6%B7%BB%E7%BD%AE%E4%BA%BA%E5%B7%A5%E6%99%BA%E8%83%BD%E6%95%99%E8%82%B2%E8%A8%AD%E5%82%99%E6%A8%99%E6%9B%B82612_V1219.pdf",
+   "id": "n002217966bb"
+  },
+  {
+   "school": "002",
+   "method": "公開招標",
+   "category": "交流及旅行",
+   "published": "2026-12-18",
+   "deadline": "2027-01-07T16:00",
+   "title": "參訪、學習交流及校本培訓行程",
+   "url": "https://www.puiching.edu.mo/site/2026-2027%e6%be%b3%e9%96%80%e5%9f%b9%e6%ad%a3%e4%b8%ad%e5%ad%b8%e6%8e%a1%e8%b3%bc%e8%a8%ad%e5%82%99%e5%8f%8a%e6%9c%8d%e5%8b%99%e6%8b%9b%e6%a8%992612/",
+   "note": "招標編號 2612 的第 2 項（共 4 項）。可部分競投，每個子項目標書放於獨立信封，交至高士德大馬路 7 號培正中學總務處。開標：2027-01-08 15:00。",
+   "file": "https://www.puiching.edu.mo/site/wp-content/uploads/2026/12/2-2026-2027%E7%8D%B2%E8%B3%87%E5%8A%A9%E4%B9%8B%E5%8F%83%E8%A8%AA%E6%88%96%E5%AD%B8%E7%BF%92%E4%BA%A4%E6%B5%81%E3%80%81%E6%A0%A1%E6%9C%AC%E5%9F%B9%E8%A8%93_%E5%A0%B1%E5%83%B9%E6%96%87%E4%BB%B6.pdf",
+   "id": "n0020fca724f"
+  },
+  {
+   "school": "002",
+   "method": "公開招標",
+   "category": "交流及旅行",
+   "published": "2026-12-18",
+   "deadline": "2027-01-07T16:00",
+   "title": "初三畢業旅行（路環校部）",
+   "url": "https://www.puiching.edu.mo/site/2026-2027%e6%be%b3%e9%96%80%e5%9f%b9%e6%ad%a3%e4%b8%ad%e5%ad%b8%e6%8e%a1%e8%b3%bc%e8%a8%ad%e5%82%99%e5%8f%8a%e6%9c%8d%e5%8b%99%e6%8b%9b%e6%a8%992612/",
+   "note": "招標編號 2612 的第 3 項（共 4 項）。可部分競投，每個子項目標書放於獨立信封，交至高士德大馬路 7 號培正中學總務處。開標：2027-01-08 15:00。",
+   "file": "https://www.puiching.edu.mo/site/wp-content/uploads/2026/12/3-2026-2027-%E5%88%9D%E4%B8%89%E7%B4%9A%E7%95%A2%E6%A5%AD%E6%97%85%E8%A1%8C%E6%A8%99%E6%9B%B8%E8%B7%AF%E7%92%B0%E6%A0%A1%E9%83%A8.pdf",
+   "id": "n002150a9f1b"
+  },
+  {
+   "school": "002",
+   "method": "公開招標",
+   "category": "設備及家具",
+   "published": "2026-12-18",
+   "deadline": "2027-01-07T16:00",
+   "title": "添置禮堂設備（路環校部）",
+   "url": "https://www.puiching.edu.mo/site/2026-2027%e6%be%b3%e9%96%80%e5%9f%b9%e6%ad%a3%e4%b8%ad%e5%ad%b8%e6%8e%a1%e8%b3%bc%e8%a8%ad%e5%82%99%e5%8f%8a%e6%9c%8d%e5%8b%99%e6%8b%9b%e6%a8%992612/",
+   "note": "招標編號 2612 的第 4 項（共 4 項）。可部分競投，每個子項目標書放於獨立信封，交至高士德大馬路 7 號培正中學總務處。開標：2027-01-08 15:00。",
+   "file": "https://www.puiching.edu.mo/site/wp-content/uploads/2026/12/4-2026-2027%E5%AD%B8%E5%B9%B4%E6%B7%BB%E7%BD%AE%E7%A6%AE%E5%A0%82%E8%A8%AD%E5%82%99%E8%B7%AF%E7%92%B0%E6%A0%A1%E9%83%A8.pdf",
+   "id": "n002b6327ac6"
+  },
+  {
+   "school": "002",
+   "method": "書面詢價",
+   "category": "圖書教材",
+   "published": "2026-12-14",
+   "deadline": "2027-01-04T16:00",
+   "title": "購置閱覽室圖書（路環校部）",
+   "url": "https://coloane.puiching.edu.mo/2026-2027-%e8%b7%af%e7%92%b0%e6%a0%a1%e9%83%a8%e8%b3%bc%e7%bd%ae%e9%96%b1%e8%a6%bd%e5%ae%a4%e5%9c%96%e6%9b%b8%e6%9b%b8%e9%9d%a2%e8%a9%a2%e5%83%b9/",
+   "note": "收到書面詢價邀請者方可報價；填妥附件一（紙本圖書）後於限期內電郵至 coloane@puiching.edu.mo 及 chieong@puiching.edu.mo。須同時提供所有項目，以澳門幣報價；查詢：楊芷萱老師 28211188-501。",
+   "file": "https://coloane.puiching.edu.mo/wp-content/uploads/2026/12/書面詢價方案及報價須知.pdf",
+   "id": "n002afed20c8"
+  },
+  {
+   "school": "002",
+   "method": "公開招標",
+   "category": "設備及家具",
+   "published": "2026-11-04",
+   "deadline": "2026-11-13T16:00",
+   "title": "添置設備",
+   "url": "https://www.puiching.edu.mo/site/2026-2027%e6%8e%a1%e8%b3%bc%e8%a8%ad%e5%82%99%e5%8f%8a%e6%9c%8d%e5%8b%99%e6%8b%9b%e6%a8%99_2611/",
+   "note": "招標編號 2611 的第 1 項（共 2 項）。可部分競投，每個子項目標書放於獨立信封，交至高士德大馬路 7 號培正中學總務處。",
+   "file": "https://www.puiching.edu.mo/site/wp-content/uploads/2026/11/2026%E5%B9%B4%E5%BA%A6%E5%9F%B9%E6%AD%A3%E4%B8%AD%E5%AD%B8%E6%B7%BB%E7%BD%AE%E8%A8%AD%E5%82%99%E6%A8%99%E6%9B%B8_.pdf",
+   "label": "已公佈判給結果",
+   "closed": true,
+   "id": "n00248ab950b"
+  },
+  {
+   "school": "002",
+   "method": "公開招標",
+   "category": "交流及旅行",
+   "published": "2026-11-04",
+   "deadline": "2026-11-13T16:00",
+   "title": "小五級旅行",
+   "url": "https://www.puiching.edu.mo/site/2026-2027%e6%8e%a1%e8%b3%bc%e8%a8%ad%e5%82%99%e5%8f%8a%e6%9c%8d%e5%8b%99%e6%8b%9b%e6%a8%99_2611/",
+   "note": "招標編號 2611 的第 2 項（共 2 項）。可部分競投，每個子項目標書放於獨立信封，交至高士德大馬路 7 號培正中學總務處。",
+   "file": "https://www.puiching.edu.mo/site/wp-content/uploads/2026/11/2026-2027-%E5%B0%8F%E4%BA%94%E7%B4%9A%E6%97%85%E8%A1%8C%E6%A8%99%E6%9B%B8.pdf",
+   "label": "已公佈判給結果",
+   "closed": true,
+   "id": "n002892d736f"
+  },
+  {
+   "school": "002",
+   "method": "公開招標",
+   "category": "交通服務",
+   "published": "2026-10-09",
+   "deadline": "2026-10-28T16:00",
+   "title": "校外活動接載服務（先導計劃）— 橫琴地區採購服務（高士德校部）",
+   "url": "https://coloane.puiching.edu.mo/2026-2027%e6%8e%a1%e8%b3%bc%e8%a8%ad%e5%82%99%e5%8f%8a%e6%9c%8d%e5%8b%99%e6%8b%9b%e6%a8%99_2610/",
+   "note": "招標編號 2610 的第 1 項（共 5 項）。可部分競投，每個子項目標書放於獨立信封，交至高士德大馬路 7 號培正中學總務處。開標：2026-10-29 14:30。",
+   "file": "https://coloane.puiching.edu.mo/wp-content/uploads/2026/10/1_2026-2027_橫琴地區接載採購服務_高士德校部.pdf",
+   "label": "已公佈判給結果",
+   "closed": true,
+   "id": "n0022a074f27"
+  },
+  {
+   "school": "002",
+   "method": "公開招標",
+   "category": "培訓及活動",
+   "published": "2026-10-09",
+   "deadline": "2026-10-28T16:00",
+   "title": "校本培訓 — STEAM×AI 教師赴新參訪學習（高士德校部）",
+   "url": "https://coloane.puiching.edu.mo/2026-2027%e6%8e%a1%e8%b3%bc%e8%a8%ad%e5%82%99%e5%8f%8a%e6%9c%8d%e5%8b%99%e6%8b%9b%e6%a8%99_2610/",
+   "note": "招標編號 2610 的第 2 項（共 5 項）。可部分競投，每個子項目標書放於獨立信封，交至高士德大馬路 7 號培正中學總務處。開標：2026-10-29 14:30。",
+   "file": "https://coloane.puiching.edu.mo/wp-content/uploads/2026/10/2_2026-2027_校本培訓_STEAM×AI教師赴新參訪學習_高士德校部.pdf",
+   "label": "已公佈判給結果",
+   "closed": true,
+   "id": "n002fa4cae7c"
+  },
+  {
+   "school": "002",
+   "method": "公開招標",
+   "category": "交流及旅行",
+   "published": "2026-10-09",
+   "deadline": "2026-10-28T16:00",
+   "title": "參訪或學習交流（路環校部）",
+   "url": "https://coloane.puiching.edu.mo/2026-2027%e6%8e%a1%e8%b3%bc%e8%a8%ad%e5%82%99%e5%8f%8a%e6%9c%8d%e5%8b%99%e6%8b%9b%e6%a8%99_2610/",
+   "note": "招標編號 2610 的第 3 項（共 5 項）。可部分競投，每個子項目標書放於獨立信封，交至高士德大馬路 7 號培正中學總務處。開標：2026-10-29 14:30。",
+   "file": "https://coloane.puiching.edu.mo/wp-content/uploads/2026/10/3_2026-2027-學校發展資助計劃之參訪或學習交流2_路環校部.pdf",
+   "label": "已公佈判給結果",
+   "closed": true,
+   "id": "n002f8d7fe45"
+  },
+  {
+   "school": "002",
+   "method": "公開招標",
+   "category": "資訊及人工智能",
+   "published": "2026-10-09",
+   "deadline": "2026-10-28T16:00",
+   "title": "添置人工智能及科普設備（路環校部）",
+   "url": "https://coloane.puiching.edu.mo/2026-2027%e6%8e%a1%e8%b3%bc%e8%a8%ad%e5%82%99%e5%8f%8a%e6%9c%8d%e5%8b%99%e6%8b%9b%e6%a8%99_2610/",
+   "note": "招標編號 2610 的第 4 項（共 5 項）。可部分競投，每個子項目標書放於獨立信封，交至高士德大馬路 7 號培正中學總務處。開標：2026-10-29 14:30。",
+   "file": "https://coloane.puiching.edu.mo/wp-content/uploads/2026/10/4_2026年度培正中學路環校部-添置人工智能實驗教室設備.pdf",
+   "label": "已公佈判給結果",
+   "closed": true,
+   "id": "n002bf25686f"
+  },
+  {
+   "school": "002",
+   "method": "公開招標",
+   "category": "交流及旅行",
+   "published": "2026-10-09",
+   "deadline": "2026-10-28T16:00",
+   "title": "小六研學旅行（路環校部）",
+   "url": "https://coloane.puiching.edu.mo/2026-2027%e6%8e%a1%e8%b3%bc%e8%a8%ad%e5%82%99%e5%8f%8a%e6%9c%8d%e5%8b%99%e6%8b%9b%e6%a8%99_2610/",
+   "note": "招標編號 2610 的第 5 項（共 5 項）。可部分競投，每個子項目標書放於獨立信封，交至高士德大馬路 7 號培正中學總務處。開標：2026-10-29 14:30。",
+   "file": "https://coloane.puiching.edu.mo/wp-content/uploads/2026/10/5_2026-2027-小六研學旅行_路環校部.pdf",
+   "label": "已公佈判給結果",
+   "closed": true,
+   "id": "n0024601c9d8"
+  },
+  {
+   "school": "002",
+   "method": "公開招標",
+   "category": "交流及旅行",
+   "published": "2026-09-04",
+   "deadline": "2026-09-23T16:00",
+   "title": "參訪或學習交流（高士德校部）",
+   "url": "https://coloane.puiching.edu.mo/2026-2027-%e6%be%b3-%e9%96%80-%e5%9f%b9-%e6%ad%a3-%e4%b8%ad-%e5%ad%b8-%e6%8e%a1%e8%b3%bc%e8%a8%ad%e5%82%99%e5%8f%8a%e6%9c%8d%e5%8b%99%e6%8b%9b%e6%a8%99/",
+   "note": "同一招標公告的第 1 項（共 5 項）。可部分競投，須填投標項目總表，所有子項目標書放於同一信封，交至高士德大馬路 7 號培正中學總務處。開標：2026-09-24 15:00。",
+   "file": "https://coloane.puiching.edu.mo/wp-content/uploads/2026/09/1_高士德_參訪或學習交流投標須知.pdf",
+   "label": "已公佈判給結果",
+   "closed": true,
+   "id": "n002b74dcf5d"
+  },
+  {
+   "school": "002",
+   "method": "公開招標",
+   "category": "交流及旅行",
+   "published": "2026-09-04",
+   "deadline": "2026-09-23T16:00",
+   "title": "參訪或學習交流（路環校部）",
+   "url": "https://coloane.puiching.edu.mo/2026-2027-%e6%be%b3-%e9%96%80-%e5%9f%b9-%e6%ad%a3-%e4%b8%ad-%e5%ad%b8-%e6%8e%a1%e8%b3%bc%e8%a8%ad%e5%82%99%e5%8f%8a%e6%9c%8d%e5%8b%99%e6%8b%9b%e6%a8%99/",
+   "note": "同一招標公告的第 2 項（共 5 項）。可部分競投，須填投標項目總表，所有子項目標書放於同一信封，交至高士德大馬路 7 號培正中學總務處。開標：2026-09-24 15:00。",
+   "file": "https://coloane.puiching.edu.mo/wp-content/uploads/2026/09/2_路環校部_2627參訪或學習交流招標報價書方案及報價須知.pdf",
+   "label": "已公佈判給結果",
+   "closed": true,
+   "id": "n00259fd912d"
+  },
+  {
+   "school": "002",
+   "method": "公開招標",
+   "category": "圖書教材",
+   "published": "2026-09-04",
+   "deadline": "2026-09-23T16:00",
+   "title": "閱讀推廣圖書供應服務（高士德校部）",
+   "url": "https://coloane.puiching.edu.mo/2026-2027-%e6%be%b3-%e9%96%80-%e5%9f%b9-%e6%ad%a3-%e4%b8%ad-%e5%ad%b8-%e6%8e%a1%e8%b3%bc%e8%a8%ad%e5%82%99%e5%8f%8a%e6%9c%8d%e5%8b%99%e6%8b%9b%e6%a8%99/",
+   "note": "同一招標公告的第 3 項（共 5 項）。可部分競投，須填投標項目總表，所有子項目標書放於同一信封，交至高士德大馬路 7 號培正中學總務處。開標：2026-09-24 15:00。",
+   "file": "https://coloane.puiching.edu.mo/wp-content/uploads/2026/09/3_為澳門培正中學供應圖書服務公開招標報價書方案及報價須知.pdf",
+   "label": "已公佈判給結果",
+   "closed": true,
+   "id": "n002299d9732"
+  },
+  {
+   "school": "002",
+   "method": "公開招標",
+   "category": "資訊及人工智能",
+   "published": "2026-09-04",
+   "deadline": "2026-09-23T16:00",
+   "title": "人工智能實驗教室設備（高士德校部）",
+   "url": "https://coloane.puiching.edu.mo/2026-2027-%e6%be%b3-%e9%96%80-%e5%9f%b9-%e6%ad%a3-%e4%b8%ad-%e5%ad%b8-%e6%8e%a1%e8%b3%bc%e8%a8%ad%e5%82%99%e5%8f%8a%e6%9c%8d%e5%8b%99%e6%8b%9b%e6%a8%99/",
+   "note": "同一招標公告的第 4 項（共 5 項）。可部分競投，須填投標項目總表，所有子項目標書放於同一信封，交至高士德大馬路 7 號培正中學總務處。開標：2026-09-24 15:00。",
+   "file": "https://coloane.puiching.edu.mo/wp-content/uploads/2026/09/4_人工智能實驗室設備標書.pdf",
+   "label": "已公佈判給結果",
+   "closed": true,
+   "id": "n002a931f6eb"
+  },
+  {
+   "school": "002",
+   "method": "公開招標",
+   "category": "交流及旅行",
+   "published": "2026-09-04",
+   "deadline": "2026-09-23T16:00",
+   "title": "小六級畢業旅行",
+   "url": "https://coloane.puiching.edu.mo/2026-2027-%e6%be%b3-%e9%96%80-%e5%9f%b9-%e6%ad%a3-%e4%b8%ad-%e5%ad%b8-%e6%8e%a1%e8%b3%bc%e8%a8%ad%e5%82%99%e5%8f%8a%e6%9c%8d%e5%8b%99%e6%8b%9b%e6%a8%99/",
+   "note": "同一招標公告的第 5 項（共 5 項）。可部分競投，須填投標項目總表，所有子項目標書放於同一信封，交至高士德大馬路 7 號培正中學總務處。開標：2026-09-24 15:00。",
+   "file": "https://coloane.puiching.edu.mo/wp-content/uploads/2026/09/5_小六級畢業旅行標書.pdf",
+   "label": "已公佈判給結果",
+   "closed": true,
+   "id": "n002642f8561"
+  }
+ ]
 };
