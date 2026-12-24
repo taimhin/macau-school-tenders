@@ -554,10 +554,14 @@ window.BOARD={
    "urls": [
     "https://www.epmacau.edu.mo"
    ],
-   "state": "pending",
+   "state": "limited",
    "campuses": [
     "140"
-   ]
+   ],
+   "sources": [
+    "https://www.epmacau.edu.mo/"
+   ],
+   "note": "官網於 2026-12-21 至 2026-12-31 進行維護，全站所有路徑只顯示維護公告（其餘路徑回 404），未能確認期內有否招標或詢價公告。"
   },
   {
    "id": "072",
