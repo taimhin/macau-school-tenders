@@ -1,5 +1,5 @@
 window.BOARD={
- "updated": "2026-12-24 22:27",
+ "updated": "2026-12-24 22:30",
  "start": "2026-08-01",
  "end": "2026-12-24",
  "final": false,
@@ -1089,10 +1089,16 @@ window.BOARD={
    "urls": [
     "http://www.tis.edu.mo"
    ],
-   "state": "pending",
+   "state": "checked",
    "campuses": [
     "157"
-   ]
+   ],
+   "sources": [
+    "https://tis.edu.mo/",
+    "https://tis.edu.mo/site",
+    "https://tis.edu.mo/search?q=tender"
+   ],
+   "note": "已核對校網首頁、網站地圖及站內搜尋；校網未設招標或採購公告欄，搜尋 tender、bid、quotation、招標、採購均無相關招標公告，期內未見招標或詢價公告。"
   },
   {
    "id": "167",
