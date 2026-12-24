@@ -213,11 +213,15 @@ window.BOARD={
    "urls": [
     "http://www.yuetwah.edu.mo"
    ],
-   "state": "pending",
+   "state": "checked",
    "campuses": [
     "064",
     "065"
-   ]
+   ],
+   "sources": [
+    "https://www.yuetwah.edu.mo/86/"
+   ],
+   "note": "已核對校方公告列表及相關招標、詢價 PDF；期內 2026-12-19 人工智能實驗教室及資訊設備公開招標（6 個可單獨投標子項目，按子項目分列）及 2026-10-07 活力校園體育設備書面詢價（已判給）。"
   },
   {
    "id": "022",
@@ -1311,6 +1315,72 @@ window.BOARD={
    "note": "項目編號 SC26-1189452、SC26-1190400；書面詢價，限獲邀請的三間公司（星光書店有限公司、正能量書房、一書齋）報價，須競投全部項目；交至高樓街 36 號；查詢伍思琪 28976464。",
    "file": "https://edm.edu.mo/wp-content/uploads/2026/12/%E6%B5%B7%E6%98%9F%E4%B8%AD%E5%AD%B8004%E5%8F%8A1652627%E5%AD%B8%E5%B9%B4%E9%96%B1%E8%AE%80%E6%8E%A8%E5%BB%A3_%E9%82%80%E8%AB%8B%E8%A9%A2%E5%83%B9%E5%85%AC%E5%87%BD.pdf",
    "id": "n09367f8261b"
+  },
+  {
+   "school": "021",
+   "method": "公開招標",
+   "category": "資訊及人工智能",
+   "published": "2026-12-19",
+   "deadline": "2027-01-09T12:00",
+   "title": "Minimax Token Plan",
+   "url": "https://www.yuetwah.edu.mo/86/pdf/26-27/26-27%E6%BE%B3%E9%96%80%E7%B2%B5%E8%8F%AF%E4%B8%AD%E5%AD%B8_2026-2027%E4%BA%BA%E5%B7%A5%E6%99%BA%E8%83%BD%E5%AF%A6%E9%A9%97%E6%95%99%E5%AE%A4%E5%8F%8A%E6%A0%A1%E8%88%8D%E8%88%88%E5%BB%BA%E8%88%87%E4%BF%AE%E8%91%BA%E5%8F%8A%E8%A8%AD%E5%82%99%E8%B3%BC%E7%BD%AE-%E8%B3%87%E8%A8%8A%E8%A8%AD%E5%82%99_Final.pdf",
+   "note": "公開招標子項目一（共 6 項，可單獨投標或兼投兼中）：Minimax M Plan／MiniMax Token Plan（Explore 方案，10 項，訂閱期 1 年）。招標期 12 月 19 日 09:00 至 2027 年 1 月 9 日 12:00；1 月 4 日 09:00 起收標，交粵華中學電腦部；1 月 12 日 14:30 開標。",
+   "id": "n02143e9a137"
+  },
+  {
+   "school": "021",
+   "method": "公開招標",
+   "category": "資訊及人工智能",
+   "published": "2026-12-19",
+   "deadline": "2027-01-09T12:00",
+   "title": "初一 F1 設計與應用科技課程套裝及配件",
+   "url": "https://www.yuetwah.edu.mo/86/pdf/26-27/26-27%E6%BE%B3%E9%96%80%E7%B2%B5%E8%8F%AF%E4%B8%AD%E5%AD%B8_2026-2027%E4%BA%BA%E5%B7%A5%E6%99%BA%E8%83%BD%E5%AF%A6%E9%A9%97%E6%95%99%E5%AE%A4%E5%8F%8A%E6%A0%A1%E8%88%8D%E8%88%88%E5%BB%BA%E8%88%87%E4%BF%AE%E8%91%BA%E5%8F%8A%E8%A8%AD%E5%82%99%E8%B3%BC%E7%BD%AE-%E8%B3%87%E8%A8%8A%E8%A8%AD%E5%82%99_Final.pdf",
+   "note": "公開招標子項目二（共 6 項，可單獨投標或兼投兼中）：mBot 教學套件 25 套。招標期 12 月 19 日 09:00 至 2027 年 1 月 9 日 12:00；1 月 4 日 09:00 起收標，交粵華中學電腦部；1 月 12 日 14:30 開標。",
+   "id": "n02192e77cde"
+  },
+  {
+   "school": "021",
+   "method": "公開招標",
+   "category": "資訊及人工智能",
+   "published": "2026-12-19",
+   "deadline": "2027-01-09T12:00",
+   "title": "ESP32 物聯網套件",
+   "url": "https://www.yuetwah.edu.mo/86/pdf/26-27/26-27%E6%BE%B3%E9%96%80%E7%B2%B5%E8%8F%AF%E4%B8%AD%E5%AD%B8_2026-2027%E4%BA%BA%E5%B7%A5%E6%99%BA%E8%83%BD%E5%AF%A6%E9%A9%97%E6%95%99%E5%AE%A4%E5%8F%8A%E6%A0%A1%E8%88%8D%E8%88%88%E5%BB%BA%E8%88%87%E4%BF%AE%E8%91%BA%E5%8F%8A%E8%A8%AD%E5%82%99%E8%B3%BC%E7%BD%AE-%E8%B3%87%E8%A8%8A%E8%A8%AD%E5%82%99_Final.pdf",
+   "note": "公開招標子項目三（共 6 項，可單獨投標或兼投兼中）：ESP32 物聯網套件 280 套。招標期 12 月 19 日 09:00 至 2027 年 1 月 9 日 12:00；1 月 4 日 09:00 起收標，交粵華中學電腦部；1 月 12 日 14:30 開標。",
+   "id": "n0213cc2904b"
+  },
+  {
+   "school": "021",
+   "method": "公開招標",
+   "category": "資訊及人工智能",
+   "published": "2026-12-19",
+   "deadline": "2027-01-09T12:00",
+   "title": "行空板人工智能套件",
+   "url": "https://www.yuetwah.edu.mo/86/pdf/26-27/26-27%E6%BE%B3%E9%96%80%E7%B2%B5%E8%8F%AF%E4%B8%AD%E5%AD%B8_2026-2027%E4%BA%BA%E5%B7%A5%E6%99%BA%E8%83%BD%E5%AF%A6%E9%A9%97%E6%95%99%E5%AE%A4%E5%8F%8A%E6%A0%A1%E8%88%8D%E8%88%88%E5%BB%BA%E8%88%87%E4%BF%AE%E8%91%BA%E5%8F%8A%E8%A8%AD%E5%82%99%E8%B3%BC%E7%BD%AE-%E8%B3%87%E8%A8%8A%E8%A8%AD%E5%82%99_Final.pdf",
+   "note": "公開招標子項目四（共 6 項，可單獨投標或兼投兼中）：行空板人工智能套件（DFRobot UNIHIKER M10）5 套。招標期 12 月 19 日 09:00 至 2027 年 1 月 9 日 12:00；1 月 4 日 09:00 起收標，交粵華中學電腦部；1 月 12 日 14:30 開標。",
+   "id": "n021dfaf8e4a"
+  },
+  {
+   "school": "021",
+   "method": "公開招標",
+   "category": "資訊及人工智能",
+   "published": "2026-12-19",
+   "deadline": "2027-01-09T12:00",
+   "title": "掃瞄器",
+   "url": "https://www.yuetwah.edu.mo/86/pdf/26-27/26-27%E6%BE%B3%E9%96%80%E7%B2%B5%E8%8F%AF%E4%B8%AD%E5%AD%B8_2026-2027%E4%BA%BA%E5%B7%A5%E6%99%BA%E8%83%BD%E5%AF%A6%E9%A9%97%E6%95%99%E5%AE%A4%E5%8F%8A%E6%A0%A1%E8%88%8D%E8%88%88%E5%BB%BA%E8%88%87%E4%BF%AE%E8%91%BA%E5%8F%8A%E8%A8%AD%E5%82%99%E8%B3%BC%E7%BD%AE-%E8%B3%87%E8%A8%8A%E8%A8%AD%E5%82%99_Final.pdf",
+   "note": "公開招標子項目五（共 6 項，可單獨投標或兼投兼中）：饋紙式掃瞄器 1 台（參考型號 RICOH fi-8800U）。招標期 12 月 19 日 09:00 至 2027 年 1 月 9 日 12:00；1 月 4 日 09:00 起收標，交粵華中學電腦部；1 月 12 日 14:30 開標。",
+   "id": "n02172758cd8"
+  },
+  {
+   "school": "021",
+   "method": "公開招標",
+   "category": "資訊及人工智能",
+   "published": "2026-12-19",
+   "deadline": "2027-01-09T12:00",
+   "title": "學生電腦",
+   "url": "https://www.yuetwah.edu.mo/86/pdf/26-27/26-27%E6%BE%B3%E9%96%80%E7%B2%B5%E8%8F%AF%E4%B8%AD%E5%AD%B8_2026-2027%E4%BA%BA%E5%B7%A5%E6%99%BA%E8%83%BD%E5%AF%A6%E9%A9%97%E6%95%99%E5%AE%A4%E5%8F%8A%E6%A0%A1%E8%88%8D%E8%88%88%E5%BB%BA%E8%88%87%E4%BF%AE%E8%91%BA%E5%8F%8A%E8%A8%AD%E5%82%99%E8%B3%BC%E7%BD%AE-%E8%B3%87%E8%A8%8A%E8%A8%AD%E5%82%99_Final.pdf",
+   "note": "公開招標子項目六（共 6 項，可單獨投標或兼投兼中）：學生手提電腦 72 台（6.1、6.2 各 36 台）、辦公室軟件及還原軟件各 72 套；須提供原廠港澳行貨證明。招標期 12 月 19 日 09:00 至 2027 年 1 月 9 日 12:00；1 月 4 日 09:00 起收標，交粵華中學電腦部；1 月 12 日 14:30 開標。",
+   "id": "n0216f5a9158"
   },
   {
    "school": "048",
@@ -3225,6 +3295,19 @@ window.BOARD={
    "note": "招標項目 SC26-1192241；同一公告 6 個招標項目之一（可全部或部分競投）；購置 165 校部小學部人工智能實驗教室設備（M26-0005938092，樂高 SPIKE 科創基礎套裝 17 套）；交至高樓街 36 號總務部；開標 2026-10-30 10:00。",
    "file": "https://edm.edu.mo/wp-content/uploads/2026/10/%E6%B5%B7%E6%98%9F%E4%B8%AD%E5%AD%B8004%E5%8F%8A16520262027%E5%AD%B8%E6%A0%A1%E5%B9%B4%E5%BA%A6%E6%A0%A1%E8%88%8D%E8%88%88%E5%BB%BA%E8%88%87%E4%BF%AE%E8%91%BA%E5%8F%8A%E8%A8%AD%E5%82%99%E8%B3%BC%E7%BD%AE%E3%80%81%E4%BA%BA%E5%B7%A5%E6%99%BA%E8%83%BD%E5%AF%A6%E9%A9%97%E6%95%99%E5%AE%A4_%E6%8B%9B%E6%A8%99%E5%85%AC%E5%91%8A.pdf",
    "id": "n093b07db771"
+  },
+  {
+   "school": "021",
+   "method": "書面詢價",
+   "category": "體育用品",
+   "published": "2026-10-07",
+   "deadline": "2026-10-21T16:00",
+   "title": "活力校園體育設備（正課）",
+   "url": "https://www.yuetwah.edu.mo/86/pdf/26-27/%E7%B2%B5%E8%8F%AF%E4%B8%AD%E5%AD%B8%E9%AB%94%E8%82%B2%E8%A8%AD%E5%82%99_%E6%AD%A3%E8%AA%B2_%E8%A9%A2%E5%83%B9%E6%96%87%E4%BB%B6A_%E5%85%A8%E5%A5%9701.pdf",
+   "note": "SC26-1190653／M26-0005949567；智慧體育一體機（含所需配件）及智慧體育管理系統（含本地伺服器服務）；10 月 21 日 16:00 前交明我樓 6 樓總務處，10 月 22 日不公開開標；11 月 19 日判給展澳科技有限公司（一體機 50,000 元、管理系統 60,000 元）。",
+   "label": "已公佈判給結果",
+   "closed": true,
+   "id": "n021b77a11dc"
   },
   {
    "school": "064",
