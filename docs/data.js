@@ -1155,12 +1155,16 @@ window.BOARD={
    "urls": [
     "http://www.cdsj6.edu.mo"
    ],
-   "state": "pending",
+   "state": "partial",
    "campuses": [
     "180",
     "181",
     "182"
-   ]
+   ],
+   "sources": [
+    "http://www.cdsj6.edu.mo/%E6%9B%B8%E9%9D%A2%E8%A9%A2%E5%83%B9%E5%8F%8A%E5%85%AC%E9%96%8B%E6%8B%9B%E6%A8%99%E7%9B%B8%E9%97%9C%E8%B3%87%E8%A8%8A"
+   ],
+   "note": "已核對「書面詢價及公開招標相關資訊」頁（2026/2027 學年共 8 項）。期內只見 2 份公開招標公告（深圳光明高中、高三畢業旅行）及其中 2 份判給結果；另 4 項僅見判給結果（武漢教學人員團、購買體育設備、購置中高櫃、購置長枱），未見原採購公告，不另收。附件存於 Google Drive，本網未能連線（連線逾時），截標時間及開標詳情未能核對。"
   },
   {
    "id": "195",
@@ -3153,6 +3157,32 @@ window.BOARD={
    "label": "已公佈判給結果",
    "closed": true,
    "id": "n168e0ade4b4"
+  },
+  {
+   "school": "188",
+   "method": "公開招標",
+   "category": "交流及旅行",
+   "published": "2026-09-23",
+   "title": "深圳光明區高級中學姐妹校交流",
+   "url": "http://www.cdsj6.edu.mo/%E6%9B%B8%E9%9D%A2%E8%A9%A2%E5%83%B9%E5%8F%8A%E5%85%AC%E9%96%8B%E6%8B%9B%E6%A8%99%E7%9B%B8%E9%97%9C%E8%B3%87%E8%A8%8A/20262027%E5%AD%B8%E5%B9%B4/2026-09-23-%E6%B7%B1%E5%9C%B3%E5%85%89%E6%98%8E%E9%AB%98%E4%B8%AD%E5%85%AC%E9%96%8B%E6%8B%9B%E6%A8%99",
+   "note": "頁面標題為「深圳光明高中公開招標」；2026-10-22 已公佈判給結果（〈深圳光明區高級中學姐妹校交流判給結果〉）。附件 PDF 未能讀取，截標時間不詳。",
+   "file": "https://drive.google.com/uc?id=1xUrDgO2VMbGifMCFHO2D9KeQlavmUFrf&export=download",
+   "label": "已公佈判給結果",
+   "closed": true,
+   "id": "n188f2804db4"
+  },
+  {
+   "school": "188",
+   "method": "公開招標",
+   "category": "交流及旅行",
+   "published": "2026-09-23",
+   "title": "高三畢業旅行",
+   "url": "http://www.cdsj6.edu.mo/%E6%9B%B8%E9%9D%A2%E8%A9%A2%E5%83%B9%E5%8F%8A%E5%85%AC%E9%96%8B%E6%8B%9B%E6%A8%99%E7%9B%B8%E9%97%9C%E8%B3%87%E8%A8%8A/20262027%E5%AD%B8%E5%B9%B4/2026-09-23-%E9%AB%98%E4%B8%89%E7%95%A2%E6%A5%AD%E6%97%85%E8%A1%8C%E5%85%AC%E9%96%8B%E6%8B%9B%E6%A8%99",
+   "note": "2026-10-22 已公佈判給結果（〈高三畢業旅行判給結果〉）。附件 PDF 未能讀取，截標時間不詳。",
+   "file": "https://drive.google.com/uc?id=1GM0Nhd_GlxGTM34A94Wm2R0wV1z4QIwl&export=download",
+   "label": "已公佈判給結果",
+   "closed": true,
+   "id": "n188c25da945"
   },
   {
    "school": "064",
