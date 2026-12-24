@@ -265,11 +265,18 @@ window.BOARD={
    "urls": [
     "https://www.cdsj5.edu.mo"
    ],
-   "state": "pending",
+   "state": "checked",
    "campuses": [
     "051",
     "107"
-   ]
+   ],
+   "sources": [
+    "https://www.cdsj5.edu.mo/cht/include/resource/tender/2026",
+    "https://www.cdsj5.edu.mo/cht/include/campus/detail/?category=%E6%8E%A1%E8%B3%BC%E6%8B%9B%E6%A8%99&j=2015",
+    "https://www.cdsj5.edu.mo/cht/include/campus/detail/?category=%E6%8E%A1%E8%B3%BC%E6%8B%9B%E6%A8%99&j=1991",
+    "https://www.cdsj5.edu.mo/cht/include/campus/detail/?category=%E6%8E%A1%E8%B3%BC%E6%8B%9B%E6%A8%99&j=1820"
+   ],
+   "note": "已核對 2026/2027 學年採購/招標列表及詳情；期內 4 項。另 T003 外出交流團招標公告於 6 月 15 日（7 月 6 日截止、7 月 7 日開標），9 月 1 日僅公佈判給結果，屬期前招標，不另計；2025/2026 學年列表無期內公告。"
   },
   {
    "id": "043",
@@ -1467,6 +1474,18 @@ window.BOARD={
    "id": "n1310bbb9345"
   },
   {
+   "school": "042",
+   "method": "公開招標",
+   "category": "校舍工程",
+   "published": "2026-12-01",
+   "deadline": "2027-01-18T12:00",
+   "title": "校舍修葺工程",
+   "url": "https://www.cdsj5.edu.mo/cht/include/campus/detail/?category=%E6%8E%A1%E8%B3%BC%E6%8B%9B%E6%A8%99&j=2015",
+   "note": "CDSJ5/2627/T005；可競投全部或部份項目，須親臨本校遞交。辦公日 09:30–12:00、14:00–16:00 收標，截標日只收到中午 12:00；開標 2027-01-19 10:00，投標公司須派員出席。",
+   "file": "https://www.cdsj5.edu.mo/cht/images/pdf/4014/2/2627%E5%AD%B8%E5%B9%B4_%E6%A0%A1%E8%88%8D%E4%BF%AE%E8%91%BA_%E5%85%AC%E5%91%8A.pdf",
+   "id": "n042c3e708e3"
+  },
+  {
    "school": "081",
    "method": "公開招標",
    "category": "交流及旅行",
@@ -1558,6 +1577,34 @@ window.BOARD={
    "url": "https://www.louhau.edu.mo/www/bidding/p/2026-2027%E5%AD%B8%E5%B9%B4%E5%8B%9E%E6%A0%A1%E4%B8%AD%E5%AD%B8%E9%99%84%E5%B1%AC%E5%B0%8F%E5%AD%B8-%E6%A0%A1%E8%88%8D%E8%88%88%E5%BB%BA%E8%88%87%E4%BF%AE%E8%91%BA%E5%8F%8A%E8%A8%AD%E5%82%99%E8%B3%BC%E7%BD%AE-%E5%85%B6%E4%BB%96%E8%A8%AD%E5%82%99%E6%8B%9B%E6%A8%99(%E6%9B%B8%E9%9D%A2%E8%A9%A2%E5%83%B9).pdf",
    "note": "同一招標文件包含 SC26-1191525（三丁、三戊、三己班學生檯椅更換）及 SC26-1191743（北教學樓課室更換喇叭）；截止 2026-12-17 17:00；開標 2026-12-28。",
    "id": "n0124b1b25c6"
+  },
+  {
+   "school": "042",
+   "method": "書面詢價",
+   "category": "圖書教材",
+   "published": "2026-11-18",
+   "deadline": "2026-12-02T10:00",
+   "title": "閱讀推廣紙本圖書（中文部）",
+   "url": "https://www.cdsj5.edu.mo/cht/include/campus/detail/?category=%E6%8E%A1%E8%B3%BC%E6%8B%9B%E6%A8%99&j=1992",
+   "note": "中文部 652 項圖書；書面詢價期 2026-11-18 10:00 至 12-02 10:00，可供應圖書須達總數 50% 或以上方納入評審；12 月 2 日公佈開標結果、12 月 14 日更新詢價結果。",
+   "file": "https://www.cdsj5.edu.mo/cht/images/pdf/3991/2/2026_2027%E5%AD%B8%E5%B9%B4%E9%96%B1%E8%AE%80%E6%8E%A8%E5%BB%A3-%20%E7%B4%99%E6%9C%AC%E5%9C%96%E6%9B%B8%E8%B3%BC%E7%BD%AE%E6%9B%B8%E9%9D%A2%E8%A9%A2%E5%83%B9%E5%85%AC%E5%91%8A_%E4%B8%AD%E6%96%87%E9%83%A8.pdf",
+   "label": "已公佈詢價結果",
+   "closed": true,
+   "id": "n0422b80d127"
+  },
+  {
+   "school": "042",
+   "method": "書面詢價",
+   "category": "圖書教材",
+   "published": "2026-11-18",
+   "deadline": "2026-12-02T10:00",
+   "title": "閱讀推廣紙本圖書（英文部）",
+   "url": "https://www.cdsj5.edu.mo/cht/include/campus/detail/?category=%E6%8E%A1%E8%B3%BC%E6%8B%9B%E6%A8%99&j=1991",
+   "note": "英文部 333 項圖書；書面詢價期 2026-11-18 10:00 至 12-02 10:00，可供應圖書須達總數 50% 或以上方納入評審；中、英文部須分別裝訂及密封遞交；12 月 2 日公佈開標結果、12 月 14 日更新詢價結果。",
+   "file": "https://www.cdsj5.edu.mo/cht/images/pdf/3990/2/2026_2027%E5%AD%B8%E5%B9%B4%E9%96%B1%E8%AE%80%E6%8E%A8%E5%BB%A3-%20%E7%B4%99%E6%9C%AC%E5%9C%96%E6%9B%B8%E8%B3%BC%E7%BD%AE%E6%9B%B8%E9%9D%A2%E8%A9%A2%E5%83%B9%E5%85%AC%E5%91%8A_%E8%8B%B1%E6%96%87%E9%83%A8.pdf",
+   "label": "已公佈詢價結果",
+   "closed": true,
+   "id": "n04277ab062a"
   },
   {
    "school": "111",
@@ -2430,6 +2477,20 @@ window.BOARD={
    "note": "同一份招標文件涵蓋五類採購（SC26-1190685、SC26-1192071、SC26-1192082、SC26-1190450、SC26-1190449）；10 月 26 日 16:00 開標。",
    "file": "https://www.esf.edu.mo/images/2026Schoolnews/1001/2026-2027%E5%AD%B8%E5%B9%B4%E6%A0%A1%E8%88%8D%E8%88%88%E5%BB%BA%E8%88%87%E4%BF%AE%E8%91%BA%E5%8F%8A%E8%A8%AD%E5%82%99%E8%B3%BC%E7%BD%AE%20%E5%85%AC%E9%96%8B%E6%8B%9B%E6%A8%99.pdf",
    "id": "n0060ac46f98"
+  },
+  {
+   "school": "042",
+   "method": "公開招標",
+   "category": "資訊及人工智能",
+   "published": "2026-09-30",
+   "deadline": "2026-10-20T12:00",
+   "title": "資訊設備及人工智能實驗教室",
+   "url": "https://www.cdsj5.edu.mo/cht/include/campus/detail/?category=%E6%8E%A1%E8%B3%BC%E6%8B%9B%E6%A8%99&j=1926",
+   "note": "CDSJ5/2627/T004；可競投全部或部份項目；辦公日 09:30–12:00、14:00–16:00 收標，截止 10 月 20 日 12:00；10 月 21 日 15:00 開標，11 月 9 日公佈判給結果。",
+   "file": "https://www.cdsj5.edu.mo/cht/images/pdf/3925/2/%E8%B3%87%E8%A8%8A%E6%8A%95%E6%A8%99%E7%B0%A1%E4%BB%8B.pdf",
+   "label": "已公佈判給結果",
+   "closed": true,
+   "id": "n0425b228d74"
   },
   {
    "school": "075",
