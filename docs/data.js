@@ -710,7 +710,12 @@ window.BOARD={
    "urls": [
     "http://www.mss.edu.mo"
    ],
-   "state": "pending"
+   "state": "checked",
+   "sources": [
+    "https://www.mss.edu.mo/schoolinf/info/1473-tender2627",
+    "https://www.mss.edu.mo/schoolinf/info/1423-tender2526"
+   ],
+   "note": "已核對 2026-2027 及 2025-2026 招標公示；期內 7 項（2026-2027 第 2–8 項）。2026-2027 第 1 項邀請書於 2026-07-23 簽署（頁面公示日期誤植 2026-10-26），屬期前招標；2025-2026 第 18 項原公告 2026-07-14，期內僅見結果，均未收。"
   },
   {
    "id": "182",
@@ -1078,6 +1083,18 @@ window.BOARD={
    "id": "n0464cbef18c"
   },
   {
+   "school": "168",
+   "method": "公開招標",
+   "category": "資訊及人工智能",
+   "published": "2026-11-05",
+   "deadline": "2026-11-25T20:30",
+   "title": "人工智能實驗教室",
+   "url": "https://www.mss.edu.mo/schoolinf/info/1473-tender2627",
+   "note": "報價書編號 MSS/QUOTE/2026103001；親臨交標至中土大廈9樓；開標 2026-11-26 13:30；截至 12/24 未見結果。",
+   "file": "https://www.mss.edu.mo/images/tender/MSSQUOTE2026103001/2026-2027_SC26-11900242_%E4%BA%BA%E5%B7%A5%E6%99%BA%E8%83%BD%E5%AF%A6%E9%A9%97%E6%95%99%E5%AE%A4_%E5%85%AC%E9%96%8B%E6%8B%9B%E6%A8%99%E5%85%AC%E5%91%8A%EF%BC%88%E5%A0%B1%E5%83%B9%E6%9B%B8%E7%B7%A8%E8%99%9F%EF%BC%9AMSSQUOTE2026103001).pdf",
+   "id": "n168b781ea44"
+  },
+  {
    "school": "002",
    "method": "公開招標",
    "category": "設備及家具",
@@ -1160,6 +1177,18 @@ window.BOARD={
    "label": "已公佈甄選結果",
    "closed": true,
    "id": "n0838630024f"
+  },
+  {
+   "school": "168",
+   "method": "書面詢價",
+   "category": "設備及家具",
+   "published": "2026-10-26",
+   "deadline": "2026-11-11T20:30",
+   "title": "其他設備（特別室）（第一次書面詢價）",
+   "url": "https://www.mss.edu.mo/schoolinf/info/1473-tender2627",
+   "note": "報價書編號 MSS/QUOTE/2026102001；以書面報價邀請書邀請公司報價，電郵 mssedu88@gmail.com；可整批或分批考慮；截至 12/24 未見結果。",
+   "file": "https://www.mss.edu.mo/images/tender/2026102001/2026-2027_%E6%A0%A1%E8%88%8D%E8%88%88%E5%BB%BA%E8%88%87%E4%BF%AE%E8%91%BA%E5%8F%8A%E8%A8%AD%E5%82%99%E8%B3%BC%E7%BD%AE%20-%20[SC26-1189330]%E5%85%B6%E4%BB%96%E8%A8%AD%E5%82%99(%E7%89%B9%E5%88%A5%E5%AE%A4)_%E6%9B%B8%E9%9D%A2%E8%A9%A2%E5%83%B9%E9%82%80%E8%AB%8B%E6%9B%B8.pdf",
+   "id": "n1689c17db08"
   },
   {
    "school": "087",
@@ -1489,6 +1518,20 @@ window.BOARD={
    "id": "n0060ac46f98"
   },
   {
+   "school": "168",
+   "method": "書面詢價",
+   "category": "交流及旅行",
+   "published": "2026-09-30",
+   "deadline": "2026-10-16T20:30",
+   "title": "高中畢業旅行行程服務",
+   "url": "https://www.mss.edu.mo/schoolinf/info/1473-tender2627",
+   "note": "報價書編號 MSS/QUOTE/2026092901；以書面報價邀請書邀請公司報價，電郵 mssedu88@gmail.com；開標 2026-10-23、判給 2026-10-28。",
+   "file": "https://www.mss.edu.mo/images/tender/2026092901/%E6%9B%B8%E9%9D%A2%E8%A9%A2%E5%83%B9%E9%82%80%E8%AB%8B%E6%9B%B8_2026-2027%E5%AD%B8%E5%B9%B4_[SC25-1185432]%E9%AB%98%E4%B8%AD%E7%95%A2%E6%A5%AD%E6%97%85%E8%A1%8C(%E5%A0%B1%E5%83%B9%E6%9B%B8%E7%B7%A8%E8%99%9F%EF%BC%9Amssquote).pdf",
+   "label": "已公佈判給結果",
+   "closed": true,
+   "id": "n1680529056e"
+  },
+  {
    "school": "131",
    "method": "書面詢價",
    "category": "影音及監控",
@@ -1513,6 +1556,34 @@ window.BOARD={
    "label": "已公佈判給結果",
    "closed": true,
    "id": "n131f8dff30e"
+  },
+  {
+   "school": "168",
+   "method": "公開招標",
+   "category": "資訊及人工智能",
+   "published": "2026-09-24",
+   "deadline": "2026-10-20T20:30",
+   "title": "資訊設備購置服務",
+   "url": "https://www.mss.edu.mo/schoolinf/info/1473-tender2627",
+   "note": "報價書編號 MSS/QUOTE/2026092101；開標 2026-10-21 13:30；判給結果 2026-11-25 公佈。",
+   "file": "https://www.mss.edu.mo/images/tender/MSS/QUOTE/2026092101/2026-2027_SC26-1189282_%E6%A0%A1%E8%88%8D%E8%88%88%E5%BB%BA%E8%88%87%E4%BF%AE%E8%91%BA%E5%8F%8A%E8%A8%AD%E5%82%99%E8%B3%BC%E7%BD%AE_%E8%B3%87%E8%A8%8A%E8%A8%AD%E5%82%99(%E5%85%AC%E9%96%8B%E6%8B%9B%E6%A8%99)_%E5%85%AC%E9%96%8B%E6%8B%9B%E6%A8%99%E5%85%AC%E5%91%8A.pdf",
+   "label": "已公佈判給結果",
+   "closed": true,
+   "id": "n168b36587b3"
+  },
+  {
+   "school": "168",
+   "method": "公開招標",
+   "category": "交流及旅行",
+   "published": "2026-09-23",
+   "deadline": "2026-10-21T20:30",
+   "title": "參訪或學習交流活動（第一次招標）",
+   "url": "https://www.mss.edu.mo/schoolinf/info/1473-tender2627",
+   "note": "報價書編號 MSSQUOTE2026091601；開標 2026-10-22 13:30；判給結果 2026-11-09 公佈。",
+   "file": "https://www.mss.edu.mo/images/tender/MSSQUOTE2026091601/26-27%E5%AD%B8%E5%B9%B4_%E5%8F%83%E8%A8%AA%E6%88%96%E5%AD%B8%E7%BF%92%E4%BA%A4%E6%B5%81%E6%B4%BB%E5%8B%95_%E7%AC%AC%E4%B8%80%E6%AC%A1%E5%85%AC%E9%96%8B%E6%8B%9B%E6%A8%99%E5%85%AC%E5%91%8A%EF%BC%88%E5%A0%B1%E5%83%B9%E6%9B%B8%E7%B7%A8%E8%99%9F%EF%BC%9AMSSQUOTE2026091601).pdf",
+   "label": "已公佈判給結果",
+   "closed": true,
+   "id": "n168e0ade4b4"
   },
   {
    "school": "089",
@@ -1597,6 +1668,20 @@ window.BOARD={
    "label": "已公佈判給結果",
    "closed": true,
    "id": "n0304e3f4935"
+  },
+  {
+   "school": "168",
+   "method": "書面詢價",
+   "category": "體育用品",
+   "published": "2026-09-17",
+   "deadline": "2026-09-28T20:30",
+   "title": "體育設備購置（第一次詢價）",
+   "url": "https://www.mss.edu.mo/schoolinf/info/1473-tender2627",
+   "note": "報價書編號 MSS/QUOTE/2026090701；以書面報價邀請書邀請公司報價，電郵 mssedu88@gmail.com；開標結果 2026-11-03 公佈。",
+   "file": "https://www.mss.edu.mo/images/tender/chuang-xin-zhong-xue-ti-yu-she-bei-gou-zhi-di-yi-ci-shu-mian-xun-jia/%E9%AB%94%E8%82%B2%E8%A8%AD%E5%82%99%E8%B3%BC%E7%BD%AE_%E7%AC%AC%E4%B8%80%E6%AC%A1%E6%9B%B8%E9%9D%A2%E8%A9%A2%E5%83%B9%E9%82%80%E8%AB%8B%E6%9B%B8.pdf",
+   "label": "已公佈開標結果",
+   "closed": true,
+   "id": "n168c10abf8f"
   },
   {
    "school": "044",
@@ -2186,6 +2271,20 @@ window.BOARD={
    "label": "流標結果",
    "closed": true,
    "id": "n087c8ab0616"
+  },
+  {
+   "school": "168",
+   "method": "公開招標",
+   "category": "資訊及人工智能",
+   "published": "2026-08-05",
+   "deadline": "2026-08-25T20:30",
+   "title": "資訊設備（暑期）購置",
+   "url": "https://www.mss.edu.mo/schoolinf/info/1473-tender2627",
+   "note": "報價書編號 MSS/QUOTE/2026080501；開標 2026-08-26 13:00；判給結果 2026-08-31 公佈。",
+   "file": "https://www.mss.edu.mo/images/tender/2026080501/%E5%85%AC%E9%96%8B%E6%8B%9B%E6%A8%99%E9%82%80%E8%AB%8B%E5%87%BD_2026-2027_%E6%A0%A1%E8%88%8D%E8%88%88%E5%BB%BA%E8%88%87%E4%BF%AE%E8%91%BA%E5%8F%8A%E8%A8%AD%E5%82%99%E8%B3%BC%E7%BD%AE%20-%20[SC26-1189334]%EF%BC%8D%E8%B3%87%E8%A8%8A%E8%A8%AD%E5%82%99(%E6%9A%91%E6%9C%9F).pdf",
+   "label": "已公佈判給結果",
+   "closed": true,
+   "id": "n168daa70695"
   },
   {
    "school": "096",
