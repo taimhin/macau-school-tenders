@@ -1,5 +1,5 @@
 window.BOARD={
- "updated": "2026-12-24 22:18",
+ "updated": "2026-12-24 22:19",
  "start": "2026-08-01",
  "end": "2026-12-24",
  "final": false,
@@ -17,7 +17,11 @@ window.BOARD={
     "https://www.puiching.edu.mo/site/category/tenders/",
     "https://coloane.puiching.edu.mo/other-information-and-procurement/"
    ],
-   "note": "已核對高士德校部及路環校部公告（2610、2611、2612 及路環校部圖書書面詢價）；2612 兩校部共用同一公告。"
+   "note": "已核對高士德校部及路環校部公告（2610、2611、2612 及路環校部圖書書面詢價）；2612 兩校部共用同一公告。",
+   "campuses": [
+    "032",
+    "188"
+   ]
   },
   {
    "id": "004",
@@ -26,7 +30,11 @@ window.BOARD={
    "urls": [
     "http://www.kaoyip.edu.mo"
    ],
-   "state": "pending"
+   "state": "pending",
+   "campuses": [
+    "019",
+    "170"
+   ]
   },
   {
    "id": "005",
@@ -35,7 +43,10 @@ window.BOARD={
    "urls": [
     "http://www.lingnan.edu.mo/"
    ],
-   "state": "pending"
+   "state": "pending",
+   "campuses": [
+    "026"
+   ]
   },
   {
    "id": "006",
@@ -49,7 +60,11 @@ window.BOARD={
     "https://www.esf.edu.mo/tender/page/0.html",
     "https://www.esf.edu.mo/tender_detail/article/muo4pf90.html"
    ],
-   "note": "已核對招標文件列表；期內 1 項公開招標。另有 11 月 16 日「2026-2027學年外訪活動供應商詢價判給結果」，校網未見原詢價公告，未收；7 月 12 日暑期工程公開招標屬期前公告（8 至 9 月公佈判給結果），未收。"
+   "note": "已核對招標文件列表；期內 1 項公開招標。另有 11 月 16 日「2026-2027學年外訪活動供應商詢價判給結果」，校網未見原詢價公告，未收；7 月 12 日暑期工程公開招標屬期前公告（8 至 9 月公佈判給結果），未收。",
+   "campuses": [
+    "055",
+    "187"
+   ]
   },
   {
    "id": "008",
@@ -62,7 +77,11 @@ window.BOARD={
    "sources": [
     "https://www.tongnam.edu.mo/tender"
    ],
-   "note": "已核對「書面詢價及公開招標」列表全部 4 頁；期內 12 月 16 日三則公告（研學活動 1 項、人工智能實驗教室 1 項、活力校園體育設備按 A／B 兩項分列），未見期內其他招標；7 月 1 日及 6 月 18 日公告屬期前，其後判給結果不計入。"
+   "note": "已核對「書面詢價及公開招標」列表全部 4 頁；期內 12 月 16 日三則公告（研學活動 1 項、人工智能實驗教室 1 項、活力校園體育設備按 A／B 兩項分列），未見期內其他招標；7 月 1 日及 6 月 18 日公告屬期前，其後判給結果不計入。",
+   "campuses": [
+    "060",
+    "153"
+   ]
   },
   {
    "id": "012",
@@ -77,7 +96,12 @@ window.BOARD={
     "https://www.louhau.edu.mo/www/bidding/p.htm",
     "https://www.louhau.edu.mo/www/bidding/k.htm"
    ],
-   "note": "已核對中學、附屬小學及附屬幼稚園招標頁；期內 18 項（中學 9、小學 5、幼稚園 4）。暑期／暑假項目（中學其他設備及資訊設備、小學部校舍修葺、幼稚園科普教育設備及資訊設備）原招標均於 2026 年 6–7 月發布／截止，未收（幼稚園科普教育設備 8/26 始見判給結果）。小學資訊設備更新版同一招標文件含兩個可分別投標項目，按同一招標編號合併為一條。"
+   "note": "已核對中學、附屬小學及附屬幼稚園招標頁；期內 18 項（中學 9、小學 5、幼稚園 4）。暑期／暑假項目（中學其他設備及資訊設備、小學部校舍修葺、幼稚園科普教育設備及資訊設備）原招標均於 2026 年 6–7 月發布／截止，未收（幼稚園科普教育設備 8/26 始見判給結果）。小學資訊設備更新版同一招標文件含兩個可分別投標項目，按同一招標編號合併為一條。",
+   "campuses": [
+    "008",
+    "009",
+    "010"
+   ]
   },
   {
    "id": "014",
@@ -86,7 +110,13 @@ window.BOARD={
    "urls": [
     "https://www.cdsj.edu.mo"
    ],
-   "state": "pending"
+   "state": "pending",
+   "campuses": [
+    "047",
+    "049",
+    "050",
+    "179"
+   ]
   },
   {
    "id": "017",
@@ -96,7 +126,13 @@ window.BOARD={
     "http://caritaskg.wixsite.com/homepage",
     "http://www.brito.edu.mo"
    ],
-   "state": "pending"
+   "state": "pending",
+   "campuses": [
+    "074",
+    "121",
+    "177",
+    "189"
+   ]
   },
   {
    "id": "018",
@@ -105,7 +141,10 @@ window.BOARD={
    "urls": [
     "http://www.edlv.edu.mo"
    ],
-   "state": "pending"
+   "state": "pending",
+   "campuses": [
+    "073"
+   ]
   },
   {
    "id": "019",
@@ -114,7 +153,10 @@ window.BOARD={
    "urls": [
     "http://www.cskphc.edu.mo/"
    ],
-   "state": "pending"
+   "state": "pending",
+   "campuses": [
+    "030"
+   ]
   },
   {
    "id": "020",
@@ -123,7 +165,10 @@ window.BOARD={
    "urls": [
     "http://www.mbc.edu.mo"
    ],
-   "state": "pending"
+   "state": "pending",
+   "campuses": [
+    "159"
+   ]
   },
   {
    "id": "021",
@@ -132,7 +177,11 @@ window.BOARD={
    "urls": [
     "http://www.yuetwah.edu.mo"
    ],
-   "state": "pending"
+   "state": "pending",
+   "campuses": [
+    "064",
+    "065"
+   ]
   },
   {
    "id": "022",
@@ -141,7 +190,10 @@ window.BOARD={
    "urls": [
     "http://www.lfpc.edu.mo"
    ],
-   "state": "pending"
+   "state": "pending",
+   "campuses": [
+    "025"
+   ]
   },
   {
    "id": "023",
@@ -150,7 +202,10 @@ window.BOARD={
    "urls": [
     "http://www.stanthonysmacau.com"
    ],
-   "state": "pending"
+   "state": "pending",
+   "campuses": [
+    "081"
+   ]
   },
   {
    "id": "026",
@@ -158,7 +213,10 @@ window.BOARD={
    "address": "里斯本街299、371、387號",
    "urls": [],
    "state": "missing",
-   "note": "教青局名錄未列網址，無官網可核對。"
+   "note": "教青局名錄未列網址，無官網可核對。",
+   "campuses": [
+    "075"
+   ]
   },
   {
    "id": "030",
@@ -171,7 +229,10 @@ window.BOARD={
    "sources": [
     "https://www.hoifai.edu.mo/tender"
    ],
-   "note": "已核對招標公告共 3 頁；期內 3 項公開招標，判給結果分別於 10 月 12、16、28 日公佈。"
+   "note": "已核對招標公告共 3 頁；期內 3 項公開招標，判給結果分別於 10 月 12、16、28 日公佈。",
+   "campuses": [
+    "079"
+   ]
   },
   {
    "id": "034",
@@ -184,7 +245,10 @@ window.BOARD={
    "sources": [
     "https://www.kaichi.edu.mo/"
    ],
-   "note": "官網只轉址至 Linktree（linktr.ee/kaichi1989），未能讀取，亦未見招標或採購欄目。"
+   "note": "官網只轉址至 Linktree（linktr.ee/kaichi1989），未能讀取，亦未見招標或採購欄目。",
+   "campuses": [
+    "083"
+   ]
   },
   {
    "id": "042",
@@ -193,7 +257,11 @@ window.BOARD={
    "urls": [
     "https://www.cdsj5.edu.mo"
    ],
-   "state": "pending"
+   "state": "pending",
+   "campuses": [
+    "051",
+    "107"
+   ]
   },
   {
    "id": "043",
@@ -202,7 +270,10 @@ window.BOARD={
    "urls": [
     "http://www.phcsuc.edu.mo"
    ],
-   "state": "pending"
+   "state": "pending",
+   "campuses": [
+    "031"
+   ]
   },
   {
    "id": "044",
@@ -215,7 +286,10 @@ window.BOARD={
    "sources": [
     "https://www.fatima.edu.mo/zh-Hant/notices"
    ],
-   "note": "已核對學校通告（招標標籤）。另有「校舍修葺及設備購置公開招標（非暑期項目）」判給結果（9 月 22 日），但網上未見期內原招標公告，不計入。"
+   "note": "已核對學校通告（招標標籤）。另有「校舍修葺及設備購置公開招標（非暑期項目）」判給結果（9 月 22 日），但網上未見期內原招標公告，不計入。",
+   "campuses": [
+    "029"
+   ]
   },
   {
    "id": "046",
@@ -231,7 +305,10 @@ window.BOARD={
     "https://www.chongtak.edu.mo/page-68",
     "https://www.chongtak.edu.mo/page-73"
    ],
-   "note": "已核對 2026/2027 學年招標項目兩頁（13 項）。507 參訪或學習交流公開招標分項目一至三，各項分別判給並於 12 月 3 日公佈結果；12 月圖書詢價的遞交要求見附件第 11 頁第 13 點。"
+   "note": "已核對 2026/2027 學年招標項目兩頁（13 項）。507 參訪或學習交流公開招標分項目一至三，各項分別判給並於 12 月 3 日公佈結果；12 月圖書詢價的遞交要求見附件第 11 頁第 13 點。",
+   "campuses": [
+    "115"
+   ]
   },
   {
    "id": "048",
@@ -240,7 +317,11 @@ window.BOARD={
    "urls": [
     "https://www.emm.edu.mo"
    ],
-   "state": "pending"
+   "state": "pending",
+   "campuses": [
+    "113",
+    "155"
+   ]
   },
   {
    "id": "049",
@@ -249,7 +330,10 @@ window.BOARD={
    "urls": [
     "http://www.efk.edu.mo"
    ],
-   "state": "pending"
+   "state": "pending",
+   "campuses": [
+    "082"
+   ]
   },
   {
    "id": "051",
@@ -258,7 +342,10 @@ window.BOARD={
    "urls": [
     "https://www.schoolofthenations.com"
    ],
-   "state": "pending"
+   "state": "pending",
+   "campuses": [
+    "078"
+   ]
   },
   {
    "id": "054",
@@ -267,7 +354,11 @@ window.BOARD={
    "urls": [
     "http://www.puiva.edu.mo"
    ],
-   "state": "pending"
+   "state": "pending",
+   "campuses": [
+    "116",
+    "174"
+   ]
   },
   {
    "id": "055",
@@ -281,7 +372,11 @@ window.BOARD={
     "https://www.shcc.edu.mo/site/announce",
     "https://www.shcc.edu.mo/site/board"
    ],
-   "note": "已核對官網、本年度通告及校事板，未見招標或採購公告。"
+   "note": "已核對官網、本年度通告及校事板，未見招標或採購公告。",
+   "campuses": [
+    "066",
+    "183"
+   ]
   },
   {
    "id": "061",
@@ -295,7 +390,11 @@ window.BOARD={
     "https://fctweb.org/2024/index.php/tenderinfo/2026-2027xue-nian-zhao-biao",
     "https://fctweb.org/2024/index.php/tenderinfo/2026-2027xue-nian-zhao-biao/26-07-32"
    ],
-   "note": "已核對 2026/2027 學年招標列表及 26-07-32 公告；10 月 27 日兩項圖書購置詢價（120 校部書面詢價、011 分校直接詢價）已於 11 月 17 日開標、12 月 4 日公佈判給結果；7 月 31 日第二次招標（8 月 26 日開標及判給）與 6 月 17 日第一次招標於期前發佈，不計入。"
+   "note": "已核對 2026/2027 學年招標列表及 26-07-32 公告；10 月 27 日兩項圖書購置詢價（120 校部書面詢價、011 分校直接詢價）已於 11 月 17 日開標、12 月 4 日公佈判給結果；7 月 31 日第二次招標（8 月 26 日開標及判給）與 6 月 17 日第一次招標於期前發佈，不計入。",
+   "campuses": [
+    "011",
+    "120"
+   ]
   },
   {
    "id": "062",
@@ -304,7 +403,11 @@ window.BOARD={
    "urls": [
     "http://www.msy.edu.mo"
    ],
-   "state": "pending"
+   "state": "pending",
+   "campuses": [
+    "127",
+    "134"
+   ]
   },
   {
    "id": "063",
@@ -313,7 +416,11 @@ window.BOARD={
    "urls": [
     "http://www.keangpeng.edu.mo"
    ],
-   "state": "pending"
+   "state": "pending",
+   "campuses": [
+    "020",
+    "131"
+   ]
   },
   {
    "id": "064",
@@ -322,7 +429,11 @@ window.BOARD={
    "urls": [
     "https://www.sunwah.edu.mo/"
    ],
-   "state": "pending"
+   "state": "pending",
+   "campuses": [
+    "132",
+    "154"
+   ]
   },
   {
    "id": "066",
@@ -335,7 +446,11 @@ window.BOARD={
    "sources": [
     "https://www.ricci.edu.mo/tender/"
    ],
-   "note": "已核對招標頁；期內 2 項新公開招標（10/28 公告），均已公佈結果。另 002、003、015-2526 原公告於 7 月發布，期內只見開標／判給結果，未收。"
+   "note": "已核對招標頁；期內 2 項新公開招標（10/28 公告），均已公佈結果。另 002、003、015-2526 原公告於 7 月發布，期內只見開標／判給結果，未收。",
+   "campuses": [
+    "037",
+    "171"
+   ]
   },
   {
    "id": "068",
@@ -344,7 +459,11 @@ window.BOARD={
    "urls": [
     "https://www.kljc.edu.mo"
    ],
-   "state": "pending"
+   "state": "pending",
+   "campuses": [
+    "137",
+    "172"
+   ]
   },
   {
    "id": "069",
@@ -353,7 +472,10 @@ window.BOARD={
    "urls": [
     "http://www.jidjcn.com/"
    ],
-   "state": "pending"
+   "state": "pending",
+   "campuses": [
+    "084"
+   ]
   },
   {
    "id": "070",
@@ -362,7 +484,10 @@ window.BOARD={
    "urls": [
     "https://www.epmacau.edu.mo"
    ],
-   "state": "pending"
+   "state": "pending",
+   "campuses": [
+    "140"
+   ]
   },
   {
    "id": "072",
@@ -371,7 +496,11 @@ window.BOARD={
    "urls": [
     "http://www.kwongtai.edu.mo"
    ],
-   "state": "pending"
+   "state": "pending",
+   "campuses": [
+    "023",
+    "112"
+   ]
   },
   {
    "id": "073",
@@ -384,7 +513,10 @@ window.BOARD={
    "sources": [
     "https://www.xin-hua-evening.com/wordpress/?page_id=13"
    ],
-   "note": "已核對招標公告頁；期內 11 月 11 日兩項公開招標（人工智能實驗教室、參訪或學習交流）已於 12 月 8 日判給，參訪交流按 4 個外訪團分列；6 月 3 項暑期招標及 7 月判給結果屬期前，不計入。"
+   "note": "已核對招標公告頁；期內 11 月 11 日兩項公開招標（人工智能實驗教室、參訪或學習交流）已於 12 月 8 日判給，參訪交流按 4 個外訪團分列；6 月 3 項暑期招標及 7 月判給結果屬期前，不計入。",
+   "campuses": [
+    "146"
+   ]
   },
   {
    "id": "074",
@@ -393,7 +525,12 @@ window.BOARD={
    "urls": [
     "http://www.choikou.edu.mo"
    ],
-   "state": "pending"
+   "state": "pending",
+   "campuses": [
+    "001",
+    "130",
+    "147"
+   ]
   },
   {
    "id": "075",
@@ -406,7 +543,10 @@ window.BOARD={
    "sources": [
     "https://fuluen.edu.mo/pages/408"
    ],
-   "note": "已核對學校「招標文件」頁（資料來自校方後台 API）；期內 6 項採購：人工智能實驗教室、資訊設備、參訪或學習交流行程服務、活力校園體育設備（公開招標），閱讀推廣紙本圖書、生物室設備添置（書面詢價）。各 PDF 為掃描影像，截標時間未能讀取；發布日按校方上載檔案日期。6 月及 7 月暑期招標屬期前，不計入。"
+   "note": "已核對學校「招標文件」頁（資料來自校方後台 API）；期內 6 項採購：人工智能實驗教室、資訊設備、參訪或學習交流行程服務、活力校園體育設備（公開招標），閱讀推廣紙本圖書、生物室設備添置（書面詢價）。各 PDF 為掃描影像，截標時間未能讀取；發布日按校方上載檔案日期。6 月及 7 月暑期招標屬期前，不計入。",
+   "campuses": [
+    "006"
+   ]
   },
   {
    "id": "080",
@@ -415,7 +555,10 @@ window.BOARD={
    "urls": [
     "http://www.ism.edu.mo"
    ],
-   "state": "pending"
+   "state": "pending",
+   "campuses": [
+    "017"
+   ]
   },
   {
    "id": "081",
@@ -424,7 +567,10 @@ window.BOARD={
    "urls": [
     "http://www.shcces.edu.mo"
    ],
-   "state": "pending"
+   "state": "pending",
+   "campuses": [
+    "067"
+   ]
   },
   {
    "id": "082",
@@ -433,7 +579,10 @@ window.BOARD={
    "urls": [
     "http://www.esmm.edu.mo"
    ],
-   "state": "pending"
+   "state": "pending",
+   "campuses": [
+    "042"
+   ]
   },
   {
    "id": "083",
@@ -448,7 +597,10 @@ window.BOARD={
     "https://www.edsf.edu.mo/index.php?id=4220",
     "https://www.edsf.edu.mo/index.php?id=4181"
    ],
-   "note": "已核對招標公告列表及各公告頁。期內 3 項採購：交流活動公開招標（文件分項目一至三，按可獨立競投分列 3 項）、中文圖書書面詢價（1 項）、活力校園體育設備書面詢價（清單 6 個子項分別判給，分列 6 項）；全部已公佈甄選結果。"
+   "note": "已核對招標公告列表及各公告頁。期內 3 項採購：交流活動公開招標（文件分項目一至三，按可獨立競投分列 3 項）、中文圖書書面詢價（1 項）、活力校園體育設備書面詢價（清單 6 個子項分別判給，分列 6 項）；全部已公佈甄選結果。",
+   "campuses": [
+    "040"
+   ]
   },
   {
    "id": "086",
@@ -457,7 +609,10 @@ window.BOARD={
    "urls": [
     "http://www.srleng.edu.mo"
    ],
-   "state": "pending"
+   "state": "pending",
+   "campuses": [
+    "044"
+   ]
   },
   {
    "id": "087",
@@ -470,7 +625,10 @@ window.BOARD={
    "sources": [
     "https://www.esp.edu.mo/Pages/%E6%8B%9B%E6%A8%99%E5%85%AC%E5%91%8A.aspx"
    ],
-   "note": "已核對招標公告及附件。資訊科技及科普設備 A–I 九項、10 月交流四團均按可獨立競投／分別判給項目分列；12 月三項（江西團、杭州團、智慧體育設備重招）7 日截止。數智體育設備首輪流標後 12 月重新招標；9 月部分公告未載正式發佈日，按校方原檔更新日標示。"
+   "note": "已核對招標公告及附件。資訊科技及科普設備 A–I 九項、10 月交流四團均按可獨立競投／分別判給項目分列；12 月三項（江西團、杭州團、智慧體育設備重招）7 日截止。數智體育設備首輪流標後 12 月重新招標；9 月部分公告未載正式發佈日，按校方原檔更新日標示。",
+   "campuses": [
+    "054"
+   ]
   },
   {
    "id": "088",
@@ -483,7 +641,11 @@ window.BOARD={
    "sources": [
     "http://www.santateresa.k12.edu.mo/stinfo.html"
    ],
-   "note": "已核對本校（046 校部）及分校（190 校部）公開招標／書面詢價列表。分校工程時間表見壓縮檔內標書第 2 頁；6、7 月截標的暑期工程（新增 6 間課室、校舍修葺、校舍興建與修葺及設備購置）已排除。各項書面詢價校網均已上載開標或判給結果。"
+   "note": "已核對本校（046 校部）及分校（190 校部）公開招標／書面詢價列表。分校工程時間表見壓縮檔內標書第 2 頁；6、7 月截標的暑期工程（新增 6 間課室、校舍修葺、校舍興建與修葺及設備購置）已排除。各項書面詢價校網均已上載開標或判給結果。",
+   "campuses": [
+    "046",
+    "190"
+   ]
   },
   {
    "id": "089",
@@ -498,7 +660,11 @@ window.BOARD={
     "https://www.madalena.edu.mo/index.php?id=1692",
     "https://www.madalena.edu.mo/index.php?id=1643"
    ],
-   "note": "已核對學校招標文件列表及公告、結果頁。正校（027）及分校（178）按報價表分開列出 5 項，另有教學人員中國歷史文化團及校外活動接載服務，共 7 項。已套用接載服務最新補充說明；同一計劃的期前預告、開標及判給結果不另計。"
+   "note": "已核對學校招標文件列表及公告、結果頁。正校（027）及分校（178）按報價表分開列出 5 項，另有教學人員中國歷史文化團及校外活動接載服務，共 7 項。已套用接載服務最新補充說明；同一計劃的期前預告、開標及判給結果不另計。",
+   "campuses": [
+    "027",
+    "178"
+   ]
   },
   {
    "id": "090",
@@ -511,7 +677,10 @@ window.BOARD={
    "sources": [
     "https://www.edjp.edu.mo/%e6%a0%a1%e5%9c%92%e8%b3%87%e8%a8%8a/%e8%a9%a2%e5%83%b9%e5%8f%8a%e6%8b%9b%e6%a8%99/"
    ],
-   "note": "已核對詢價及招標頁；期內 1 項公開招標（10 月 28 日發佈、11 月 16 日截止），已公佈開標及判給結果。8 月及 9 月的人工智能實驗教室和體育設備只有判給結果，原招標文件於 6 月 22 日發布（期前），不另收。"
+   "note": "已核對詢價及招標頁；期內 1 項公開招標（10 月 28 日發佈、11 月 16 日截止），已公佈開標及判給結果。8 月及 9 月的人工智能實驗教室和體育設備只有判給結果，原招標文件於 6 月 22 日發布（期前），不另收。",
+   "campuses": [
+    "003"
+   ]
   },
   {
    "id": "091",
@@ -524,7 +693,10 @@ window.BOARD={
    "sources": [
     "https://www.sjkaho.edu.mo/?list_36/"
    ],
-   "note": "已核對招標通告；B01 校舍修葺公告於 7 月 29 日發佈（期前），不計入。"
+   "note": "已核對招標通告；B01 校舍修葺公告於 7 月 29 日發佈（期前），不計入。",
+   "campuses": [
+    "053"
+   ]
   },
   {
    "id": "092",
@@ -533,7 +705,10 @@ window.BOARD={
    "urls": [
     "http://www.santarosasc.edu.mo"
    ],
-   "state": "pending"
+   "state": "pending",
+   "campuses": [
+    "045"
+   ]
   },
   {
    "id": "093",
@@ -546,7 +721,12 @@ window.BOARD={
    "sources": [
     "https://edm.edu.mo/%e6%a0%a1%e5%8b%99%e8%b3%87%e8%a8%8a/"
    ],
-   "note": "已核對校務資訊「招標公告」全部 2026/2027 條目；10 月 7 日兩項公開招標（行程服務、資訊設備）已於 11 月 16 日判給；10 月 9 日一則公告含 6 個可獨立競投的招標項目，分列 6 條（至 12 月 24 日未見判給結果）；12 月 21 日閱讀推廣限邀三間公司書面詢價；7 月 1 日資訊設備（暑期）公開招標屬期前，不計入。"
+   "note": "已核對校務資訊「招標公告」全部 2026/2027 條目；10 月 7 日兩項公開招標（行程服務、資訊設備）已於 11 月 16 日判給；10 月 9 日一則公告含 6 個可獨立競投的招標項目，分列 6 條（至 12 月 24 日未見判給結果）；12 月 21 日閱讀推廣限邀三間公司書面詢價；7 月 1 日資訊設備（暑期）公開招標屬期前，不計入。",
+   "campuses": [
+    "004",
+    "129",
+    "165"
+   ]
   },
   {
    "id": "095",
@@ -562,7 +742,10 @@ window.BOARD={
     "https://www.fcp.edu.mo/xiaozhaowenjian/show/792.html",
     "https://www.fcp.edu.mo/xiaozhaowenjian/show/795.html"
    ],
-   "note": "已核對招標文件列表、判給結果頁及 show/792、show/795 的招標 PDF；7 月 15 日或之前發佈的家具、資訊設備、人工智能實驗教室及暑期校舍修葺招標屬期前，不計入。體育設備判給 2 個子項目、校舍修葺詢價 4 個可單獨承攬子項目、參訪交流 4 個活動子項目均按分項判給分列；校舍修葺及參訪交流文件於 12 月 11 日彙列。"
+   "note": "已核對招標文件列表、判給結果頁及 show/792、show/795 的招標 PDF；7 月 15 日或之前發佈的家具、資訊設備、人工智能實驗教室及暑期校舍修葺招標屬期前，不計入。體育設備判給 2 個子項目、校舍修葺詢價 4 個可單獨承攬子項目、參訪交流 4 個活動子項目均按分項判給分列；校舍修葺及參訪交流文件於 12 月 11 日彙列。",
+   "campuses": [
+    "028"
+   ]
   },
   {
    "id": "096",
@@ -576,7 +759,11 @@ window.BOARD={
     "https://www.tst.edu.mo/zh_tw/tender.html",
     "https://www.tst.edu.mo/zh_tw/schoolnews/page/0.html"
    ],
-   "note": "已核對招標文件及校方消息列表（2026-08-01 至 2026-12-24）。各項招標文件存於校方 Google Drive 資料夾，本網未能讀取，截標時間未確認；6 月至 7 月發佈的招標及其 8 月結果不計入。"
+   "note": "已核對招標文件及校方消息列表（2026-08-01 至 2026-12-24）。各項招標文件存於校方 Google Drive 資料夾，本網未能讀取，截標時間未確認；6 月至 7 月發佈的招標及其 8 月結果不計入。",
+   "campuses": [
+    "061",
+    "119"
+   ]
   },
   {
    "id": "097",
@@ -586,7 +773,10 @@ window.BOARD={
     "http://www.hwbs.edu.mo"
    ],
    "state": "failed",
-   "note": "官網被 Cloudflare 攔截（403），未能讀取。"
+   "note": "官網被 Cloudflare 攔截（403），未能讀取。",
+   "campuses": [
+    "012"
+   ]
   },
   {
    "id": "098",
@@ -594,7 +784,10 @@ window.BOARD={
    "address": "沙梨頭海邊街169號S",
    "urls": [],
    "state": "missing",
-   "note": "教青局名錄未列網址，無官網可核對。"
+   "note": "教青局名錄未列網址，無官網可核對。",
+   "campuses": [
+    "069"
+   ]
   },
   {
    "id": "099",
@@ -603,7 +796,12 @@ window.BOARD={
    "urls": [
     "http://www.choinong.edu.mo"
    ],
-   "state": "pending"
+   "state": "pending",
+   "campuses": [
+    "002",
+    "117",
+    "175"
+   ]
   },
   {
    "id": "102",
@@ -617,7 +815,10 @@ window.BOARD={
     "https://www.iv.edu.mo/list-52",
     "https://www.iv.edu.mo/list-52?&p=2"
    ],
-   "note": "已核對招標資訊首兩頁（其餘為 2025 年或更早）。期內 2 項公開招標；另 11 月 19 日「活力校園—體育設備書面詢價判給結果」未見原詢價公告，未收；7 月底公告的校舍修葺、資訊設備、其他設備、參訪或學習交流及人工智能實驗教室（9 月 14 日流標及判給）均屬期前招標，未收。"
+   "note": "已核對招標資訊首兩頁（其餘為 2025 年或更早）。期內 2 項公開招標；另 11 月 19 日「活力校園—體育設備書面詢價判給結果」未見原詢價公告，未收；7 月底公告的校舍修葺、資訊設備、其他設備、參訪或學習交流及人工智能實驗教室（9 月 14 日流標及判給）均屬期前招標，未收。",
+   "campuses": [
+    "018"
+   ]
   },
   {
    "id": "104",
@@ -625,7 +826,10 @@ window.BOARD={
    "address": "祐漢市場街樂富新村一樓",
    "urls": [],
    "state": "missing",
-   "note": "教青局名錄未列網址，無官網可核對。"
+   "note": "教青局名錄未列網址，無官網可核對。",
+   "campuses": [
+    "059"
+   ]
   },
   {
    "id": "108",
@@ -634,7 +838,13 @@ window.BOARD={
    "urls": [
     "http://www.houkong.edu.mo"
    ],
-   "state": "pending"
+   "state": "pending",
+   "campuses": [
+    "013",
+    "014",
+    "015",
+    "118"
+   ]
   },
   {
    "id": "110",
@@ -643,7 +853,11 @@ window.BOARD={
    "urls": [
     "http://www.dbyw.edu.mo/"
    ],
-   "state": "pending"
+   "state": "pending",
+   "campuses": [
+    "102",
+    "168"
+   ]
   },
   {
    "id": "111",
@@ -657,7 +871,10 @@ window.BOARD={
     "https://csse.k12.edu.mo/%e6%8b%9b%e6%a8%99%e8%b3%87%e8%a8%8a/%e6%9b%b8%e9%9d%a2%e8%a9%a2%e5%83%b9/",
     "https://csse.k12.edu.mo/%e6%8b%9b%e6%a8%99%e8%b3%87%e8%a8%8a/%e5%85%ac%e9%96%8b%e6%8b%9b%e6%a8%99/"
    ],
-   "note": "已核對書面詢價及公開招標頁；期內 1 項書面詢價（體育設備）。公開招標頁的「健康早午餐」、「上下課接載服務」（2026-07-20 公告，8/25 判給結果）及「資訊設備、監控及音響」（2026-07-20 公告，9/9 結果）均為期前招標，未收。"
+   "note": "已核對書面詢價及公開招標頁；期內 1 項書面詢價（體育設備）。公開招標頁的「健康早午餐」、「上下課接載服務」（2026-07-20 公告，8/25 判給結果）及「資訊設備、監控及音響」（2026-07-20 公告，9/9 結果）均為期前招標，未收。",
+   "campuses": [
+    "071"
+   ]
   },
   {
    "id": "121",
@@ -666,7 +883,10 @@ window.BOARD={
    "urls": [
     "http://www.lct.k12.edu.mo"
    ],
-   "state": "pending"
+   "state": "pending",
+   "campuses": [
+    "094"
+   ]
   },
   {
    "id": "122",
@@ -680,7 +900,11 @@ window.BOARD={
     "https://www.lcht.k12.edu.mo/lcht/",
     "https://www.lcht.k12.edu.mo/lcht/normal.htm"
    ],
-   "note": "已核對官網及公告頁，未設招標欄目，未見期內招標或採購公告。"
+   "note": "已核對官網及公告頁，未設招標欄目，未見期內招標或採購公告。",
+   "campuses": [
+    "095",
+    "125"
+   ]
   },
   {
    "id": "124",
@@ -689,7 +913,13 @@ window.BOARD={
    "urls": [
     "http://www.eslc.k12.edu.mo"
    ],
-   "state": "pending"
+   "state": "pending",
+   "campuses": [
+    "100",
+    "136",
+    "143",
+    "148"
+   ]
   },
   {
    "id": "128",
@@ -702,7 +932,11 @@ window.BOARD={
    "sources": [
     "https://www.elctp.k12.edu.mo/news.php"
    ],
-   "note": "已核對消息公告全部 6 頁，未見招標或採購公告。"
+   "note": "已核對消息公告全部 6 頁，未見招標或採購公告。",
+   "campuses": [
+    "135",
+    "142"
+   ]
   },
   {
    "id": "131",
@@ -716,7 +950,10 @@ window.BOARD={
     "https://www.asum.edu.mo/tender",
     "https://www.asum.edu.mo/tender?&p=2"
    ],
-   "note": "已核對招標資訊兩頁，包括 12 月兩項設備採購。"
+   "note": "已核對招標資訊兩頁，包括 12 月兩項設備採購。",
+   "campuses": [
+    "145"
+   ]
   },
   {
    "id": "154",
@@ -725,7 +962,10 @@ window.BOARD={
    "urls": [
     "http://www.acm.edu.mo"
    ],
-   "state": "pending"
+   "state": "pending",
+   "campuses": [
+    "156"
+   ]
   },
   {
    "id": "159",
@@ -734,7 +974,10 @@ window.BOARD={
    "urls": [
     "http://www.tis.edu.mo"
    ],
-   "state": "pending"
+   "state": "pending",
+   "campuses": [
+    "157"
+   ]
   },
   {
    "id": "167",
@@ -743,7 +986,13 @@ window.BOARD={
    "urls": [
     "http://pooito.edu.mo"
    ],
-   "state": "pending"
+   "state": "pending",
+   "campuses": [
+    "035",
+    "036",
+    "133",
+    "176"
+   ]
   },
   {
    "id": "168",
@@ -757,7 +1006,10 @@ window.BOARD={
     "https://www.mss.edu.mo/schoolinf/info/1473-tender2627",
     "https://www.mss.edu.mo/schoolinf/info/1423-tender2526"
    ],
-   "note": "已核對 2026-2027 及 2025-2026 招標公示；期內 7 項（2026-2027 第 2–8 項）。2026-2027 第 1 項邀請書於 2026-07-23 簽署（頁面公示日期誤植 2026-10-26），屬期前招標；2025-2026 第 18 項原公告 2026-07-14，期內僅見結果，均未收。"
+   "note": "已核對 2026-2027 及 2025-2026 招標公示；期內 7 項（2026-2027 第 2–8 項）。2026-2027 第 1 項邀請書於 2026-07-23 簽署（頁面公示日期誤植 2026-10-26），屬期前招標；2025-2026 第 18 項原公告 2026-07-14，期內僅見結果，均未收。",
+   "campuses": [
+    "162"
+   ]
   },
   {
    "id": "182",
@@ -766,7 +1018,10 @@ window.BOARD={
    "urls": [
     "http://www.eozgy.k12.edu.mo/"
    ],
-   "state": "pending"
+   "state": "pending",
+   "campuses": [
+    "173"
+   ]
   },
   {
    "id": "188",
@@ -775,7 +1030,12 @@ window.BOARD={
    "urls": [
     "http://www.cdsj6.edu.mo"
    ],
-   "state": "pending"
+   "state": "pending",
+   "campuses": [
+    "180",
+    "181",
+    "182"
+   ]
   },
   {
    "id": "195",
@@ -784,7 +1044,10 @@ window.BOARD={
    "urls": [
     "http://www.eospv.k12.edu.mo"
    ],
-   "state": "pending"
+   "state": "pending",
+   "campuses": [
+    "184"
+   ]
   },
   {
    "id": "196",
@@ -798,7 +1061,10 @@ window.BOARD={
     "https://eof.k12.edu.mo/",
     "https://eof.k12.edu.mo/?s=%E6%8B%9B%E6%A8%99"
    ],
-   "note": "官網未設招標欄目；站內搜尋「招標／採購／詢價／報價／投標」均無期內招標公告。"
+   "note": "官網未設招標欄目；站內搜尋「招標／採購／詢價／報價／投標」均無期內招標公告。",
+   "campuses": [
+    "185"
+   ]
   },
   {
    "id": "200",
@@ -811,7 +1077,10 @@ window.BOARD={
    "sources": [
     "https://www.generations.edu.mo/tender/"
    ],
-   "note": "已核對招標頁；期內 2 項公開招標，均由 2026-12-08 同一份公告列出（PTA002a、PTA003），可全部或部分競投。"
+   "note": "已核對招標頁；期內 2 項公開招標，均由 2026-12-08 同一份公告列出（PTA002a、PTA003），可全部或部分競投。",
+   "campuses": [
+    "186"
+   ]
   },
   {
    "id": "201",
@@ -820,7 +1089,10 @@ window.BOARD={
    "urls": [
     "https://www.cons.gov.mo/"
    ],
-   "state": "pending"
+   "state": "pending",
+   "campuses": [
+    "191"
+   ]
   }
  ],
  "notices": [
