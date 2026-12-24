@@ -58,7 +58,11 @@ window.BOARD={
    "urls": [
     "http://www.tongnam.edu.mo"
    ],
-   "state": "pending"
+   "state": "checked",
+   "sources": [
+    "https://www.tongnam.edu.mo/tender"
+   ],
+   "note": "已核對「書面詢價及公開招標」列表全部 4 頁；期內 12 月 16 日三則公告（研學活動 1 項、人工智能實驗教室 1 項、活力校園體育設備按 A／B 兩項分列），未見期內其他招標；7 月 1 日及 6 月 18 日公告屬期前，其後判給結果不計入。"
   },
   {
    "id": "012",
@@ -925,6 +929,54 @@ window.BOARD={
    "note": "M26-0005934903。12 月 4 日截止的上一輪已流標，本輪重新招標；與江西團、杭州團同一公告，交至黑沙環斜路 12–14 號會計部，2027 年 1 月 7 日上午 10 時截止、中午 12 時開標。",
    "file": "https://www.esp.edu.mo/Documents/2026-2027%e6%8b%9b%e6%a8%99%e5%85%ac%e5%91%8a/%e5%8f%83%e8%a8%aa%e6%88%96%e5%ad%b8%e7%bf%92%e4%ba%a4%e6%b5%81%e6%b4%bb%e5%8b%95%e5%8f%8a%e6%95%b8%e6%99%ba%e9%ab%94%e8%82%b2%e8%a8%ad%e5%82%99%e5%85%ac%e9%96%8b%e6%8b%9b%e6%a8%99%e5%bb%a3%e5%91%8a.pdf",
    "id": "n0878c895f7f"
+  },
+  {
+   "school": "008",
+   "method": "書面詢價",
+   "category": "交流及旅行",
+   "published": "2026-12-16",
+   "deadline": "2026-12-29T12:00",
+   "title": "學生德育發展—校外研學活動（153 校部）",
+   "url": "https://www.tongnam.edu.mo/tender",
+   "note": "編號 SC26-1191973；附件一列 5 項活動（中學部及小學部家國情懷、學生會研學、高小德育、小學研學參觀等，含科學館、海事博物館及世遺景點），須整體承攬全部項目報價，電郵至 lailaihong@tongnam.edu.mo；開標 2026-12-30 10:00，甄選 2027-01-04 09:00；查詢 28573510 賴主任。",
+   "file": "https://www.tongnam.edu.mo/uploads/ueditor/file/20261216/1797411538216705.pdf",
+   "id": "n008d7cb1f20"
+  },
+  {
+   "school": "008",
+   "method": "書面詢價",
+   "category": "資訊及人工智能",
+   "published": "2026-12-16",
+   "deadline": "2026-12-29T12:00",
+   "title": "人工智能實驗教室購置（060 校部）",
+   "url": "https://www.tongnam.edu.mo/tender",
+   "note": "報價項目 A「AI 人工智能實驗室課程開展購置」（M26-0005946017，見附件 A），須就項目內全部子項目完整報價，電郵至 lailaihong@tongnam.edu.mo；開標 2026-12-30 10:00，甄選 2027-01-04 09:00；查詢 28573510 賴主任。",
+   "file": "https://www.tongnam.edu.mo/uploads/ueditor/file/20261216/1797411437851203.pdf",
+   "id": "n008bca21733"
+  },
+  {
+   "school": "008",
+   "method": "書面詢價",
+   "category": "體育用品",
+   "published": "2026-12-16",
+   "deadline": "2026-12-29T12:00",
+   "title": "活力校園—體育設施（060 校部）",
+   "url": "https://www.tongnam.edu.mo/tender",
+   "note": "報價項目 A（附件 A，體育設施）；可選擇競投 A 項或 B 項，但須對所選項內全部項目報價；電郵至 callyleelee@gmail.com；開標 2026-12-30 10:00，甄選 2027-01-04 09:00；查詢 28573510 李主任。",
+   "file": "https://www.tongnam.edu.mo/uploads/ueditor/file/20261216/1797411234815239.pdf",
+   "id": "n008a726fafe"
+  },
+  {
+   "school": "008",
+   "method": "書面詢價",
+   "category": "體育用品",
+   "published": "2026-12-16",
+   "deadline": "2026-12-29T12:00",
+   "title": "活力校園—智慧體育設備（060 校部）",
+   "url": "https://www.tongnam.edu.mo/tender",
+   "note": "報價項目 B（附件 B，智慧體育設備）；可選擇競投 A 項或 B 項，但須對所選項內全部項目報價；電郵至 callyleelee@gmail.com；開標 2026-12-30 10:00，甄選 2027-01-04 09:00；查詢 28573510 李主任。",
+   "file": "https://www.tongnam.edu.mo/uploads/ueditor/file/20261216/1797411234815239.pdf",
+   "id": "n00876974e71"
   },
   {
    "school": "002",
