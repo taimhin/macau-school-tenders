@@ -315,7 +315,11 @@ window.BOARD={
    "urls": [
     "http://www.ricci.edu.mo"
    ],
-   "state": "pending"
+   "state": "checked",
+   "sources": [
+    "https://www.ricci.edu.mo/tender/"
+   ],
+   "note": "已核對招標頁；期內 2 項新公開招標（10/28 公告），均已公佈結果。另 002、003、015-2526 原公告於 7 月發布，期內只見開標／判給結果，未收。"
   },
   {
    "id": "068",
@@ -1100,6 +1104,34 @@ window.BOARD={
    "label": "已公佈判給結果",
    "closed": true,
    "id": "n002892d736f"
+  },
+  {
+   "school": "066",
+   "method": "公開招標",
+   "category": "交流及旅行",
+   "published": "2026-10-28",
+   "deadline": "2026-11-16T17:00",
+   "title": "參訪或學習交流行程規劃及組織服務",
+   "url": "https://www.ricci.edu.mo/037%e6%a0%a1%e9%83%a8-004-2627-037171ricci-%e5%88%a9%e7%91%aa%e7%ab%87%e4%b8%ad%e5%ad%b8%e5%8f%8a%e5%88%a9%e7%91%aa%e7%ab%87%e4%b8%ad%e5%ad%b8%e9%99%84%e5%b1%ac%e5%b0%8f%e5%ad%b8%e6%9a%a8%e5%b9%bc/",
+   "note": "編號 004-2627-037171RICCI；037 及 171 校部；限具旅遊局旅行社准照公司；開標 2026-11-25 10:30；11/30 公佈開標結果。",
+   "file": "https://www.ricci.edu.mo/wp-content/uploads/2026/10/004-2627-037171RICCI-%E5%88%A9%E7%91%AA%E7%AB%87%E4%B8%AD%E5%AD%B8%E5%8F%8A%E5%88%A9%E7%91%AA%E7%AB%87%E4%B8%AD%E5%AD%B8%E9%99%84%E5%B1%AC%E5%B0%8F%E5%AD%B8%E6%9A%A8%E5%B9%BC%E7%A8%9A%E5%9C%92-%E5%8F%83%E8%A8%AA%E5%8F%8A%E5%AD%B8%E7%BF%92%E4%BA%A4%E6%B5%81_%E5%85%AC%E9%96%8B%E6%8B%9B%E6%A8%99_%E5%85%AC%E5%91%8A.pdf",
+   "label": "已公佈開標結果",
+   "closed": true,
+   "id": "n0668a994d27"
+  },
+  {
+   "school": "066",
+   "method": "公開招標",
+   "category": "校舍工程",
+   "published": "2026-10-28",
+   "deadline": "2026-11-16T17:00",
+   "title": "校舍修葺工程（037 校部）",
+   "url": "https://www.ricci.edu.mo/037%e6%a0%a1%e9%83%a8-001-2627-037ricci-%e5%88%a9%e7%91%aa%e7%ab%87%e4%b8%ad%e5%ad%b8_%e6%a0%a1%e8%88%8d%e4%bf%ae%e8%91%ba%e5%8f%8a%e8%a8%ad%e5%82%99%e8%b3%bc%e7%bd%ae-%e6%a0%a1%e8%88%8d%e4%bf%ae/",
+   "note": "編號 001-2627-037RICCI；限已開業及商業登記公司；現場視察 11/3 17:00；開標 2026-11-25 09:30；12/10 公佈判給結果（廣裕建築工程有限公司）。11/4 曾補充修改招標文件。",
+   "file": "https://www.ricci.edu.mo/wp-content/uploads/2026/10/001-2627-037RICCI-%E5%88%A9%E7%91%AA%E7%AB%87%E4%B8%AD%E5%AD%B8_%E6%A0%A1%E8%88%8D%E4%BF%AE%E8%91%BA%E5%8F%8A%E8%A8%AD%E5%82%99%E8%B3%BC%E7%BD%AE-%E6%A0%A1%E8%88%8D%E4%BF%AE%E8%91%BA___%E5%85%AC%E5%91%8A.pdf",
+   "label": "已公佈判給結果",
+   "closed": true,
+   "id": "n066eb3788b0"
   },
   {
    "school": "090",
