@@ -435,7 +435,11 @@ window.BOARD={
    "urls": [
     "http://www.santateresa.k12.edu.mo"
    ],
-   "state": "pending"
+   "state": "checked",
+   "sources": [
+    "http://www.santateresa.k12.edu.mo/stinfo.html"
+   ],
+   "note": "已核對本校（046 校部）及分校（190 校部）公開招標／書面詢價列表。分校工程時間表見壓縮檔內標書第 2 頁；6、7 月截標的暑期工程（新增 6 間課室、校舍修葺、校舍興建與修葺及設備購置）已排除。各項書面詢價校網均已上載開標或判給結果。"
   },
   {
    "id": "089",
@@ -782,6 +786,19 @@ window.BOARD={
    "id": "n002b6327ac6"
   },
   {
+   "school": "088",
+   "method": "公開招標",
+   "category": "校舍工程",
+   "published": "2026-12-18",
+   "basis": "領標開始",
+   "deadline": "2027-01-08T17:00",
+   "title": "分校舍更改工程（190 校部）",
+   "url": "http://www.santateresa.k12.edu.mo/stinfo.html",
+   "note": "ST1902627A01。分校校舍興建與修葺及設備購置，含天面改建運動場、課室、無障礙升降機、機電及消防工程等，可部分競投。12 月 18 至 27 日在校網領標，12 月 28 日上午 10 時現場說明，2027 年 1 月 8 日下午 5 時前交至青洲大馬路 568 號，2027 年 1 月 18 日中午 12 時開標；施工期 2027 年 2 月 16 日至 8 月 18 日。附件為 ZIP，時間表見標書第 2 頁。",
+   "file": "http://www.santateresa.k12.edu.mo/doc/190/2627/ST1902627A01.zip",
+   "id": "n088eb1f8376"
+  },
+  {
    "school": "096",
    "method": "公開招標",
    "category": "交流及旅行",
@@ -851,6 +868,21 @@ window.BOARD={
    "url": "https://drive.google.com/drive/folders/1MCGFco_n19QCmSvgWBTosX_Xp-a7P0D2?usp=drive_link",
    "note": "標書存於校方 Google Drive 資料夾，未能讀取，截標時間待核。",
    "id": "n0965c028261"
+  },
+  {
+   "school": "088",
+   "method": "書面詢價",
+   "category": "圖書教材",
+   "published": "2026-11-24",
+   "basis": "詢價開始",
+   "deadline": "2026-12-04T17:00",
+   "title": "閱讀推廣紙本圖書購置",
+   "url": "http://www.santateresa.k12.edu.mo/stinfo.html",
+   "note": "STR/26-27；書面詢價文件及書單，須就清單上全部圖書報價。校網已上載開標結果及判給結果。",
+   "file": "http://www.santateresa.k12.edu.mo/doc/2627/2026-2027%E5%AD%B8%E5%B9%B4%E8%81%96%E5%BE%B7%E8%98%AD%E5%AD%B8%E6%A0%A1_%E9%96%B1%E8%AE%80%E6%8E%A8%E5%BB%A3(%E8%B3%BC%E7%BD%AE%E7%B4%99%E6%9C%AC%E5%9C%96%E6%9B%B8)%E6%9B%B8%E9%9D%A2%E8%A9%A2%E5%83%B9%E6%96%87%E4%BB%B6%E5%8F%8A%E6%9B%B8%E5%96%AESTR26-27.pdf",
+   "label": "已公佈判給結果",
+   "closed": true,
+   "id": "n08887eda6cf"
   },
   {
    "school": "096",
@@ -1195,6 +1227,66 @@ window.BOARD={
    "id": "n04409e3c011"
   },
   {
+   "school": "088",
+   "method": "書面詢價",
+   "category": "資訊及人工智能",
+   "published": "2026-09-14",
+   "basis": "詢價開始",
+   "deadline": "2026-09-30T18:00",
+   "title": "人工智能實驗教室機械人教學資源及競賽場地套件",
+   "url": "http://www.santateresa.k12.edu.mo/stinfo.html",
+   "note": "ST_2627_A001；科普設備購置—人工智能實驗教室機械人教學資源補充與延伸；校網已上載判給結果。",
+   "file": "http://www.santateresa.k12.edu.mo/doc/2627/ST_2627_A001.pdf",
+   "label": "已公佈判給結果",
+   "closed": true,
+   "id": "n08884351873"
+  },
+  {
+   "school": "088",
+   "method": "書面詢價",
+   "category": "資訊及人工智能",
+   "published": "2026-09-14",
+   "basis": "詢價開始",
+   "deadline": "2026-09-30T18:00",
+   "title": "人工智能實驗教室初小編程教學套件",
+   "url": "http://www.santateresa.k12.edu.mo/stinfo.html",
+   "note": "ST_2627_A002，兒童編程機械人教育版；校網已上載判給結果。",
+   "file": "http://www.santateresa.k12.edu.mo/doc/2627/ST_2627_A002.pdf",
+   "label": "已公佈判給結果",
+   "closed": true,
+   "id": "n088aa744056"
+  },
+  {
+   "school": "088",
+   "method": "書面詢價",
+   "category": "資訊及人工智能",
+   "published": "2026-09-14",
+   "basis": "詢價開始",
+   "deadline": "2026-09-30T18:00",
+   "title": "人工智能視覺學習課程使用權",
+   "url": "http://www.santateresa.k12.edu.mo/stinfo.html",
+   "note": "ST_2627_A005，配合 mBot2 套裝；校網已上載判給結果。",
+   "file": "http://www.santateresa.k12.edu.mo/doc/2627/ST_2627_A005.pdf",
+   "label": "已公佈判給結果",
+   "closed": true,
+   "id": "n088a6d2a8cf"
+  },
+  {
+   "school": "088",
+   "method": "書面詢價",
+   "category": "資訊及人工智能",
+   "published": "2026-09-14",
+   "basis": "詢價開始",
+   "deadline": "2026-09-30T18:00",
+   "title": "資訊設備、3D 打印機及器材防潮箱",
+   "url": "http://www.santateresa.k12.edu.mo/stinfo.html",
+   "note": "校網編號 ST_S2627_A004，校舍興建與修葺及設備購置—資訊設備；校網已上載判給結果。",
+   "file": "http://www.santateresa.k12.edu.mo/doc/2627/ST_S2627_A004.pdf",
+   "label": "已公佈判給結果",
+   "closed": true,
+   "id": "n088260e2092"
+  },
+  {
    "school": "087",
    "method": "招標",
    "category": "交流及旅行",
@@ -1375,6 +1467,36 @@ window.BOARD={
    "id": "n08782885d77"
   },
   {
+   "school": "088",
+   "method": "書面詢價",
+   "category": "體育用品",
+   "published": "2026-09-07",
+   "basis": "詢價開始",
+   "deadline": "2026-09-17T18:00",
+   "title": "活力校園體育課堂設備",
+   "url": "http://www.santateresa.k12.edu.mo/stinfo.html",
+   "note": "ST-26/27-STS001，含羽毛球及軟墊等；9 月 23 日已上載判給結果。",
+   "file": "http://www.santateresa.k12.edu.mo/doc/2627/ST2627STS001.pdf",
+   "label": "已公佈判給結果",
+   "closed": true,
+   "id": "n0883a76b2c3"
+  },
+  {
+   "school": "088",
+   "method": "書面詢價",
+   "category": "體育用品",
+   "published": "2026-09-07",
+   "basis": "詢價開始",
+   "deadline": "2026-09-17T18:00",
+   "title": "校園數位化 AI 短跑設備",
+   "url": "http://www.santateresa.k12.edu.mo/stinfo.html",
+   "note": "ST-26/27-STS002；與 STS001 共用同一份判給結果公告（9 月 23 日上載）。",
+   "file": "http://www.santateresa.k12.edu.mo/doc/2627/ST2627STS002.pdf",
+   "label": "已公佈判給結果",
+   "closed": true,
+   "id": "n08813309566"
+  },
+  {
    "school": "002",
    "method": "公開招標",
    "category": "交流及旅行",
@@ -1537,6 +1659,36 @@ window.BOARD={
    "url": "https://drive.google.com/drive/folders/1-oXaELf_53kC3FtWdHqVADzr80dYI2B5?usp=sharing",
    "note": "標書存於校方 Google Drive 資料夾，未能讀取，截標時間待核。",
    "id": "n0964ce61b2a"
+  },
+  {
+   "school": "088",
+   "method": "書面詢價",
+   "category": "交通服務",
+   "published": "2026-08-24",
+   "basis": "詢價開始",
+   "deadline": "2026-08-28T12:00",
+   "title": "特殊教育小班上下課接載服務",
+   "url": "http://www.santateresa.k12.edu.mo/stinfo.html",
+   "note": "STSB_2627_001B；交至青洲大馬路 568 號；校網已上載判給結果。",
+   "file": "http://www.santateresa.k12.edu.mo/doc/STSB_2627_001B.pdf",
+   "label": "已公佈判給結果",
+   "closed": true,
+   "id": "n088a7d0eb8e"
+  },
+  {
+   "school": "088",
+   "method": "書面詢價",
+   "category": "餐飲服務",
+   "published": "2026-08-24",
+   "basis": "詢價開始",
+   "deadline": "2026-08-28T12:00",
+   "title": "特殊教育小班健康早午餐供應",
+   "url": "http://www.santateresa.k12.edu.mo/stinfo.html",
+   "note": "STL_2627_001A，須提交一個月的餐單；校網已上載判給結果。",
+   "file": "http://www.santateresa.k12.edu.mo/doc/STL_2627_001A.pdf",
+   "label": "已公佈判給結果",
+   "closed": true,
+   "id": "n08865f8ee25"
   },
   {
    "school": "087",
