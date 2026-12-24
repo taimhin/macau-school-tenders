@@ -151,7 +151,11 @@ window.BOARD={
    "urls": [
     "http://www.hoifai.edu.mo"
    ],
-   "state": "pending"
+   "state": "checked",
+   "sources": [
+    "https://www.hoifai.edu.mo/tender"
+   ],
+   "note": "已核對招標公告共 3 頁；期內 3 項公開招標，判給結果分別於 10 月 12、16、28 日公佈。"
   },
   {
    "id": "034",
@@ -1289,6 +1293,20 @@ window.BOARD={
    "id": "n08941a6e9c4"
   },
   {
+   "school": "030",
+   "method": "公開招標",
+   "category": "資訊及人工智能",
+   "published": "2026-09-17",
+   "deadline": "2026-10-13T12:00",
+   "title": "核心網絡交換機連配件",
+   "url": "https://www.hoifai.edu.mo/tender/1322-%E6%A0%B8%E5%BF%83%E7%B6%B2%E7%B5%A1%E4%BA%A4%E6%8F%9B%E6%A9%9F%EF%A6%9A%E9%85%8D%E4%BB%B6_%E5%85%AC%E9%96%8B%E6%8B%9B%E6%A8%99_%E6%A8%99%E6%9B%B8",
+   "note": "M26-0005933145（SC26-1191969）；10 月 21 日 14:30 開標；10 月 28 日公佈判給結果。",
+   "file": "https://www.hoifai.edu.mo/images/%E6%8B%9B%E6%A8%99%E6%96%87%E4%BB%B6/2026/Core_Switch/26-27%E5%AD%B8%E5%B9%B4_M26-0005933145_%E6%A0%B8%E5%BF%83%E7%B6%B2%E7%B5%A1%E4%BA%A4%E6%8F%9B%E6%A9%9F%EF%A6%9A%E9%85%8D%E4%BB%B6_%E5%85%AC%E9%96%8B%E6%8B%9B%E6%A8%99_%E6%A8%99%E6%9B%B8.pdf",
+   "label": "已公佈判給結果",
+   "closed": true,
+   "id": "n0304e3f4935"
+  },
+  {
    "school": "044",
    "method": "公開招標",
    "category": "交流及旅行",
@@ -1303,6 +1321,20 @@ window.BOARD={
    "id": "n04409e3c011"
   },
   {
+   "school": "030",
+   "method": "公開招標",
+   "category": "資訊及人工智能",
+   "published": "2026-09-15",
+   "deadline": "2026-10-12T12:00",
+   "title": "人工智能實驗教室",
+   "url": "https://www.hoifai.edu.mo/tender/1321-26-27%E5%AD%B8%E5%B9%B4_sc26-1191607__%E4%BA%BA%E5%B7%A5%E6%99%BA%E8%83%BD%E5%AF%A6%E9%A9%97%E6%95%99%E5%AE%A4_%E5%85%AC%E9%96%8B%E6%8B%9B%E6%A8%99_%E6%A8%99%E6%9B%B8",
+   "note": "SC26-1191607（M26-0005930883）；10 月 14 日 14:30 開標；10 月 16 日公佈判給結果。",
+   "file": "https://www.hoifai.edu.mo/images/%E6%8B%9B%E6%A8%99%E6%96%87%E4%BB%B6/2026/ai_equ/26-27%E5%AD%B8%E5%B9%B4_SC26-1191607__%E4%BA%BA%E5%B7%A5%E6%99%BA%E8%83%BD%E5%AF%A6%E9%A9%97%E6%95%99%E5%AE%A4_%E5%85%AC%E9%96%8B%E6%8B%9B%E6%A8%99_%E6%A8%99%E6%9B%B8.pdf",
+   "label": "已公佈判給結果",
+   "closed": true,
+   "id": "n0301e587445"
+  },
+  {
    "school": "089",
    "method": "公開招標",
    "category": "交流及旅行",
@@ -1315,6 +1347,20 @@ window.BOARD={
    "label": "已公佈判給結果",
    "closed": true,
    "id": "n089b14c3d1a"
+  },
+  {
+   "school": "030",
+   "method": "公開招標",
+   "category": "體育用品",
+   "published": "2026-09-14",
+   "deadline": "2026-10-06T12:00",
+   "title": "體育設備",
+   "url": "https://www.hoifai.edu.mo/tender/1319-26-27%E5%AD%B8%E5%B9%B4_sc26-1191802__%E9%AB%94%E8%82%B2%E8%A8%AD%E5%82%99_%E5%85%AC%E9%96%8B%E6%8B%9B%E6%A8%99_%E6%A8%99%E6%9B%B8",
+   "note": "SC26-1191802；10 月 7 日 14:30 開標；10 月 12 日公佈判給結果。",
+   "file": "https://www.hoifai.edu.mo/images/%E6%8B%9B%E6%A8%99%E6%96%87%E4%BB%B6/2026/sport/26-27%E5%AD%B8%E5%B9%B4_SC26-1191802__%E9%AB%94%E8%82%B2%E8%A8%AD%E5%82%99_%E5%85%AC%E9%96%8B%E6%8B%9B%E6%A8%99_%E6%A8%99%E6%9B%B8.pdf",
+   "label": "已公佈判給結果",
+   "closed": true,
+   "id": "n030ceabb2c8"
   },
   {
    "school": "088",
