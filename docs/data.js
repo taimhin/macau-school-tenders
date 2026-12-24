@@ -599,12 +599,18 @@ window.BOARD={
    "urls": [
     "http://www.choikou.edu.mo"
    ],
-   "state": "pending",
+   "state": "checked",
    "campuses": [
     "001",
     "130",
     "147"
-   ]
+   ],
+   "sources": [
+    "https://www.choikou.edu.mo/schoolweb_home/dt.home.php",
+    "https://www.choikou.edu.mo/schoolweb_home/package/dt.news.all.php?w=734&fs=19&fh=34",
+    "https://www.choikou.edu.mo/schoolweb_home/dt.about.php"
+   ],
+   "note": "已核對校網首頁、中學部／小學部／幼稚園通告、全校消息（927 則）及學校刊物；校網未設招標欄目，期內未見招標、詢價或報價公告。"
   },
   {
    "id": "075",
