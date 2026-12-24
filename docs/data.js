@@ -376,10 +376,16 @@ window.BOARD={
    "urls": [
     "https://www.schoolofthenations.com"
    ],
-   "state": "pending",
+   "state": "limited",
    "campuses": [
     "078"
-   ]
+   ],
+   "sources": [
+    "https://www.schoolofthenations.com/",
+    "https://schoolofthenations-my.sharepoint.com/:f:/p/conywong/IgAZwEvpWuXZQpcOe5f2lWz6AfS8FiPCkRmGOFOZVQU9EyA?e=Pc685j",
+    "https://www.schoolofthenations.com/page-sitemap.xml"
+   ],
+   "note": "官網導覽的 Tender 連結指向 SharePoint 個人資料夾，開啟後轉往 Microsoft 登入頁，需登入才能查看內容；站內無其他公開招標頁面，網站地圖亦未列招標文件，未能確認期內是否有招標公告。"
   },
   {
    "id": "054",
