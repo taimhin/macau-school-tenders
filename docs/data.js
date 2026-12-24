@@ -1,5 +1,5 @@
 window.BOARD={
- "updated": "2026-12-24 22:30",
+ "updated": "2026-12-24 22:31",
  "start": "2026-08-01",
  "end": "2026-12-24",
  "final": false,
@@ -159,10 +159,16 @@ window.BOARD={
    "urls": [
     "http://www.edlv.edu.mo"
    ],
-   "state": "pending",
+   "state": "checked",
    "campuses": [
     "073"
-   ]
+   ],
+   "sources": [
+    "https://www.edlv.edu.mo/index.php?catid=185&pid=129",
+    "https://www.edlv.edu.mo/data/upload/image/20261120/1795135965942458.pdf",
+    "https://www.edlv.edu.mo/data/upload/image/20261219/1797694617604386.pdf"
+   ],
+   "note": "已核對招標文件頁；期內 1 項資訊設備購置公開招標（11/20-12/9，分 9 個項目可選擇競投；12/11 開標、12/19 判給結果）。第 3 項取消判給，第 6 項取消購置，第 9 項流標；其餘分項判給結果見各公告。"
   },
   {
    "id": "019",
@@ -1744,6 +1750,141 @@ window.BOARD={
    "note": "002 及 175 校部合併一招標；截標 2026-12-14 17:30 前交正校傳達室（關閘馬路 40 號）；開標會議 2026-12-28 10:00 於正校會議室。12 月 8 日更新兩校部附件（行程日期改為 2027 年 3 月中至 4 月中）。",
    "file": "https://www.choinong.edu.mo/bids/26-27/2.1%E5%8F%83%E8%A8%AA%E6%88%96%E5%AD%B8%E7%BF%92%E4%BA%A4%E6%B5%81%E5%85%AC%E9%96%8B%E6%8B%9B%E6%A8%99%E5%85%AC%E5%91%8A(002&175).pdf",
    "id": "n099b6e10fa6"
+  },
+  {
+   "school": "018",
+   "method": "公開招標",
+   "category": "資訊及人工智能",
+   "published": "2026-11-20",
+   "basis": "招標開始",
+   "deadline": "2026-12-09T17:00",
+   "title": "電腦室主機及顯示器",
+   "url": "https://www.edlv.edu.mo/index.php?catid=185&pid=129",
+   "note": "第 1 項（1.1 電腦主機及 1.2 顯示器各 15 台，電腦室 A-2-08）；12/19 判給思維電腦有限公司（84 分）。",
+   "file": "https://www.edlv.edu.mo/data/upload/image/20261120/1795135965942458.pdf",
+   "label": "已公佈判給結果",
+   "closed": true,
+   "id": "n018d1a4f283"
+  },
+  {
+   "school": "018",
+   "method": "公開招標",
+   "category": "資訊及人工智能",
+   "published": "2026-11-20",
+   "basis": "招標開始",
+   "deadline": "2026-12-09T17:00",
+   "title": "伺服器及 A3 饋紙式掃描器",
+   "url": "https://www.edlv.edu.mo/index.php?catid=185&pid=129",
+   "note": "第 2 項（2.1 伺服器、2.2 A3 饋紙式掃描器）；伺服器判給 HKBN JOS(澳門)有限公司，掃描器判給展澳科技有限公司。",
+   "file": "https://www.edlv.edu.mo/data/upload/image/20261120/1795135965942458.pdf",
+   "label": "已公佈判給結果",
+   "closed": true,
+   "id": "n018ad3367d6"
+  },
+  {
+   "school": "018",
+   "method": "公開招標",
+   "category": "資訊及人工智能",
+   "published": "2026-11-20",
+   "basis": "招標開始",
+   "deadline": "2026-12-09T17:00",
+   "title": "學籍、出勤、評鑑、餘暇活動及排課整合系統",
+   "url": "https://www.edlv.edu.mo/index.php?catid=185&pid=129",
+   "note": "第 3 項（3.1-3.4 四套整合式系統）；因招標文件需求與條款說明未夠清晰、投標方案差異顯著，校方取消判給。",
+   "file": "https://www.edlv.edu.mo/data/upload/image/20261120/1795135965942458.pdf",
+   "label": "判給結果：取消判給",
+   "closed": true,
+   "id": "n0180092bf34"
+  },
+  {
+   "school": "018",
+   "method": "公開招標",
+   "category": "資訊及人工智能",
+   "published": "2026-11-20",
+   "basis": "招標開始",
+   "deadline": "2026-12-09T17:00",
+   "title": "辦公室及多媒體編輯設計軟件",
+   "url": "https://www.edlv.edu.mo/index.php?catid=185&pid=129",
+   "note": "第 4 項（4.1 辦公室軟件 15 套、4.2 多媒體編輯／設計／處理軟件年費 2 套）；判給 HKBN JOS(澳門)有限公司。",
+   "file": "https://www.edlv.edu.mo/data/upload/image/20261120/1795135965942458.pdf",
+   "label": "已公佈判給結果",
+   "closed": true,
+   "id": "n0189c2d256b"
+  },
+  {
+   "school": "018",
+   "method": "公開招標",
+   "category": "科普及教學設備",
+   "published": "2026-11-20",
+   "basis": "招標開始",
+   "deadline": "2026-12-09T17:00",
+   "title": "3D 打印機、鐳射雕刻機及 CNC 工具機",
+   "url": "https://www.edlv.edu.mo/index.php?catid=185&pid=129",
+   "note": "第 5 項（5.1 3D 列印機、5.2 鐳射雕刻機、5.3 CNC 工具機各 1 台）；判給匯盈科技有限公司。",
+   "file": "https://www.edlv.edu.mo/data/upload/image/20261120/1795135965942458.pdf",
+   "label": "已公佈判給結果",
+   "closed": true,
+   "id": "n01851711a45"
+  },
+  {
+   "school": "018",
+   "method": "公開招標",
+   "category": "影音及監控",
+   "published": "2026-11-20",
+   "basis": "招標開始",
+   "deadline": "2026-12-09T17:00",
+   "title": "電視機",
+   "url": "https://www.edlv.edu.mo/index.php?catid=185&pid=129",
+   "note": "第 6 項（75 吋電視機 1 台）；校方取消購置。",
+   "file": "https://www.edlv.edu.mo/data/upload/image/20261120/1795135965942458.pdf",
+   "label": "判給結果：取消購置",
+   "closed": true,
+   "id": "n0189776b60e"
+  },
+  {
+   "school": "018",
+   "method": "公開招標",
+   "category": "資訊及人工智能",
+   "published": "2026-11-20",
+   "basis": "招標開始",
+   "deadline": "2026-12-09T17:00",
+   "title": "AIGC 算力實踐平台及人工智能教學資源",
+   "url": "https://www.edlv.edu.mo/index.php?catid=185&pid=129",
+   "note": "第 7 項（AIGC 算力實踐平台 5 套、平台使用授權 5 套、初一至高二課程教學資源 5 套、初中 AI 教學套件 10 套）；判給匯盈科技有限公司。",
+   "file": "https://www.edlv.edu.mo/data/upload/image/20261120/1795135965942458.pdf",
+   "label": "已公佈判給結果",
+   "closed": true,
+   "id": "n01881b43823"
+  },
+  {
+   "school": "018",
+   "method": "公開招標",
+   "category": "資訊及人工智能",
+   "published": "2026-11-20",
+   "basis": "招標開始",
+   "deadline": "2026-12-09T17:00",
+   "title": "帶算力手提電腦",
+   "url": "https://www.edlv.edu.mo/index.php?catid=185&pid=129",
+   "note": "第 8 項（帶算力手提電腦 20 台）；判給光大數碼科技有限公司。",
+   "file": "https://www.edlv.edu.mo/data/upload/image/20261120/1795135965942458.pdf",
+   "label": "已公佈判給結果",
+   "closed": true,
+   "id": "n01842d96d63"
+  },
+  {
+   "school": "018",
+   "method": "公開招標",
+   "category": "資訊及人工智能",
+   "published": "2026-11-20",
+   "basis": "招標開始",
+   "deadline": "2026-12-09T17:00",
+   "title": "AI 進階教學機械人套裝、教學軟體及現場套裝",
+   "url": "https://www.edlv.edu.mo/index.php?catid=185&pid=129",
+   "note": "第 9 項（AI 進階教學機械人套裝 5 套、教學軟體 1 套、現場套裝 1 套）；沒有公司投標，流標。",
+   "file": "https://www.edlv.edu.mo/data/upload/image/20261120/1795135965942458.pdf",
+   "label": "流標結果",
+   "closed": true,
+   "id": "n018680ec7d1"
   },
   {
    "school": "099",
