@@ -632,10 +632,17 @@ window.BOARD={
    "urls": [
     "http://www.srleng.edu.mo"
    ],
-   "state": "pending",
+   "state": "checked",
    "campuses": [
     "044"
-   ]
+   ],
+   "sources": [
+    "https://www.srleng.edu.mo/announcement/category/category01",
+    "https://www.srleng.edu.mo/announcement?p=2",
+    "https://www.srleng.edu.mo/announcement/view/894",
+    "https://www.srleng.edu.mo/announcement/view/895"
+   ],
+   "note": "已核對招標及一般公告列表；期內只有 8 月 31 日一項公開招標（科普教育設備及人工智能，分 E、G 兩類各收一條），9 月 23 日開標、9 月 30 日評標。另 7 月 21 日圖書購置書面詢價（9 月 23 日開標、9 月 30 日評標）及 7 月前已開標的教學人員學習團、校舍興建與修葺及設備購置公開招標（9 月 11 日評標結果）均屬期前招標，不另計；9 月 11 日「教學人員學習…」版面題為公開招標，PDF 實為 9 月 8 日評標結果。"
   },
   {
    "id": "087",
@@ -3579,6 +3586,34 @@ window.BOARD={
    "label": "已公佈甄選結果",
    "closed": true,
    "id": "n1675ff0c536"
+  },
+  {
+   "school": "086",
+   "method": "公開招標",
+   "category": "科普及教學設備",
+   "published": "2026-08-31",
+   "deadline": "2026-09-21T12:00",
+   "title": "科普教育設備（E 類機器人擴展板及教學套裝）",
+   "url": "https://www.srleng.edu.mo/announcement/view/894",
+   "note": "E 類：機器人擴展板（M26-0005955771 等）；8 月 31 日公佈，9 月 2 日起收標，9 月 21 日 12:00 截止、14:10 開標。與 G 類同一公告，可分項競投，投標公司須預先透過校方連結登記；9 月 23 日開標結果、9 月 30 日評標結果（教育出版社有限公司）。",
+   "file": "https://www.srleng.edu.mo/uploads/attachment/2026/10/202610226ad98e16c5dc1.pdf",
+   "label": "已公佈評標結果",
+   "closed": true,
+   "id": "n08672306a21"
+  },
+  {
+   "school": "086",
+   "method": "公開招標",
+   "category": "資訊及人工智能",
+   "published": "2026-08-31",
+   "deadline": "2026-09-21T12:00",
+   "title": "人工智能實驗教室（G 類 AI 積木機械人）",
+   "url": "https://www.srleng.edu.mo/announcement/view/894",
+   "note": "G 類：WhalesBot AI 積木機械人（M26-0005922408）10 套；與科普教育設備同一公告，可分項競投，須預先登記。9 月 23 日開標結果、9 月 30 日評標結果（沐賢教育有限公司）。",
+   "file": "https://www.srleng.edu.mo/uploads/attachment/2026/10/202610226ad98e19afbe5.pdf",
+   "label": "已公佈評標結果",
+   "closed": true,
+   "id": "n086b45661e7"
   },
   {
    "school": "089",
