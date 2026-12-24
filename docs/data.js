@@ -1,5 +1,5 @@
 window.BOARD={
- "updated": "2026-12-24 21:56",
+ "updated": "2026-12-24 22:09",
  "start": "2026-08-01",
  "end": "2026-12-24",
  "final": false,
@@ -44,7 +44,12 @@ window.BOARD={
    "urls": [
     "https://www.esf.edu.mo/"
    ],
-   "state": "pending"
+   "state": "checked",
+   "sources": [
+    "https://www.esf.edu.mo/tender/page/0.html",
+    "https://www.esf.edu.mo/tender_detail/article/muo4pf90.html"
+   ],
+   "note": "已核對招標文件列表；期內 1 項公開招標。另有 11 月 16 日「2026-2027學年外訪活動供應商詢價判給結果」，校網未見原詢價公告，未收；7 月 12 日暑期工程公開招標屬期前公告（8 至 9 月公佈判給結果），未收。"
   },
   {
    "id": "008",
@@ -1338,6 +1343,19 @@ window.BOARD={
    "label": "已公佈判給結果",
    "closed": true,
    "id": "n0915ea4f79f"
+  },
+  {
+   "school": "006",
+   "method": "公開招標",
+   "category": "設備及家具",
+   "published": "2026-10-02",
+   "basis": "招標開始",
+   "deadline": "2026-10-22T18:00",
+   "title": "資訊設備、校舍修葺、教學家具、人工智能實驗教室及體育設備",
+   "url": "https://www.esf.edu.mo/tender_detail/article/muo4pf90.html",
+   "note": "同一份招標文件涵蓋五類採購（SC26-1190685、SC26-1192071、SC26-1192082、SC26-1190450、SC26-1190449）；10 月 26 日 16:00 開標。",
+   "file": "https://www.esf.edu.mo/images/2026Schoolnews/1001/2026-2027%E5%AD%B8%E5%B9%B4%E6%A0%A1%E8%88%8D%E8%88%88%E5%BB%BA%E8%88%87%E4%BF%AE%E8%91%BA%E5%8F%8A%E8%A8%AD%E5%82%99%E8%B3%BC%E7%BD%AE%20%E5%85%AC%E9%96%8B%E6%8B%9B%E6%A8%99.pdf",
+   "id": "n0060ac46f98"
   },
   {
    "school": "089",
