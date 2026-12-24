@@ -67,7 +67,13 @@ window.BOARD={
    "urls": [
     "http://www.louhau.edu.mo"
    ],
-   "state": "pending"
+   "state": "checked",
+   "sources": [
+    "https://www.louhau.edu.mo/www/bidding/h.htm",
+    "https://www.louhau.edu.mo/www/bidding/p.htm",
+    "https://www.louhau.edu.mo/www/bidding/k.htm"
+   ],
+   "note": "已核對中學、附屬小學及附屬幼稚園招標頁；期內 18 項（中學 9、小學 5、幼稚園 4）。暑期／暑假項目（中學其他設備及資訊設備、小學部校舍修葺、幼稚園科普教育設備及資訊設備）原招標均於 2026 年 6–7 月發布／截止，未收（幼稚園科普教育設備 8/26 始見判給結果）。小學資訊設備更新版同一招標文件含兩個可分別投標項目，按同一招標編號合併為一條。"
   },
   {
    "id": "014",
@@ -951,6 +957,30 @@ window.BOARD={
    "id": "n200421e8223"
   },
   {
+   "school": "012",
+   "method": "公開招標",
+   "category": "資訊及人工智能",
+   "published": "2026-12-07",
+   "basis": "收標開始",
+   "deadline": "2026-12-28T15:30",
+   "title": "人工智能實驗教室（第二次招標）",
+   "url": "https://www.louhau.edu.mo/www/bidding/h/2026-2027%E5%AD%B8%E5%B9%B4%E5%8B%9E%E6%A0%A1%E4%B8%AD%E5%AD%B8-%E4%BA%BA%E5%B7%A5%E6%99%BA%E8%83%BD%E5%AF%A6%E9%A9%97%E6%95%99%E5%AE%A4-%E6%8B%9B%E6%A8%99%E5%85%A7%E5%AE%B9%E5%8F%8A%E9%A0%88%E7%9F%A5(%E7%AC%AC2%E6%AC%A1%E6%8B%9B%E6%A8%99).pdf",
+   "note": "編號 SC26-1191053；投標公司須競投全部項目；12/7 上午 8:30 起至 12/28 下午 3:30 到勞校中學總務處（張老師）遞交；查詢：孫戈明。",
+   "id": "n0123ca72384"
+  },
+  {
+   "school": "012",
+   "method": "公開招標",
+   "category": "交流及旅行",
+   "published": "2026-12-07",
+   "basis": "收標開始",
+   "deadline": "2026-12-28T15:30",
+   "title": "上海人工智能及高新科技參訪（第二次招標）",
+   "url": "https://www.louhau.edu.mo/www/bidding/h/2026-2027%E5%AD%B8%E5%B9%B4%E5%8B%9E%E6%A0%A1%E4%B8%AD%E5%AD%B8-%E5%8F%83%E8%A8%AA%E6%88%96%E5%AD%B8%E7%BF%92%E4%BA%A4%E6%B5%81-%E6%8B%9B%E6%A8%99%E5%85%A7%E5%AE%B9%E5%8F%8A%E9%A0%88%E7%9F%A5(%E7%AC%AC2%E6%AC%A1%E6%8B%9B%E6%A8%99).pdf",
+   "note": "編號 SC26-1190647；項目 M26-0005920033「職‧創」人工智能科技上海學習團（6 天，40 名學生及 2 名教師）；須競投全部項目；12/28 15:30 截標。",
+   "id": "n012950ff2e9"
+  },
+  {
    "school": "131",
    "method": "公開招標",
    "category": "科普及教學設備",
@@ -986,6 +1016,18 @@ window.BOARD={
    "label": "已公佈判給結果",
    "closed": true,
    "id": "n08887eda6cf"
+  },
+  {
+   "school": "012",
+   "method": "書面詢價",
+   "category": "設備及家具",
+   "published": "2026-11-18",
+   "basis": "招標開始",
+   "deadline": "2026-12-17T17:00",
+   "title": "教學設備、家具及音響監控設備（附屬小學）",
+   "url": "https://www.louhau.edu.mo/www/bidding/p/2026-2027%E5%AD%B8%E5%B9%B4%E5%8B%9E%E6%A0%A1%E4%B8%AD%E5%AD%B8%E9%99%84%E5%B1%AC%E5%B0%8F%E5%AD%B8-%E6%A0%A1%E8%88%8D%E8%88%88%E5%BB%BA%E8%88%87%E4%BF%AE%E8%91%BA%E5%8F%8A%E8%A8%AD%E5%82%99%E8%B3%BC%E7%BD%AE-%E5%85%B6%E4%BB%96%E8%A8%AD%E5%82%99%E6%8B%9B%E6%A8%99(%E6%9B%B8%E9%9D%A2%E8%A9%A2%E5%83%B9).pdf",
+   "note": "同一招標文件包含 SC26-1191525（三丁、三戊、三己班學生檯椅更換）及 SC26-1191743（北教學樓課室更換喇叭）；截止 2026-12-17 17:00；開標 2026-12-28。",
+   "id": "n0124b1b25c6"
   },
   {
    "school": "096",
@@ -1025,6 +1067,32 @@ window.BOARD={
    "label": "流標結果",
    "closed": true,
    "id": "n087eb81cd09"
+  },
+  {
+   "school": "012",
+   "method": "書面詢價",
+   "category": "圖書教材",
+   "published": "2026-11-09",
+   "basis": "詢價開始",
+   "deadline": "2026-11-23T17:00",
+   "title": "圖書館圖書購置（附屬小學）",
+   "url": "https://www.louhau.edu.mo/www/bidding/p/2026-2027%E5%AD%B8%E5%B9%B4%E5%8B%9E%E6%A0%A1%E4%B8%AD%E5%AD%B8%E9%99%84%E5%B1%AC%E5%B0%8F%E5%AD%B8-%E5%9C%96%E6%9B%B8%E8%B3%BC%E7%BD%AE%E6%9B%B8%E9%9D%A2%E8%A9%A2%E5%83%B9.pdf",
+   "note": "編號 LHP-2026-B01；須競投全部項目；可交本校圖書館或電郵 louhaup@louhau.edu.mo；判給結果 12/2 公佈（活力文化書店）。",
+   "label": "已公佈判給結果",
+   "closed": true,
+   "id": "n012fbb84a16"
+  },
+  {
+   "school": "012",
+   "method": "書面詢價",
+   "category": "體育用品",
+   "published": "2026-11-06",
+   "basis": "收標開始",
+   "deadline": "2026-11-26T17:00",
+   "title": "活力校園體育設備（附屬小學）",
+   "url": "https://www.louhau.edu.mo/www/bidding/p/2026-2027%E6%B4%BB%E5%8A%9B%E6%A0%A1%E5%9C%92--%E9%AB%94%E8%82%B2%E8%A8%AD%E5%82%99%E6%8B%9B%E6%A8%99.pdf",
+   "note": "編號 SC26-1190629；招標文件列明以書面詢價方式；開標 2026-12-01 14:00。",
+   "id": "n012a28a9ddd"
   },
   {
    "school": "046",
@@ -1342,6 +1410,20 @@ window.BOARD={
    "id": "n0962c1197a7"
   },
   {
+   "school": "012",
+   "method": "公開招標",
+   "category": "資訊及人工智能",
+   "published": "2026-10-12",
+   "basis": "收標開始",
+   "deadline": "2026-11-02T17:00",
+   "title": "資訊設備（附屬小學，更新版）",
+   "url": "https://www.louhau.edu.mo/www/bidding/p/2026-2027%E5%8B%9E%E6%A0%A1%E4%B8%AD%E5%AD%B8%E9%99%84%E5%B1%AC%E5%B0%8F%E5%AD%B8%E8%B3%87%E8%A8%8A%E8%A8%AD%E5%82%99%E6%8B%9B%E6%A8%99(%E6%9B%B4%E6%96%B0%E7%89%88).pdf",
+   "note": "編號 SC26-1190584；項目一（更新北教學大樓網絡設備）及項目二（更換課室智慧黑板及資訊設備）可分別投標，同一招標文件合併收錄；每個項目須全投；開標 11/5 14:00；結果由光大數碼科技有限公司獲判給。",
+   "label": "已公佈招標結果",
+   "closed": true,
+   "id": "n0126636d312"
+  },
+  {
    "school": "096",
    "method": "公開招標",
    "category": "資訊及人工智能",
@@ -1584,6 +1666,62 @@ window.BOARD={
    "label": "已公佈判給結果",
    "closed": true,
    "id": "n168e0ade4b4"
+  },
+  {
+   "school": "012",
+   "method": "詢價",
+   "category": "體育用品",
+   "published": "2026-09-21",
+   "basis": "收標開始",
+   "deadline": "2026-09-23T12:00",
+   "title": "體育設備（附屬幼稚園）",
+   "url": "https://www.louhau.edu.mo/www/bidding/k/2026-2027%E9%AB%94%E8%82%B2%E8%A8%AD%E5%82%99.pdf",
+   "note": "編號 SC26-1192043；即日起至 9/23 截標，9/21 08:30 起收標；判給結果 9/29 公佈（夏鼎科技有限公司）。",
+   "label": "已公佈判給結果",
+   "closed": true,
+   "id": "n012935b4f69"
+  },
+  {
+   "school": "012",
+   "method": "公開招標",
+   "category": "交流及旅行",
+   "published": "2026-09-21",
+   "basis": "收標開始",
+   "deadline": "2026-09-23T12:00",
+   "title": "學生校外德育研學活動（附屬幼稚園）",
+   "url": "https://www.louhau.edu.mo/www/bidding/k/2026-2027%E5%AD%B8%E7%94%9F%E6%A0%A1%E5%A4%96%E5%BE%B7%E8%82%B2%E7%A0%94%E5%AD%B8%E6%B4%BB%E5%8B%95%E6%A8%99%E6%9B%B8%E6%96%87%E4%BB%B6.pdf",
+   "note": "編號 SC26-1189941；公開招標，須競投全部項目；收標 9/21 08:30 至 9/23 12:00；判給結果 9/29 公佈。",
+   "label": "已公佈判給結果",
+   "closed": true,
+   "id": "n012b683a0fb"
+  },
+  {
+   "school": "012",
+   "method": "公開招標",
+   "category": "交流及旅行",
+   "published": "2026-09-21",
+   "basis": "收標開始",
+   "deadline": "2026-09-23T12:00",
+   "title": "教師文化學習及姐妹學校交流（附屬幼稚園）",
+   "url": "https://www.louhau.edu.mo/www/bidding/k/2026-2027%E5%8F%83%E8%A8%AA%E6%88%96%E5%AD%B8%E7%BF%92%E4%BA%A4%E6%B5%81%E6%A8%99%E6%9B%B8%E6%96%87%E4%BB%B6.pdf",
+   "note": "編號 SC26-1189936（教學人員學習及弘揚中國歷史文化）、SC26-1189939（姐妹學校交流）；可選擇競投全部或部分項目，分項判給；判給結果 9/29 公佈。",
+   "label": "已公佈判給結果",
+   "closed": true,
+   "id": "n0120be3cbeb"
+  },
+  {
+   "school": "012",
+   "method": "詢價",
+   "category": "資訊及人工智能",
+   "published": "2026-09-21",
+   "basis": "收標開始",
+   "deadline": "2026-09-23T12:00",
+   "title": "資訊設備（附屬幼稚園）",
+   "url": "https://www.louhau.edu.mo/www/bidding/k/2026-2027%E6%A0%A1%E8%88%8D%E8%88%88%E5%BB%BA%E8%88%87%E4%BF%AE%E8%91%BA%E5%8F%8A%E8%A8%AD%E5%82%99%E8%B3%BC%E7%BD%AE%E8%B3%87%E8%A8%8A%E8%A8%AD%E5%82%99.pdf",
+   "note": "編號 SC26-1191625；即日起至 9/23 截標，9/21 08:30 起收標；判給結果 9/29 公佈。",
+   "label": "已公佈判給結果",
+   "closed": true,
+   "id": "n0121152c744"
   },
   {
    "school": "089",
@@ -2212,6 +2350,118 @@ window.BOARD={
    "url": "https://drive.google.com/drive/folders/1-oXaELf_53kC3FtWdHqVADzr80dYI2B5?usp=sharing",
    "note": "標書存於校方 Google Drive 資料夾，未能讀取，截標時間待核。",
    "id": "n0964ce61b2a"
+  },
+  {
+   "school": "012",
+   "method": "公開招標",
+   "category": "資訊及人工智能",
+   "published": "2026-08-26",
+   "basis": "收標開始",
+   "deadline": "2026-09-15T15:30",
+   "title": "資訊設備購置（中學部）",
+   "url": "https://www.louhau.edu.mo/www/bidding/h/2026-2027%E5%AD%B8%E5%B9%B4%E5%8B%9E%E6%A0%A1%E4%B8%AD%E5%AD%B8-%E6%A0%A1%E8%88%8D%E8%88%88%E5%BB%BA%E8%88%87%E4%BF%AE%E8%91%BA%E5%8F%8A%E8%A8%AD%E5%82%99%E8%B3%BC%E7%BD%AE-%E8%B3%87%E8%A8%8A%E8%A8%AD%E5%82%99-%E6%8B%9B%E6%A8%99%E5%85%A7%E5%AE%B9%E5%8F%8A%E9%A0%88%E7%9F%A5.pdf",
+   "note": "編號 SC26-1191726；公開招標；收標至 9/15 15:30。",
+   "label": "已公佈判給結果",
+   "closed": true,
+   "id": "n012bf59c872"
+  },
+  {
+   "school": "012",
+   "method": "公開招標",
+   "category": "圖書教材",
+   "published": "2026-08-26",
+   "basis": "招標開始",
+   "deadline": "2026-09-15T15:30",
+   "title": "閱讀推廣圖書購置（中學部）",
+   "url": "https://www.louhau.edu.mo/www/bidding/h/2026-2027%E5%AD%B8%E5%B9%B4%E5%8B%9E%E6%A0%A1%E4%B8%AD%E5%AD%B8-%E5%9C%96%E6%9B%B8%E8%B3%BC%E7%BD%AE-%E6%8B%9B%E6%A8%99%E5%85%A7%E5%AE%B9%E5%8F%8A%E9%A0%88%E7%9F%A5.pdf",
+   "note": "編號 SC26-1191230；可選擇競投全部或部分項目，分項處理；收標至 9/15 15:30。",
+   "label": "已公佈判給結果",
+   "closed": true,
+   "id": "n012a88261b0"
+  },
+  {
+   "school": "012",
+   "method": "公開招標",
+   "category": "體育用品",
+   "published": "2026-08-26",
+   "basis": "收標開始",
+   "deadline": "2026-09-15T15:30",
+   "title": "活力校園體育設備（中學部）",
+   "url": "https://www.louhau.edu.mo/www/bidding/h/2026-2027%E5%AD%B8%E5%B9%B4%E5%8B%9E%E6%A0%A1%E4%B8%AD%E5%AD%B8-%E6%B4%BB%E5%8A%9B%E6%A0%A1%E5%9C%92-%E9%AB%94%E8%82%B2%E9%A0%85%E7%9B%AE%E8%A8%AD%E5%82%99-%E6%8B%9B%E6%A8%99%E5%85%A7%E5%AE%B9%E5%8F%8A%E9%A0%88%E7%9F%A5.pdf",
+   "note": "編號 SC26-1191343；公開招標；收標至 9/15 15:30。",
+   "label": "已公佈判給結果",
+   "closed": true,
+   "id": "n01290415ad3"
+  },
+  {
+   "school": "012",
+   "method": "公開招標",
+   "category": "交流及旅行",
+   "published": "2026-08-26",
+   "basis": "收標開始",
+   "deadline": "2026-09-15T15:30",
+   "title": "參訪或學習交流活動（中學部）",
+   "url": "https://www.louhau.edu.mo/www/bidding/h/2026-2027%E5%AD%B8%E5%B9%B4%E5%8B%9E%E6%A0%A1%E4%B8%AD%E5%AD%B8-%E5%8F%83%E8%A8%AA%E6%88%96%E5%AD%B8%E7%BF%92%E4%BA%A4%E6%B5%81-%E6%8B%9B%E6%A8%99%E5%85%A7%E5%AE%B9%E5%8F%8A%E9%A0%88%E7%9F%A5.pdf",
+   "note": "編號 SC26-1189791、1189786、1189785、1189790、1189793、1190647；分 3 個分項，可選擇競投全部或部分項目，決標按分項處理；9/30 公佈判給結果。",
+   "label": "已公佈判給結果",
+   "closed": true,
+   "id": "n012bce1718c"
+  },
+  {
+   "school": "012",
+   "method": "公開招標",
+   "category": "培訓及活動",
+   "published": "2026-08-26",
+   "basis": "收標開始",
+   "deadline": "2026-09-15T15:30",
+   "title": "校本培訓行程（中學部）",
+   "url": "https://www.louhau.edu.mo/www/bidding/h/2026-2027%E5%AD%B8%E5%B9%B4%E5%8B%9E%E6%A0%A1%E4%B8%AD%E5%AD%B8-%E6%A0%A1%E6%9C%AC%E5%9F%B9%E8%A8%93-%E6%8B%9B%E6%A8%99%E5%85%A7%E5%AE%B9%E5%8F%8A%E9%A0%88%E7%9F%A5.pdf",
+   "note": "編號 SC26-1189413；公開招標；收標至 9/15 15:30。",
+   "label": "已公佈判給結果",
+   "closed": true,
+   "id": "n012d977a10e"
+  },
+  {
+   "school": "012",
+   "method": "公開招標",
+   "category": "校舍工程",
+   "published": "2026-08-26",
+   "basis": "收標開始",
+   "deadline": "2026-09-15T15:30",
+   "title": "校舍修葺（中學部）",
+   "url": "https://www.louhau.edu.mo/www/bidding/h/2026-2027%E5%AD%B8%E5%B9%B4%E5%8B%9E%E6%A0%A1%E4%B8%AD%E5%AD%B8-%E6%A0%A1%E8%88%8D%E8%88%88%E5%BB%BA%E8%88%87%E4%BF%AE%E8%91%BA%E5%8F%8A%E8%A8%AD%E5%82%99%E8%B3%BC%E7%BD%AE-%E6%A0%A1%E8%88%8D%E4%BF%AE%E8%91%BA-%E6%8B%9B%E6%A8%99%E5%85%A7%E5%AE%B9%E5%8F%8A%E9%A0%88%E7%9F%A5.pdf",
+   "note": "編號 SC26-1192426；公開招標；收標至 9/15 15:30。",
+   "label": "已公佈判給結果",
+   "closed": true,
+   "id": "n01239c2b4c9"
+  },
+  {
+   "school": "012",
+   "method": "公開招標",
+   "category": "資訊及人工智能",
+   "published": "2026-08-26",
+   "basis": "收標開始",
+   "deadline": "2026-09-15T15:30",
+   "title": "人工智能實驗教室（首次招標）",
+   "url": "https://www.louhau.edu.mo/www/bidding/h/2026-2027%E5%AD%B8%E5%B9%B4%E5%8B%9E%E6%A0%A1%E4%B8%AD%E5%AD%B8-%E4%BA%BA%E5%B7%A5%E6%99%BA%E8%83%BD%E5%AF%A6%E9%A9%97%E6%95%99%E5%AE%A4-%E6%8B%9B%E6%A8%99%E5%85%A7%E5%AE%B9%E5%8F%8A%E9%A0%88%E7%9F%A5.pdf",
+   "note": "編號 SC26-1191053；9/30 公佈判給結果：人工智能教具及平台已判給，但人工智能教學算力手提電腦（M26-0005919693）流標，其後重新招標。",
+   "label": "已公佈判給結果",
+   "closed": true,
+   "id": "n012310f64eb"
+  },
+  {
+   "school": "012",
+   "method": "公開招標",
+   "category": "交流及旅行",
+   "published": "2026-08-26",
+   "basis": "招標開始",
+   "deadline": "2026-09-22T17:00",
+   "title": "參訪或學習交流活動（附屬小學）",
+   "url": "https://www.louhau.edu.mo/www/bidding/p/2026-2027%E5%AD%B8%E5%B9%B4%E6%95%99%E5%B8%AB%E5%A4%96%E8%A8%AA%E6%8B%9B%E6%A8%99%E6%A8%99%E6%9B%B8.pdf",
+   "note": "涵蓋 SC26-1189903、1189904、1189890、1190330、1190327 等外訪、姐妹學校交流、校本培訓及校外研學活動；須競投全部項目；開標 9/28 14:00；判給結果已公佈。",
+   "label": "已公佈判給結果",
+   "closed": true,
+   "id": "n01249d5e19d"
   },
   {
    "school": "088",
