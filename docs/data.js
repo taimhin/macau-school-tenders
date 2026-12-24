@@ -569,7 +569,8 @@ window.BOARD={
    "name": "沙梨頭浸信學校",
    "address": "沙梨頭海邊街169號S",
    "urls": [],
-   "state": "pending"
+   "state": "missing",
+   "note": "教青局名錄未列網址，無官網可核對。"
   },
   {
    "id": "099",
