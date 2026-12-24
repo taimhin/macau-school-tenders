@@ -530,10 +530,14 @@ window.BOARD={
    "urls": [
     "http://www.jidjcn.com/"
    ],
-   "state": "pending",
+   "state": "failed",
    "campuses": [
     "084"
-   ]
+   ],
+   "sources": [
+    "https://www.jidjcn.com/"
+   ],
+   "note": "官網被 Cloudflare 驗證頁攔截（HTTP 403，Just a moment...），以 Node fetch 及 curl.exe 均無法讀取，未能核對招標公告。"
   },
   {
    "id": "070",
