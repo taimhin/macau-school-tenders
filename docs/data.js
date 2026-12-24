@@ -566,10 +566,14 @@ window.BOARD={
    "urls": [
     "http://www.ism.edu.mo"
    ],
-   "state": "pending",
+   "state": "checked",
    "campuses": [
     "017"
-   ]
+   ],
+   "sources": [
+    "https://ism.edu.mo/tendering"
+   ],
+   "note": "已核對招標公告列表及期內 10 個公告頁；10 項採購公告均已公佈判給或開標結果（已併入原公告）。另有 7 月 24 日其他設備（特別室）（暑期）及資訊設備（暑期）公開招標（8 月 20 日截止、9 月 8 日判給結果）及 7 月 2 日人工智能實驗教室公開招標（7 月 21 日截止），均屬期前發佈，不計。"
   },
   {
    "id": "081",
@@ -1390,6 +1394,18 @@ window.BOARD={
    "id": "n012950ff2e9"
   },
   {
+   "school": "080",
+   "method": "公開招標",
+   "category": "設備及家具",
+   "published": "2026-12-07",
+   "deadline": "2026-12-28T16:00",
+   "title": "特別室設備購置（暑期）",
+   "url": "https://ism.edu.mo/tendering/view/436",
+   "note": "承投標的：校舍興建與修葺及設備購置－其他設備（特別室）（暑期）；標書交至風順堂街 16 號一樓中學校務處，2026-12-29 09:30 於地面層組合式多功能室開標；未見結果公告。",
+   "file": "https://ism.edu.mo/uploads/ueditor/file/20261207/1796605853651790.pdf",
+   "id": "n080b75bf412"
+  },
+  {
    "school": "131",
    "method": "公開招標",
    "category": "科普及教學設備",
@@ -1540,6 +1556,19 @@ window.BOARD={
    "id": "n046adb11135"
   },
   {
+   "school": "080",
+   "method": "書面詢價",
+   "category": "科普及教學設備",
+   "published": "2026-11-12",
+   "deadline": "2026-11-23T16:30",
+   "title": "科普教育設備",
+   "url": "https://ism.edu.mo/tendering/view/411",
+   "note": "邀請 4 間公司報價（美心攝影器材、麗斯攝影器材行、天元專業攝錄器材、數碼暴龍）；項目 14.9.1 攝影學會購置攝影器材及 14.9.2 校園電視台小組購置設備；2026-11-24 開標結果公告、2026-12-17 判給結果：兩項均由麗斯攝影器材行獲判給。",
+   "label": "已公佈判給結果",
+   "closed": true,
+   "id": "n0801e241b97"
+  },
+  {
    "school": "087",
    "method": "公開招標",
    "category": "體育用品",
@@ -1661,6 +1690,19 @@ window.BOARD={
    "label": "已公佈判給結果",
    "closed": true,
    "id": "n0750152fe8a"
+  },
+  {
+   "school": "080",
+   "method": "公開招標",
+   "category": "交流及旅行",
+   "published": "2026-11-06",
+   "deadline": "2026-11-25T16:30",
+   "title": "參訪及學習交流行程服務",
+   "url": "https://ism.edu.mo/tendering/view/402",
+   "note": "共 6 個行程項目（6.1.1 江西參訪團、6.1.2 貴州參訪團、6.2.1 內蒙古歷史文化自然生態學習之旅、6.2.2 大灣區珠海橫琴生態科普學習之旅、6.2.3 甘肅科普學習暨文化體驗之旅、6.4.1 山東青島五天文化學習之旅）；2026-11-26 09:30 開標；2026-12-14 及 2026-12-18 判給結果：環球國際旅遊有限公司獲判給 5 團，金時代旅遊有限公司獲判給大灣區珠海橫琴團。",
+   "label": "已公佈判給結果",
+   "closed": true,
+   "id": "n0801631b95b"
   },
   {
    "school": "046",
@@ -1994,6 +2036,19 @@ window.BOARD={
    "label": "已公佈判給結果",
    "closed": true,
    "id": "n13115d9a8bc"
+  },
+  {
+   "school": "080",
+   "method": "公開招標",
+   "category": "圖書教材",
+   "published": "2026-10-14",
+   "deadline": "2026-11-03T17:00",
+   "title": "閱讀推廣紙本圖書",
+   "url": "https://ism.edu.mo/tendering/view/394",
+   "note": "項目 13.1.1 閱讀推廣；2026-11-04 15:00 開標；2026-11-17 判給結果：一書齋獲判給。",
+   "label": "已公佈判給結果",
+   "closed": true,
+   "id": "n080df2261f5"
   },
   {
    "school": "096",
@@ -2350,6 +2405,19 @@ window.BOARD={
    "id": "n0752adca957"
   },
   {
+   "school": "080",
+   "method": "書面詢價",
+   "category": "餐飲服務",
+   "published": "2026-09-30",
+   "deadline": "2026-10-07T12:00",
+   "title": "校運會學生午膳供應服務",
+   "url": "https://ism.edu.mo/tendering/view/391",
+   "note": "邀請 6 間公司報價（有營小食、君膳食品加工廠、御膳小食、蜜蜂輕食、裕峰食物加工廠、榮基食品工場）；2026-10-08 判給結果：裕峰食物加工廠獲判給。",
+   "label": "已公佈判給結果",
+   "closed": true,
+   "id": "n0804ada199e"
+  },
+  {
    "school": "168",
    "method": "書面詢價",
    "category": "交流及旅行",
@@ -2495,6 +2563,32 @@ window.BOARD={
    "id": "n168b36587b3"
   },
   {
+   "school": "080",
+   "method": "書面詢價",
+   "category": "體育用品",
+   "published": "2026-09-23",
+   "deadline": "2026-10-05T16:30",
+   "title": "智慧體育一體機及管理系統",
+   "url": "https://ism.edu.mo/tendering/view/386",
+   "note": "邀請 5 間公司報價（展澳科技、夏鼎科技、承德科技、澳門電訊、科大訊飛（澳門））；2026-10-06 開標結果：展澳科技有限公司及澳門電訊股份有限公司獲接納；未見另行公佈判給結果。",
+   "label": "已公佈開標結果",
+   "closed": true,
+   "id": "n080140bce57"
+  },
+  {
+   "school": "080",
+   "method": "書面詢價",
+   "category": "體育用品",
+   "published": "2026-09-23",
+   "deadline": "2026-10-05T16:30",
+   "title": "活力校園體育設備",
+   "url": "https://ism.edu.mo/tendering/view/387",
+   "note": "邀請 6 間公司報價（百康專業運動用品、松森體育用品、致富商業中心、新世澳體育用品及工程、友樂文娛體育會、Amizade Macau）；2026-10-06 開標結果：新世澳體育用品及工程有限公司、致富商業中心、松森體育用品獲接納；未見另行公佈判給結果。",
+   "label": "已公佈開標結果",
+   "closed": true,
+   "id": "n080e8361acd"
+  },
+  {
    "school": "168",
    "method": "公開招標",
    "category": "交流及旅行",
@@ -2507,6 +2601,19 @@ window.BOARD={
    "label": "已公佈判給結果",
    "closed": true,
    "id": "n168e0ade4b4"
+  },
+  {
+   "school": "080",
+   "method": "公開招標",
+   "category": "資訊及人工智能",
+   "published": "2026-09-22",
+   "deadline": "2026-10-12T16:30",
+   "title": "資訊設備購置",
+   "url": "https://ism.edu.mo/tendering/view/381",
+   "note": "2026-10-13 15:00 開標；2026-10-29 判給結果：續期輔助教學軟件（14.6.5）卓越科技有限公司、智慧聽說課堂（14.6.6）展澳科技有限公司、鐳射切割機購置（14.6.8）藍點科普教育有限公司、圖書館管理系統（14.6.10）Canon Hongkong Company Limited（Macau Branch）。",
+   "label": "已公佈判給結果",
+   "closed": true,
+   "id": "n08073f057c4"
   },
   {
    "school": "012",
@@ -2589,6 +2696,19 @@ window.BOARD={
    "label": "已公佈判給結果",
    "closed": true,
    "id": "n075f115bc13"
+  },
+  {
+   "school": "080",
+   "method": "書面詢價",
+   "category": "交流及旅行",
+   "published": "2026-09-18",
+   "deadline": "2026-09-25T12:00",
+   "title": "珠海橫琴長隆行程服務",
+   "url": "https://ism.edu.mo/tendering/view/385",
+   "note": "邀請 6 間公司報價（澳門錦倫旅行社、華國旅行社、好美旅行社、澳門葡京旅行社、環球國際旅遊、澳門中國旅行社）；2026-09-29 判給結果：澳門中國旅行社股份有限公司獲判給。",
+   "label": "已公佈判給結果",
+   "closed": true,
+   "id": "n0806c917856"
   },
   {
    "school": "089",
@@ -3189,6 +3309,19 @@ window.BOARD={
    "label": "已公佈判給結果",
    "closed": true,
    "id": "n0750b8efb6a"
+  },
+  {
+   "school": "080",
+   "method": "書面詢價",
+   "category": "交通服務",
+   "published": "2026-09-07",
+   "deadline": "2026-09-11T12:00",
+   "title": "學校交通服務",
+   "url": "https://ism.edu.mo/tendering/view/382",
+   "note": "邀請 4 間公司報價（澳門錦倫旅行社、環球國際旅遊、澳門中國旅行社、新粵華發展管理）；2026-09-22 判給結果：澳門錦倫旅行社有限公司獲判給（小學秋季旅行、中學秋季旅行、中學校運會及小學生／中學生多元學習活動日）。",
+   "label": "已公佈判給結果",
+   "closed": true,
+   "id": "n080fde527f6"
   },
   {
    "school": "087",
