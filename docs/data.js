@@ -208,7 +208,14 @@ window.BOARD={
    "urls": [
     "http://www.chongtak.edu.mo"
    ],
-   "state": "pending"
+   "state": "checked",
+   "sources": [
+    "https://www.chongtak.edu.mo/list-64",
+    "https://www.chongtak.edu.mo/list-64?&p=2",
+    "https://www.chongtak.edu.mo/page-68",
+    "https://www.chongtak.edu.mo/page-73"
+   ],
+   "note": "已核對 2026/2027 學年招標項目兩頁（13 項）。507 參訪或學習交流公開招標分項目一至三，各項分別判給並於 12 月 3 日公佈結果；12 月圖書詢價的遞交要求見附件第 11 頁第 13 點。"
   },
   {
    "id": "048",
@@ -796,6 +803,18 @@ window.BOARD={
    "id": "n002b6327ac6"
   },
   {
+   "school": "046",
+   "method": "書面詢價",
+   "category": "圖書教材",
+   "published": "2026-12-18",
+   "deadline": "2026-12-30T17:00",
+   "title": "閱讀推廣紙本圖書購置",
+   "url": "https://www.chongtak.edu.mo/list-64/531",
+   "note": "CTLIB26-27-01；詢價期為 12 月 19 至 30 日 17:00。詳見附件第 11 頁第 13 點，須公司蓋章及授權代表簽名，可密封交校或以電郵報價。",
+   "file": "https://www.chongtak.edu.mo/uploads/ueditor/file/20261218/1797581527844610.pdf",
+   "id": "n0467e13ddfd"
+  },
+  {
    "school": "088",
    "method": "公開招標",
    "category": "校舍工程",
@@ -905,6 +924,20 @@ window.BOARD={
    "id": "n0962187b1b6"
   },
   {
+   "school": "046",
+   "method": "書面詢價",
+   "category": "體育用品",
+   "published": "2026-11-12",
+   "deadline": "2026-11-23T16:00",
+   "title": "活力校園體育設備",
+   "url": "https://www.chongtak.edu.mo/list-64/510",
+   "note": "SC26-1191528；限獲邀公司報價，可報全部或部分項目；電郵至 manleong98@gmail.com；12 月 3 日公佈判給結果。",
+   "file": "https://www.chongtak.edu.mo/uploads/ueditor/file/20261112/1794446519956245.pdf",
+   "label": "已公佈判給結果",
+   "closed": true,
+   "id": "n046adb11135"
+  },
+  {
    "school": "087",
    "method": "公開招標",
    "category": "體育用品",
@@ -918,6 +951,62 @@ window.BOARD={
    "label": "流標結果",
    "closed": true,
    "id": "n087eb81cd09"
+  },
+  {
+   "school": "046",
+   "method": "公開招標",
+   "category": "交流及旅行",
+   "published": "2026-11-05",
+   "deadline": "2026-11-24T16:00",
+   "title": "教學人員學習及弘揚中國歷史文化",
+   "url": "https://www.chongtak.edu.mo/list-64/507",
+   "note": "2026/2027學年參訪或學習交流公開招標項目一；編號 SC26-1190164；11 月 25 日 16:30 開標；12 月 3 日公佈判給結果（page-68）。",
+   "file": "https://www.chongtak.edu.mo/uploads/ueditor/file/20261104/1793773932513809.pdf",
+   "label": "已公佈判給結果",
+   "closed": true,
+   "id": "n04679e350d8"
+  },
+  {
+   "school": "046",
+   "method": "公開招標",
+   "category": "交流及旅行",
+   "published": "2026-11-05",
+   "deadline": "2026-11-24T16:00",
+   "title": "認識祖國、愛我中華",
+   "url": "https://www.chongtak.edu.mo/list-64/507",
+   "note": "2026/2027學年參訪或學習交流公開招標項目二；編號 SC26-1190165；11 月 25 日 16:30 開標；12 月 3 日公佈判給結果（page-72）。",
+   "file": "https://www.chongtak.edu.mo/uploads/ueditor/file/20261104/1793773932513809.pdf",
+   "label": "已公佈判給結果",
+   "closed": true,
+   "id": "n046069542db"
+  },
+  {
+   "school": "046",
+   "method": "公開招標",
+   "category": "交流及旅行",
+   "published": "2026-11-05",
+   "deadline": "2026-11-24T16:00",
+   "title": "姐妹學校交流——第一類別（姐妹學校締結與交流活動）",
+   "url": "https://www.chongtak.edu.mo/list-64/507",
+   "note": "2026/2027學年參訪或學習交流公開招標項目三；編號 SC26-1190177；11 月 25 日 16:30 開標；12 月 3 日公佈判給結果（page-73）。",
+   "file": "https://www.chongtak.edu.mo/uploads/ueditor/file/20261104/1793773932513809.pdf",
+   "label": "已公佈判給結果",
+   "closed": true,
+   "id": "n04653a2fdb8"
+  },
+  {
+   "school": "046",
+   "method": "公開招標",
+   "category": "交流及旅行",
+   "published": "2026-11-05",
+   "deadline": "2026-11-24T16:00",
+   "title": "學生德育發展——校外研學活動",
+   "url": "https://www.chongtak.edu.mo/list-64/508",
+   "note": "編號 SC26-1190168；11 月 25 日 16:30 開標；11 月 28 日公佈判給結果。",
+   "file": "https://www.chongtak.edu.mo/uploads/ueditor/file/20261104/1793774303101331.pdf",
+   "label": "已公佈判給結果",
+   "closed": true,
+   "id": "n0464cbef18c"
   },
   {
    "school": "002",
@@ -1034,6 +1123,34 @@ window.BOARD={
    "label": "已公佈中標結果",
    "closed": true,
    "id": "n0870b1a43b9"
+  },
+  {
+   "school": "046",
+   "method": "公開招標",
+   "category": "資訊及人工智能",
+   "published": "2026-10-16",
+   "deadline": "2026-11-06T17:00",
+   "title": "資訊設備購置",
+   "url": "https://www.chongtak.edu.mo/list-64/502",
+   "note": "SC26-1190225；須帶同公章親臨漁翁街 90 號遞交；11 月 7 日 11:30 開標；11 月 17 日公佈判給結果。",
+   "file": "https://www.chongtak.edu.mo/uploads/ueditor/file/20261015/1792045086812213.pdf",
+   "label": "已公佈判給結果",
+   "closed": true,
+   "id": "n0467d800365"
+  },
+  {
+   "school": "046",
+   "method": "公開招標",
+   "category": "資訊及人工智能",
+   "published": "2026-10-16",
+   "deadline": "2026-11-06T17:00",
+   "title": "人工智能實驗教室",
+   "url": "https://www.chongtak.edu.mo/list-64/501",
+   "note": "SC26-1190175；須帶同公章親臨漁翁街 90 號遞交；11 月 7 日 11:30 開標；11 月 17 日公佈判給結果。",
+   "file": "https://www.chongtak.edu.mo/uploads/ueditor/file/20261015/1792045027948555.pdf",
+   "label": "已公佈判給結果",
+   "closed": true,
+   "id": "n04622db22d7"
   },
   {
    "school": "096",
@@ -1839,6 +1956,20 @@ window.BOARD={
    "label": "已公佈判給結果",
    "closed": true,
    "id": "n08865f8ee25"
+  },
+  {
+   "school": "046",
+   "method": "書面詢價",
+   "category": "資訊及人工智能",
+   "published": "2026-08-07",
+   "deadline": "2026-08-17T16:00",
+   "title": "暑期資訊設備購置",
+   "url": "https://www.chongtak.edu.mo/list-64/492",
+   "note": "SC26-1190281；8 月 18 日 9:00 開標；8 月 19 日公佈判給結果。",
+   "file": "https://www.chongtak.edu.mo/uploads/ueditor/file/20260807/1786072727437374.pdf",
+   "label": "已公佈判給結果",
+   "closed": true,
+   "id": "n04601a390fc"
   },
   {
    "school": "087",
