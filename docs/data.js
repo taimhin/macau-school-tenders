@@ -1,5 +1,5 @@
 window.BOARD={
- "updated": "2026-12-24 22:31",
+ "updated": "2026-12-24 22:42",
  "start": "2026-08-01",
  "end": "2026-12-24",
  "final": false,
@@ -730,11 +730,13 @@ window.BOARD={
    ],
    "sources": [
     "https://www.srleng.edu.mo/announcement/category/category01",
-    "https://www.srleng.edu.mo/announcement?p=2",
+    "https://www.srleng.edu.mo/announcement/category/category01?p=2",
     "https://www.srleng.edu.mo/announcement/view/894",
-    "https://www.srleng.edu.mo/announcement/view/895"
+    "https://www.srleng.edu.mo/announcement/view/895",
+    "https://www.srleng.edu.mo/announcement/view/898",
+    "https://www.srleng.edu.mo/announcement/view/900"
    ],
-   "note": "已核對招標及一般公告列表；期內只有 8 月 31 日一項公開招標（科普教育設備及人工智能，分 E、G 兩類各收一條），9 月 23 日開標、9 月 30 日評標。另 7 月 21 日圖書購置書面詢價（9 月 23 日開標、9 月 30 日評標）及 7 月前已開標的教學人員學習團、校舍興建與修葺及設備購置公開招標（9 月 11 日評標結果）均屬期前招標，不另計；9 月 11 日「教學人員學習…」版面題為公開招標，PDF 實為 9 月 8 日評標結果。"
+   "note": "已核對「招標」欄目全部 2 頁。8 月 31 日公開招標（科普教育設備 E 類、人工智能實驗室 G 類）已收錄，9 月 23 日開標、9 月 30 日評標；另補收 9 月 11 日張貼的教學人員上海團及學生中華文化團評標結果（原招標於 7 月 11 日開標，屬期前招標，按校網 9 月 11 日發佈的評標結果列作已判給），以及 9 月 30 日閱讀推廣圖書購置書面詢價結果（9 月 23 日開標；校網未見原詢價公告）。"
   },
   {
    "id": "087",
@@ -3248,6 +3250,20 @@ window.BOARD={
    "id": "n0804ada199e"
   },
   {
+   "school": "086",
+   "method": "書面詢價",
+   "category": "圖書教材",
+   "published": "2026-09-30",
+   "basis": "詢價結果公佈",
+   "title": "2026-2027 年度閱讀推廣－圖書購置（書面詢價）",
+   "url": "https://www.srleng.edu.mo/announcement/view/898",
+   "note": "9 月 23 日開標（星光書店有限公司、一書齋兩家獲接納）；9 月 30 日詢價結果判給一書齋。校網未見原詢價公告及截止日期。",
+   "file": "https://www.srleng.edu.mo/uploads/attachment/2026/10/202610226ad98fb27dabd.pdf",
+   "label": "已公佈判給結果",
+   "closed": true,
+   "id": "n086d4e71e19"
+  },
+  {
    "school": "168",
    "method": "書面詢價",
    "category": "交流及旅行",
@@ -4534,6 +4550,62 @@ window.BOARD={
    "label": "已公佈判給結果",
    "closed": true,
    "id": "n063bbfb6d10"
+  },
+  {
+   "school": "086",
+   "method": "公開招標",
+   "category": "交流及旅行",
+   "published": "2026-09-11",
+   "basis": "評標結果公佈",
+   "title": "教學人員學習及弘揚中國歷史文化－上海 5 天團（6.1.1、6.1.2）",
+   "url": "https://www.srleng.edu.mo/announcement/view/895",
+   "note": "原招標於 7 月 11 日開標（期前招標）；校網 9 月 11 日於「招標」欄目發佈 9 月 8 日評標結果：6.1.1 及 6.1.2 均由金時代旅遊有限公司中標。",
+   "file": "https://www.srleng.edu.mo/uploads/attachment/2026/10/202610226ad98e6a7da13.pdf",
+   "label": "已公佈判給結果",
+   "closed": true,
+   "id": "n0864fe01c1a"
+  },
+  {
+   "school": "086",
+   "method": "公開招標",
+   "category": "交流及旅行",
+   "published": "2026-09-11",
+   "basis": "評標結果公佈",
+   "title": "中華文化及科普學習－四川六天團（6.2.1，M26-0005914639）",
+   "url": "https://www.srleng.edu.mo/announcement/view/895",
+   "note": "與教學人員上海團同一份 9 月 8 日評標結果；6.2.1 由金時代旅遊有限公司中標。",
+   "file": "https://www.srleng.edu.mo/uploads/attachment/2026/10/202610226ad98e6a7da13.pdf",
+   "label": "已公佈判給結果",
+   "closed": true,
+   "id": "n0860833ee75"
+  },
+  {
+   "school": "086",
+   "method": "公開招標",
+   "category": "交流及旅行",
+   "published": "2026-09-11",
+   "basis": "評標結果公佈",
+   "title": "中華文化及科普學習－重慶六天團（6.2.2，M26-0005920016）",
+   "url": "https://www.srleng.edu.mo/announcement/view/895",
+   "note": "與教學人員上海團同一份 9 月 8 日評標結果；6.2.2 由華盛國際旅遊有限公司中標。",
+   "file": "https://www.srleng.edu.mo/uploads/attachment/2026/10/202610226ad98e6a7da13.pdf",
+   "label": "已公佈判給結果",
+   "closed": true,
+   "id": "n0861bbc9cc1"
+  },
+  {
+   "school": "086",
+   "method": "公開招標",
+   "category": "交流及旅行",
+   "published": "2026-09-11",
+   "basis": "評標結果公佈",
+   "title": "中華文化及自然生態學習－西安六天團（6.2.3，M26-000592002）",
+   "url": "https://www.srleng.edu.mo/announcement/view/895",
+   "note": "與教學人員上海團同一份 9 月 8 日評標結果；6.2.3 由華盛國際旅遊有限公司中標。",
+   "file": "https://www.srleng.edu.mo/uploads/attachment/2026/10/202610226ad98e6a7da13.pdf",
+   "label": "已公佈判給結果",
+   "closed": true,
+   "id": "n086a1f23308"
   },
   {
    "school": "095",

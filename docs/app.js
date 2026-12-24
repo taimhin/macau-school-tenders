@@ -1,6 +1,6 @@
 'use strict';
 const $=id=>document.getElementById(id),B=window.BOARD,S=B.schools,N=B.notices,school=id=>S.find(s=>s.id===id),near=n=>n.deadline&&!n.closed&&Date.parse(n.deadline+(n.deadline.includes('T')?'':"T23:59")+':00+08:00')>Date.now(),op=N.filter(near),cats=[...new Set(N.map(n=>n.category))],colors=['#3266ff','#9d85ff','#13c4a3','#fbb444','#48c7ff','#e366bf','#e67d60','#6784ab','#84cd7d','#63a1ff','#8e7dfd','#d0c975'];
-const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c])),link=(u,t)=>/^https?:/.test(u)?'<a href="'+esc(u)+'" target="_blank" rel="noopener noreferrer">'+esc(t)+' ↗</a>':'',opt=(s,a)=>'<option value="">'+s+'</option>'+a.map(v=>'<option>'+esc(v)+'</option>').join(''),date=s=>s?s.replace('T',' '):'查閱原文',uniq=a=>new Set(a).size;
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c])),link=(u,t)=>/^(https?:|files\/)/.test(u)?'<a href="'+esc(u)+'" target="_blank" rel="noopener noreferrer">'+esc(t)+' ↗</a>':'',opt=(s,a)=>'<option value="">'+s+'</option>'+a.map(v=>'<option>'+esc(v)+'</option>').join(''),date=s=>s?s.replace('T',' '):'查閱原文',uniq=a=>new Set(a).size;
 const citedDate=n=>n.basis||'發佈日期',quote=n=>/詢價|報價/.test(n.method),restricted=n=>n.method==='邀請報價'||/指定邀請|限獲邀|限受邀|校方邀請|只限獲邀/.test(n.note||'');
 const dateFilter='只看已知發佈日';
 let tab='home',directory=false,rows=[],monthly=0,metric='items',period=0,saved=[];try{saved=JSON.parse(localStorage.getItem('starred')||'[]')}catch{}
