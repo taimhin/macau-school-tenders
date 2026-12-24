@@ -345,11 +345,17 @@ window.BOARD={
    "urls": [
     "https://www.emm.edu.mo"
    ],
-   "state": "pending",
+   "state": "checked",
    "campuses": [
     "113",
     "155"
-   ]
+   ],
+   "sources": [
+    "https://www.emm.edu.mo/schoolBidding_nav.html",
+    "https://www.emm.edu.mo/schoolBidding_middlePage/page/0.html",
+    "https://www.emm.edu.mo/schoolBidding_kindergartenPage/page/0.html"
+   ],
+   "note": "已核對中學部（5 頁）及小幼部（2 頁）招標文件列表，期內中學部 5 項、小幼部 2 項公告；小幼部「參訪或學習交流活動及校本培訓活動」公開招標（報價書編號 2026202701）含 7 個須獨立填寫報價表的活動子項目，按分項分列 7 條。中學部 7 月 16 日發布的校舍修葺（暑期）及四項設備／人工智能實驗教室公開招標，期內 8/6、8/9 只見開標結果，屬期前招標，不計入。小幼部兩項招標文件均未列明截止日期時間。"
   },
   {
    "id": "049",
@@ -1181,6 +1187,18 @@ window.BOARD={
    "note": "項目編號 SC26-1189452、SC26-1190400；書面詢價，限獲邀請的三間公司（星光書店有限公司、正能量書房、一書齋）報價，須競投全部項目；交至高樓街 36 號；查詢伍思琪 28976464。",
    "file": "https://edm.edu.mo/wp-content/uploads/2026/12/%E6%B5%B7%E6%98%9F%E4%B8%AD%E5%AD%B8004%E5%8F%8A1652627%E5%AD%B8%E5%B9%B4%E9%96%B1%E8%AE%80%E6%8E%A8%E5%BB%A3_%E9%82%80%E8%AB%8B%E8%A9%A2%E5%83%B9%E5%85%AC%E5%87%BD.pdf",
    "id": "n09367f8261b"
+  },
+  {
+   "school": "048",
+   "method": "公開招標",
+   "category": "資訊及人工智能",
+   "published": "2026-12-19",
+   "deadline": "2027-01-08T17:00",
+   "title": "校舍興建與修葺及設備購置－資訊設備（中學部）",
+   "url": "https://www.emm.edu.mo/artileDetailPage/article/mxttyd0p.html",
+   "note": "編號 SC26-1191034；公開招標文件取得期 2026-12-19 至 2027-01-07；交標期限 2027-01-08 17:00，地點為澳坊中學（中學部）地下傳達室；開標 2027-01-11 11:00 於地下會議室；期內未見結果。",
+   "file": "https://www.emm.edu.mo/bidding/8C38FC55-00AA-866E-A7BE-4F064B863B45.pdf",
+   "id": "n048da118fd1"
   },
   {
    "school": "002",
@@ -2624,6 +2642,33 @@ window.BOARD={
    "id": "n0425b228d74"
   },
   {
+   "school": "048",
+   "method": "公開招標",
+   "category": "圖書教材",
+   "published": "2026-09-30",
+   "deadline": "2026-10-20T17:00",
+   "title": "閱讀推廣－圖書購置（中學部）",
+   "url": "https://www.emm.edu.mo/artileDetailPage/article/mune6ec3.html",
+   "note": "編號 SC26-1191362；閱讀推廣 13.1.1.1 紙本圖書（R26-0005921386）。標書須於 2026-10-20 17:00 前交至澳坊中學地下總務處；開標 2026-10-21 14:15 於地下會議室；10/21 公佈開標結果、10/26 公佈判給結果。",
+   "file": "https://www.emm.edu.mo/bidding/BD0FE775-760C-9209-37A5-DBFA9DABACC0.pdf",
+   "label": "已公佈判給結果",
+   "closed": true,
+   "id": "n0480678718b"
+  },
+  {
+   "school": "048",
+   "method": "公開招標",
+   "category": "圖書教材",
+   "published": "2026-09-30",
+   "title": "閱讀推廣－圖書購置（小幼部）",
+   "url": "https://www.emm.edu.mo/artileDetailPage/article/munb9zl4.html",
+   "note": "編號 SC26-1192105；小幼部閱讀推廣（紙本圖書）。投標公司須知及報價單總表未載截止日期時間，僅要求於標書訂明之截標日期前密封遞交澳坊中學（小幼部）；每頁報價單須蓋章及標頁碼；聯絡圖書館李老師 28450311；2026-11-12 公佈判給結果。",
+   "file": "https://www.emm.edu.mo/%E6%8A%95%E6%A8%99%E5%85%AC%E5%8F%B8%E9%A0%88%E7%9F%A5.pdf",
+   "label": "已公佈判給結果",
+   "closed": true,
+   "id": "n04821afb13d"
+  },
+  {
    "school": "075",
    "method": "公開招標",
    "category": "資訊及人工智能",
@@ -3291,6 +3336,111 @@ window.BOARD={
    "label": "已公佈招標結果",
    "closed": true,
    "id": "n0542eb20249"
+  },
+  {
+   "school": "048",
+   "method": "公開招標",
+   "category": "交流及旅行",
+   "published": "2026-09-11",
+   "deadline": "2026-09-30T17:00",
+   "title": "高三畢業旅行（中學部）",
+   "url": "https://www.emm.edu.mo/artileDetailPage/article/mtw8pikl.html",
+   "note": "2026/2027 學年高三畢業旅行（2026 年 12 月舉行）；招標期自登報日起至 2026-09-30 17:00；開標 2026-10-05 11:00 於地下會議室；10/05 公佈開標結果、10/10 公佈判給結果；查詢許老師 28422665。",
+   "file": "https://www.emm.edu.mo/bidding/29898952-58C8-04A4-A4F6-F48BA5C2A535.pdf",
+   "label": "已公佈判給結果",
+   "closed": true,
+   "id": "n048abf22828"
+  },
+  {
+   "school": "048",
+   "method": "公開招標",
+   "category": "培訓及活動",
+   "published": "2026-09-11",
+   "title": "2026 年度中小幼教師團建活動",
+   "url": "https://www.emm.edu.mo/artileDetailPage/article/mtw5d3tg.html",
+   "note": "澳坊中學（155 校部）同一招標公告 7 個活動子項目之一（報價書編號 2026202701，附表序號 1）；每項活動須獨立填寫一份報價表，校方保留部分判給。橫琴，2027 年 1 月至 5 月（1 日），中小幼教學人員共 180 人；行程須以教師團建為核心。報價書須密封遞交至澳門東北大馬路南澳花園 109 號 1、2 樓；查詢謝明珍校長助理 28450311；2026-10-14 公佈判給結果。",
+   "file": "https://www.emm.edu.mo/%E6%BE%B3%E5%9D%8A%E4%B8%AD%E5%AD%B8(155%E6%A0%A1%E9%83%A8)2026%E8%87%B32027%E5%AD%B8%E5%B9%B4%E2%80%9C%E5%8F%83%E8%A8%AA%E6%88%96%E5%AD%B8%E7%BF%92%E4%BA%A4%E6%B5%81%E6%B4%BB%E5%8B%95%E5%8F%8A%E6%A0%A1%E6%9C%AC%E5%9F%B9%E8%A8%93%E6%B4%BB%E5%8B%95%E2%80%9D%E8%A1%8C%E7%A8%8B%E6%9C%8D%E5%8B%99%E6%8B%9B%E6%A8%99%E6%96%B9%E6%A1%88%E5%8F%8A%E5%A0%B1%E5%83%B9%E9%A0%88%E7%9F%A5.pdf",
+   "label": "已公佈判給結果",
+   "closed": true,
+   "id": "n0484ce4ae85"
+  },
+  {
+   "school": "048",
+   "method": "公開招標",
+   "category": "交流及旅行",
+   "published": "2026-09-11",
+   "title": "教學人員學習及弘揚中國歷史文化之雲南歷史文化學習團",
+   "url": "https://www.emm.edu.mo/artileDetailPage/article/mtw5d3tg.html",
+   "note": "澳坊中學（155 校部）同一招標公告 7 個活動子項目之一（報價書編號 2026202701，附表序號 2；M26-0005932527）；每項活動須獨立填寫一份報價表，校方保留部分判給。雲南，2026-12-19 至 2026-12-23（5 日 4 夜），教學人員 25 人；須包括至少 1 個「全國愛國主義教育示範基地」。報價書須密封遞交至澳門東北大馬路南澳花園 109 號 1、2 樓；查詢謝明珍校長助理 28450311；2026-10-14 公佈判給結果。",
+   "file": "https://www.emm.edu.mo/%E6%BE%B3%E5%9D%8A%E4%B8%AD%E5%AD%B8(155%E6%A0%A1%E9%83%A8)2026%E8%87%B32027%E5%AD%B8%E5%B9%B4%E2%80%9C%E5%8F%83%E8%A8%AA%E6%88%96%E5%AD%B8%E7%BF%92%E4%BA%A4%E6%B5%81%E6%B4%BB%E5%8B%95%E5%8F%8A%E6%A0%A1%E6%9C%AC%E5%9F%B9%E8%A8%93%E6%B4%BB%E5%8B%95%E2%80%9D%E8%A1%8C%E7%A8%8B%E6%9C%8D%E5%8B%99%E6%8B%9B%E6%A8%99%E6%96%B9%E6%A1%88%E5%8F%8A%E5%A0%B1%E5%83%B9%E9%A0%88%E7%9F%A5.pdf",
+   "label": "已公佈判給結果",
+   "closed": true,
+   "id": "n048df0b16bd"
+  },
+  {
+   "school": "048",
+   "method": "公開招標",
+   "category": "交流及旅行",
+   "published": "2026-09-11",
+   "title": "「認識祖國、愛我中華」小學生粵北山嶺探索之旅",
+   "url": "https://www.emm.edu.mo/artileDetailPage/article/mtw5d3tg.html",
+   "note": "澳坊中學（155 校部）同一招標公告 7 個活動子項目之一（報價書編號 2026202701，附表序號 3；M26-0005935318）；每項活動須獨立填寫一份報價表，校方保留部分判給。廣東省，2027-02-20 至 2027-02-21（2 日 1 夜），小學生 40 人及教職員 4 人。報價書須密封遞交至澳門東北大馬路南澳花園 109 號 1、2 樓；查詢謝明珍校長助理 28450311；2026-10-14 公佈判給結果。",
+   "file": "https://www.emm.edu.mo/%E6%BE%B3%E5%9D%8A%E4%B8%AD%E5%AD%B8(155%E6%A0%A1%E9%83%A8)2026%E8%87%B32027%E5%AD%B8%E5%B9%B4%E2%80%9C%E5%8F%83%E8%A8%AA%E6%88%96%E5%AD%B8%E7%BF%92%E4%BA%A4%E6%B5%81%E6%B4%BB%E5%8B%95%E5%8F%8A%E6%A0%A1%E6%9C%AC%E5%9F%B9%E8%A8%93%E6%B4%BB%E5%8B%95%E2%80%9D%E8%A1%8C%E7%A8%8B%E6%9C%8D%E5%8B%99%E6%8B%9B%E6%A8%99%E6%96%B9%E6%A1%88%E5%8F%8A%E5%A0%B1%E5%83%B9%E9%A0%88%E7%9F%A5.pdf",
+   "label": "已公佈判給結果",
+   "closed": true,
+   "id": "n0484f16f0e6"
+  },
+  {
+   "school": "048",
+   "method": "公開招標",
+   "category": "交流及旅行",
+   "published": "2026-09-11",
+   "title": "「認識祖國、愛我中華」香港中華文化及城市現代發展研學團",
+   "url": "https://www.emm.edu.mo/artileDetailPage/article/mtw5d3tg.html",
+   "note": "澳坊中學（155 校部）同一招標公告 7 個活動子項目之一（報價書編號 2026202701，附表序號 4；M26-0005935357）；每項活動須獨立填寫一份報價表，校方保留部分判給。香港，2027-05-15（1 日），小學生 40 人及教職員 4 人；學習點包括香港故宮文化博物館、啟德體育園等。報價書須密封遞交至澳門東北大馬路南澳花園 109 號 1、2 樓；查詢謝明珍校長助理 28450311；2026-10-14 公佈判給結果。",
+   "file": "https://www.emm.edu.mo/%E6%BE%B3%E5%9D%8A%E4%B8%AD%E5%AD%B8(155%E6%A0%A1%E9%83%A8)2026%E8%87%B32027%E5%AD%B8%E5%B9%B4%E2%80%9C%E5%8F%83%E8%A8%AA%E6%88%96%E5%AD%B8%E7%BF%92%E4%BA%A4%E6%B5%81%E6%B4%BB%E5%8B%95%E5%8F%8A%E6%A0%A1%E6%9C%AC%E5%9F%B9%E8%A8%93%E6%B4%BB%E5%8B%95%E2%80%9D%E8%A1%8C%E7%A8%8B%E6%9C%8D%E5%8B%99%E6%8B%9B%E6%A8%99%E6%96%B9%E6%A1%88%E5%8F%8A%E5%A0%B1%E5%83%B9%E9%A0%88%E7%9F%A5.pdf",
+   "label": "已公佈判給結果",
+   "closed": true,
+   "id": "n0489d831176"
+  },
+  {
+   "school": "048",
+   "method": "公開招標",
+   "category": "交流及旅行",
+   "published": "2026-09-11",
+   "title": "姐妹學校交流團—早期閱讀活動設計與指導",
+   "url": "https://www.emm.edu.mo/artileDetailPage/article/mtw5d3tg.html",
+   "note": "澳坊中學（155 校部）同一招標公告 7 個活動子項目之一（報價書編號 2026202701，附表序號 5；M26-0005942605）；每項活動須獨立填寫一份報價表，校方保留部分判給。橫琴粵澳深度合作區中心幼兒園，2027 年 3 月至 6 月（1 日），教學人員 23 人。報價書須密封遞交至澳門東北大馬路南澳花園 109 號 1、2 樓；查詢謝明珍校長助理 28450311；2026-10-14 公佈判給結果。",
+   "file": "https://www.emm.edu.mo/%E6%BE%B3%E5%9D%8A%E4%B8%AD%E5%AD%B8(155%E6%A0%A1%E9%83%A8)2026%E8%87%B32027%E5%AD%B8%E5%B9%B4%E2%80%9C%E5%8F%83%E8%A8%AA%E6%88%96%E5%AD%B8%E7%BF%92%E4%BA%A4%E6%B5%81%E6%B4%BB%E5%8B%95%E5%8F%8A%E6%A0%A1%E6%9C%AC%E5%9F%B9%E8%A8%93%E6%B4%BB%E5%8B%95%E2%80%9D%E8%A1%8C%E7%A8%8B%E6%9C%8D%E5%8B%99%E6%8B%9B%E6%A8%99%E6%96%B9%E6%A1%88%E5%8F%8A%E5%A0%B1%E5%83%B9%E9%A0%88%E7%9F%A5.pdf",
+   "label": "已公佈判給結果",
+   "closed": true,
+   "id": "n048c0c9897d"
+  },
+  {
+   "school": "048",
+   "method": "公開招標",
+   "category": "交流及旅行",
+   "published": "2026-09-11",
+   "title": "姐妹學校交流團—「幼小銜接」早期閱讀與識字教學",
+   "url": "https://www.emm.edu.mo/artileDetailPage/article/mtw5d3tg.html",
+   "note": "澳坊中學（155 校部）同一招標公告 7 個活動子項目之一（報價書編號 2026202701，附表序號 6；M26-0005942653）；每項活動須獨立填寫一份報價表，校方保留部分判給。由橫琴到澳坊中學（小幼部）／澳門，2027 年 3 月至 6 月（1 日），由姐妹學校派出的 3 名教學人員，安排交通及行程。報價書須密封遞交至澳門東北大馬路南澳花園 109 號 1、2 樓；查詢謝明珍校長助理 28450311；2026-10-14 公佈判給結果。",
+   "file": "https://www.emm.edu.mo/%E6%BE%B3%E5%9D%8A%E4%B8%AD%E5%AD%B8(155%E6%A0%A1%E9%83%A8)2026%E8%87%B32027%E5%AD%B8%E5%B9%B4%E2%80%9C%E5%8F%83%E8%A8%AA%E6%88%96%E5%AD%B8%E7%BF%92%E4%BA%A4%E6%B5%81%E6%B4%BB%E5%8B%95%E5%8F%8A%E6%A0%A1%E6%9C%AC%E5%9F%B9%E8%A8%93%E6%B4%BB%E5%8B%95%E2%80%9D%E8%A1%8C%E7%A8%8B%E6%9C%8D%E5%8B%99%E6%8B%9B%E6%A8%99%E6%96%B9%E6%A1%88%E5%8F%8A%E5%A0%B1%E5%83%B9%E9%A0%88%E7%9F%A5.pdf",
+   "label": "已公佈判給結果",
+   "closed": true,
+   "id": "n048fed3ae4c"
+  },
+  {
+   "school": "048",
+   "method": "公開招標",
+   "category": "交流及旅行",
+   "published": "2026-09-11",
+   "title": "姐妹學校交流團—環境創設與文化滲透（紹興安昌）",
+   "url": "https://www.emm.edu.mo/artileDetailPage/article/mtw5d3tg.html",
+   "note": "澳坊中學（155 校部）同一招標公告 7 個活動子項目之一（報價書編號 2026202701，附表序號 7；M26-0005942692）；每項活動須獨立填寫一份報價表，校方保留部分判給。紹興市柯橋區安昌中心幼稚園，2027-03-26 至 2027-03-28（3 日 2 夜），教學人員 13 人。報價書須密封遞交至澳門東北大馬路南澳花園 109 號 1、2 樓；查詢謝明珍校長助理 28450311；2026-10-14 公佈判給結果。",
+   "file": "https://www.emm.edu.mo/%E6%BE%B3%E5%9D%8A%E4%B8%AD%E5%AD%B8(155%E6%A0%A1%E9%83%A8)2026%E8%87%B32027%E5%AD%B8%E5%B9%B4%E2%80%9C%E5%8F%83%E8%A8%AA%E6%88%96%E5%AD%B8%E7%BF%92%E4%BA%A4%E6%B5%81%E6%B4%BB%E5%8B%95%E5%8F%8A%E6%A0%A1%E6%9C%AC%E5%9F%B9%E8%A8%93%E6%B4%BB%E5%8B%95%E2%80%9D%E8%A1%8C%E7%A8%8B%E6%9C%8D%E5%8B%99%E6%8B%9B%E6%A8%99%E6%96%B9%E6%A1%88%E5%8F%8A%E5%A0%B1%E5%83%B9%E9%A0%88%E7%9F%A5.pdf",
+   "label": "已公佈判給結果",
+   "closed": true,
+   "id": "n0489ab04aed"
   },
   {
    "school": "054",
@@ -4039,6 +4189,30 @@ window.BOARD={
    "label": "已公佈判給結果",
    "closed": true,
    "id": "n04601a390fc"
+  },
+  {
+   "school": "048",
+   "method": "公開招標",
+   "category": "設備及家具",
+   "published": "2026-08-05",
+   "deadline": "2026-08-24T17:00",
+   "title": "其他設備（電器）（中學部）",
+   "url": "https://www.emm.edu.mo/artileDetailPage/article/msgtvbl3.html",
+   "note": "2025/2026 學年；編號 SC25-1187079。招標文件取得期 2026-08-06 09:00 至 2026-08-24 17:00；交標期限 2026-08-24 17:00，須親臨交至地下大堂投標箱並填寫收集標書登記表；開標 2026-08-25 10:30 於地下層會議室；期內未見結果。",
+   "file": "https://www.emm.edu.mo/bidding/5877E3C8-22F5-1513-F0D7-A4DC87F33B9C.pdf",
+   "id": "n048148e97d4"
+  },
+  {
+   "school": "048",
+   "method": "公開招標",
+   "category": "體育用品",
+   "published": "2026-08-05",
+   "deadline": "2026-08-25T17:00",
+   "title": "體育設備（中學部）",
+   "url": "https://www.emm.edu.mo/artileDetailPage/article/msgtozxb.html",
+   "note": "2026/2027 學年；編號 SC26-1191365。招標文件取得期 2026-08-06 至 2026-08-25；交標期限 2026-08-25 17:00 於地下總務處；開標 2026-08-26 10:30 於地下會議室；期內未見結果。",
+   "file": "https://www.emm.edu.mo/bidding/B107B50A-0917-9089-5B0B-FE6436A97378.pdf",
+   "id": "n048d701d900"
   },
   {
    "school": "087",
