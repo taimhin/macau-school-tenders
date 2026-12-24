@@ -1,5 +1,5 @@
 window.BOARD={
- "updated": "2026-12-24 21:54",
+ "updated": "2026-12-24 21:55",
  "start": "2026-08-01",
  "end": "2026-12-24",
  "final": false,
@@ -160,7 +160,11 @@ window.BOARD={
    "urls": [
     "http://www.kaichi.edu.mo"
    ],
-   "state": "pending"
+   "state": "limited",
+   "sources": [
+    "https://www.kaichi.edu.mo/"
+   ],
+   "note": "官網只轉址至 Linktree（linktr.ee/kaichi1989），未能讀取，亦未見招標或採購欄目。"
   },
   {
    "id": "042",
