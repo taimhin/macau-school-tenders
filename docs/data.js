@@ -1224,10 +1224,16 @@ window.BOARD={
    "urls": [
     "https://www.cons.gov.mo/"
    ],
-   "state": "pending",
+   "state": "checked",
    "campuses": [
     "191"
-   ]
+   ],
+   "sources": [
+    "https://www.cons.gov.mo/",
+    "https://portal.dsedj.gov.mo/webdsejspace/cons/Inter_main_page.jsp",
+    "https://www.pcp.gov.mo/"
+   ],
+   "note": "已核對學院官網（cons.gov.mo 導向教青局演藝學院專頁）主選單、新聞消息、資訊下載及站內搜尋，未設招標／採購欄目；搜尋「招標」、「採購」、「詢價」、「報價」均 0 筆，另查公共採購平台未見學院招標項目，期內未見招標或詢價公告。"
   }
  ],
  "notices": [
