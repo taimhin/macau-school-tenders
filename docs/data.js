@@ -1,5 +1,5 @@
 window.BOARD={
- "updated": "2026-12-24 22:25",
+ "updated": "2026-12-24 22:26",
  "start": "2026-08-01",
  "end": "2026-12-24",
  "final": false,
@@ -444,11 +444,12 @@ window.BOARD={
    "urls": [
     "http://www.msy.edu.mo"
    ],
-   "state": "pending",
+   "state": "failed",
    "campuses": [
     "127",
     "134"
-   ]
+   ],
+   "note": "官網 http://www.msy.edu.mo 及 https://msy.edu.mo 均被 Cloudflare 攔截（HTTP 403，Node fetch 與 curl.exe 皆無法讀取），未能核對期內招標公告。"
   },
   {
    "id": "063",
