@@ -223,10 +223,14 @@ window.BOARD={
    "urls": [
     "http://www.stanthonysmacau.com"
    ],
-   "state": "pending",
+   "state": "checked",
    "campuses": [
     "081"
-   ]
+   ],
+   "sources": [
+    "https://www.stanthonysmacau.com/new-page-2"
+   ],
+   "note": "已核對官網 Tender（書面詢價）頁及網站 sitemap；Tender 頁僅列 2023/2024 年度招標判給結果及 5 份書面詢價函，未見 2026-08-01 至 2026-12-24 期內招標或詢價公告。"
   },
   {
    "id": "026",
