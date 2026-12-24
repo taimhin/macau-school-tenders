@@ -195,10 +195,16 @@ window.BOARD={
    "urls": [
     "http://www.mbc.edu.mo"
    ],
-   "state": "pending",
+   "state": "partial",
    "campuses": [
     "159"
-   ]
+   ],
+   "sources": [
+    "https://www.mbc.edu.mo/it-school/mbc/mbcindex.html",
+    "https://tinyurl.com/mbct0922a",
+    "https://tinyurl.com/mbct0929"
+   ],
+   "note": "已核對校方招標資訊頁；期內招標 3（公開標，9 月 22 日）及招標 4（詢價標，9 月 29 日）的短連結均指向 Google Drive。已讀取 Drive 資料夾分組：招標 3 有 A、B、C、H、I、K 六組，招標 4 有 G、J 兩組，故按組分列；10 月 15 日公佈開標結果、10 月 28 日公佈評標結果。Drive 內 PDF 未能完整下載，各組截止時間、開標/評標明細及判給公司未能核實。"
   },
   {
    "id": "021",
@@ -3331,6 +3337,32 @@ window.BOARD={
    "id": "n1680529056e"
   },
   {
+   "school": "020",
+   "method": "書面詢價",
+   "category": "設備及家具",
+   "published": "2026-09-29",
+   "title": "校舍興建與修葺及設備購置－其他設備（藝術設備）（招標 4 G 組）",
+   "url": "https://www.mbc.edu.mo/it-school/mbc/mbcindex.html",
+   "note": "2026/2027 學校年度學校發展資助計劃—招標 4（詢價標）G 組；限獲邀公司，校方以電郵發出邀請；Drive 內有獨立組別標書 PDF；10 月 15 日公佈開標結果、10 月 28 日公佈評標結果；附件未能完整讀取，截止時間及判給明細待核。",
+   "file": "https://drive.google.com/file/d/1zggkpjhEixrwDYLc64PVC7Rr7JwMbFs1/view",
+   "label": "已公佈評標結果",
+   "closed": true,
+   "id": "n0204c64b9cd"
+  },
+  {
+   "school": "020",
+   "method": "書面詢價",
+   "category": "圖書教材",
+   "published": "2026-09-29",
+   "title": "圖書購置（招標 4 J 組）",
+   "url": "https://www.mbc.edu.mo/it-school/mbc/mbcindex.html",
+   "note": "2026/2027 學校年度學校發展資助計劃—招標 4（詢價標）J 組；限獲邀公司，校方以電郵發出邀請；Drive 內有獨立組別標書及書單；10 月 15 日公佈開標結果、10 月 28 日公佈評標結果；附件未能完整讀取，截止時間及判給明細待核。",
+   "file": "https://drive.google.com/file/d/12wNNkjCzvrwqRN2dVyoX8V7Vagk15RyG/view",
+   "label": "已公佈評標結果",
+   "closed": true,
+   "id": "n020fdbe3160"
+  },
+  {
    "school": "014",
    "method": "公開招標",
    "category": "體育用品",
@@ -3716,6 +3748,84 @@ window.BOARD={
    "label": "已公佈判給結果",
    "closed": true,
    "id": "n188c25da945"
+  },
+  {
+   "school": "020",
+   "method": "公開招標",
+   "category": "校舍工程",
+   "published": "2026-09-22",
+   "title": "校舍興建與修葺及設備購置－校舍修葺（招標 3 A 組）",
+   "url": "https://www.mbc.edu.mo/it-school/mbc/mbcindex.html",
+   "note": "2026/2027 學校年度學校發展資助計劃—招標 3（公開標）A 組；Drive 內有獨立組別標書 PDF；10 月 15 日公佈開標結果、10 月 28 日公佈評標結果；附件未能完整讀取，截止時間及判給明細待核。",
+   "file": "https://drive.google.com/file/d/13QDXlEOua_lriMVckb3OzrxvxpfMiEJL/view",
+   "label": "已公佈評標結果",
+   "closed": true,
+   "id": "n0208270f61c"
+  },
+  {
+   "school": "020",
+   "method": "公開招標",
+   "category": "科普及教學設備",
+   "published": "2026-09-22",
+   "title": "校舍興建與修葺及設備購置－科普教育設備（招標 3 B 組）",
+   "url": "https://www.mbc.edu.mo/it-school/mbc/mbcindex.html",
+   "note": "2026/2027 學校年度學校發展資助計劃—招標 3（公開標）B 組；Drive 內有獨立組別標書 PDF；10 月 15 日公佈開標結果、10 月 28 日公佈評標結果；附件未能完整讀取，截止時間及判給明細待核。",
+   "file": "https://drive.google.com/file/d/1R6h-w1VFUxL8N-KdzuwR153J82Aq24cY/view",
+   "label": "已公佈評標結果",
+   "closed": true,
+   "id": "n020efde5244"
+  },
+  {
+   "school": "020",
+   "method": "公開招標",
+   "category": "資訊及人工智能",
+   "published": "2026-09-22",
+   "title": "校舍興建與修葺及設備購置－資訊設備（招標 3 C 組）",
+   "url": "https://www.mbc.edu.mo/it-school/mbc/mbcindex.html",
+   "note": "2026/2027 學校年度學校發展資助計劃—招標 3（公開標）C 組；Drive 內有獨立組別標書 PDF；10 月 15 日公佈開標結果、10 月 28 日公佈評標結果；附件未能完整讀取，截止時間及判給明細待核。",
+   "file": "https://drive.google.com/file/d/1gx0-clU1vR7LjfmLHzrY04OvWCTloMdz/view",
+   "label": "已公佈評標結果",
+   "closed": true,
+   "id": "n02068eb908a"
+  },
+  {
+   "school": "020",
+   "method": "公開招標",
+   "category": "體育用品",
+   "published": "2026-09-22",
+   "title": "體育設備（招標 3 H 組）",
+   "url": "https://www.mbc.edu.mo/it-school/mbc/mbcindex.html",
+   "note": "2026/2027 學校年度學校發展資助計劃—招標 3（公開標）H 組；Drive 內有獨立組別標書 PDF；10 月 15 日公佈開標結果、10 月 28 日公佈評標結果；附件未能完整讀取，截止時間及判給明細待核。",
+   "file": "https://drive.google.com/file/d/1Q1EvyRx2z93VDGO6rOu60Ga3skx1sYKa/view",
+   "label": "已公佈評標結果",
+   "closed": true,
+   "id": "n02025997018"
+  },
+  {
+   "school": "020",
+   "method": "公開招標",
+   "category": "交流及旅行",
+   "published": "2026-09-22",
+   "title": "參訪或學習交流（招標 3 I 組）",
+   "url": "https://www.mbc.edu.mo/it-school/mbc/mbcindex.html",
+   "note": "2026/2027 學校年度學校發展資助計劃—招標 3（公開標）I 組；校方 10 月 9 日就本組發出補充說明，Drive 內 I 組 PDF 亦於 10 月 8 日更新；10 月 15 日公佈開標結果、10 月 28 日公佈評標結果；附件未能完整讀取，截止時間及判給明細待核。",
+   "file": "https://drive.google.com/file/d/1r1LtCyzs40NRm6nh6JuMKRTAZesdKVda/view",
+   "label": "已公佈評標結果",
+   "closed": true,
+   "id": "n02091c862fd"
+  },
+  {
+   "school": "020",
+   "method": "公開招標",
+   "category": "資訊及人工智能",
+   "published": "2026-09-22",
+   "title": "人工智能實驗教室（招標 3 K 組）",
+   "url": "https://www.mbc.edu.mo/it-school/mbc/mbcindex.html",
+   "note": "2026/2027 學校年度學校發展資助計劃—招標 3（公開標）K 組；Drive 內有獨立組別標書 PDF；10 月 15 日公佈開標結果、10 月 28 日公佈評標結果；附件未能完整讀取，截止時間及判給明細待核。",
+   "file": "https://drive.google.com/file/d/1JYqZeJtAhA1JqDpfB53SWCzYiSVvGMIz/view",
+   "label": "已公佈評標結果",
+   "closed": true,
+   "id": "n020cb68df6d"
   },
   {
    "school": "064",
