@@ -948,10 +948,15 @@ window.BOARD={
    "urls": [
     "http://www.lct.k12.edu.mo"
    ],
-   "state": "pending",
+   "state": "checked",
    "campuses": [
     "094"
-   ]
+   ],
+   "sources": [
+    "https://www.lct.k12.edu.mo/lct/",
+    "https://www.lct.k12.edu.mo/lct/?cat=14"
+   ],
+   "note": "已核對 WordPress 網站 2026-08-01 至 2026-12-24 期間文章（11 篇，全為校園新聞）、全部頁面及媒體庫，未見招標／採購／詢價公告。"
   },
   {
    "id": "122",
