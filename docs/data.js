@@ -1,5 +1,5 @@
 window.BOARD={
- "updated": "2026-12-24 22:26",
+ "updated": "2026-12-24 22:27",
  "start": "2026-08-01",
  "end": "2026-12-24",
  "final": false,
@@ -1059,10 +1059,14 @@ window.BOARD={
    "urls": [
     "http://www.acm.edu.mo"
    ],
-   "state": "pending",
+   "state": "failed",
    "campuses": [
     "156"
-   ]
+   ],
+   "sources": [
+    "https://www.acm.edu.mo/"
+   ],
+   "note": "官網 https://www.acm.edu.mo/ 回應 403 瀏覽器檢查挑戰（HASHCASH），Node fetch 與 curl.exe 均被攔截，未能核對期內招標公告。"
   },
   {
    "id": "159",
