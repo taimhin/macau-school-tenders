@@ -1,5 +1,5 @@
 window.BOARD={
- "updated": "2026-12-24 21:48",
+ "updated": "2026-12-24 21:50",
  "start": "2026-08-01",
  "end": "2026-12-24",
  "final": false,
@@ -669,7 +669,12 @@ window.BOARD={
    "urls": [
     "https://eof.k12.edu.mo/"
    ],
-   "state": "pending"
+   "state": "checked",
+   "sources": [
+    "https://eof.k12.edu.mo/",
+    "https://eof.k12.edu.mo/?s=%E6%8B%9B%E6%A8%99"
+   ],
+   "note": "官網未設招標欄目；站內搜尋「招標／採購／詢價／報價／投標」均無期內招標公告。"
   },
   {
    "id": "200",
