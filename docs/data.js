@@ -1105,10 +1105,16 @@ window.BOARD={
    "urls": [
     "http://www.eozgy.k12.edu.mo/"
    ],
-   "state": "pending",
+   "state": "checked",
    "campuses": [
     "173"
-   ]
+   ],
+   "sources": [
+    "https://www.eozgy.k12.edu.mo/eozgy2/",
+    "https://www.eozgy.k12.edu.mo/eozgy2/index.php/blog/",
+    "https://www.eozgy.k12.edu.mo/eozgy2/wp-json/wp/v2/posts?after=2026-08-01T00:00:00&before=2026-12-25T00:00:00&per_page=100"
+   ],
+   "note": "已核對官網（WordPress）全站頁面及期間 75 篇消息，並以站內搜尋查「招標／採購／詢價／報價／投標」均無結果；官網未設招標欄目，未見期內招標或採購公告。"
   },
   {
    "id": "188",
