@@ -153,7 +153,8 @@ window.BOARD={
    "name": "明愛學校",
    "address": "里斯本街299、371、387號",
    "urls": [],
-   "state": "pending"
+   "state": "missing",
+   "note": "教青局名錄未列網址，無官網可核對。"
   },
   {
    "id": "030",
