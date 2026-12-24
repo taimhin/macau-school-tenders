@@ -464,11 +464,15 @@ window.BOARD={
    "urls": [
     "http://www.keangpeng.edu.mo"
    ],
-   "state": "pending",
+   "state": "checked",
    "campuses": [
     "020",
     "131"
-   ]
+   ],
+   "sources": [
+    "http://www.keangpeng.edu.mo/tender"
+   ],
+   "note": "已核對學校招標文件頁全部公告，並逐份開啟期內 PDF（多為掃描件）核實日期。期內共 14 項：小學部 4 項、中學部 10 項（8 月 7 日六項書面詢價及一項公開招標、9 月 11 日兩項公開招標等）。原公告在期前而未收：7 月 20 日暑期校舍工程(二)及資訊設備購置（8/4 截標，8/12 判給）、7 月 23 日小學部 KP202601 參訪或學習交流（8/24 截標，8/27 及 9/11 判給，另有 7/20 暑期工程判給）；3 月午膳詢價及 2025 年 12 月人工智能教室招標亦不計。"
   },
   {
    "id": "064",
@@ -1295,6 +1299,18 @@ window.BOARD={
    "url": "https://drive.google.com/drive/folders/1Wg9WMcFWwcthZEckaBviwLKx-xka1Oxo?usp=sharing",
    "note": "標書存於校方 Google Drive 資料夾，未能讀取，截標時間待核。",
    "id": "n09616c3b3ed"
+  },
+  {
+   "school": "063",
+   "method": "書面詢價",
+   "category": "圖書教材",
+   "published": "2026-12-17",
+   "basis": "詢價開始",
+   "deadline": "2027-01-10",
+   "title": "閱讀推廣購書計劃（小學部）",
+   "url": "http://www.keangpeng.edu.mo/images/doc/primary/2026_2027/2026-2027%E5%AD%B8%E5%B9%B4%E9%8F%A1%E5%B9%B3%E5%AD%B8%E6%A0%A1%E5%B0%8F%E5%AD%B8%E9%83%A8_%E9%96%B1%E8%AE%80%E6%8E%A8%E5%BB%A3%E8%B3%BC%E6%9B%B8%E8%A8%88%E5%8A%83_%E6%9B%B8%E9%9D%A2%E8%A9%A2%E5%83%B9%E6%96%87%E4%BB%B6.pdf",
+   "note": "2026/2027 學年小學部；可選擇競投全部或部分項目；截止 2027-01-10（未列時間）；可親交小學部（澳門俾利喇街 126-128A 號）或電郵至 keangpeng2013@gmail.com；未見判給結果。",
+   "id": "n0638833a9c4"
   },
   {
    "school": "064",
@@ -2234,6 +2250,20 @@ window.BOARD={
    "id": "n13115d9a8bc"
   },
   {
+   "school": "063",
+   "method": "書面詢價",
+   "category": "圖書教材",
+   "published": "2026-10-14",
+   "basis": "詢價開始",
+   "deadline": "2026-10-27T16:30",
+   "title": "閱讀推廣計劃（紙本圖書，中學部）",
+   "url": "http://www.keangpeng.edu.mo/images/doc/2026_2027/20261014/2026-2027ReadingPlanDoc.pdf",
+   "note": "4 份書單（繁體書、簡體書 1、簡體書 2、英文書）；可競投全部或部分項目；11/25 公佈判給結果（珠新圖書、澳門文化廣場、文采書店）。",
+   "label": "已公佈判給結果",
+   "closed": true,
+   "id": "n063a5bd58a4"
+  },
+  {
    "school": "064",
    "method": "公開招標",
    "category": "科普及教學設備",
@@ -2852,6 +2882,18 @@ window.BOARD={
    "id": "n168b36587b3"
   },
   {
+   "school": "063",
+   "method": "書面詢價",
+   "category": "資訊及人工智能",
+   "published": "2026-09-23",
+   "basis": "詢價開始",
+   "deadline": "2026-10-02T16:30",
+   "title": "幼稚園體驗人工智能教育教具（小學部）",
+   "url": "http://www.keangpeng.edu.mo/images/doc/primary/2026_2027/20260925%E5%B9%BC%E7%A8%9A%E5%9C%92%E9%AB%94%E9%A9%97%E4%BA%BA%E5%B7%A5%E6%99%BA%E8%83%BD%E6%95%99%E8%82%B2%E6%95%99%E5%85%B7%E6%9B%B8%E9%9D%A2%E8%A9%A2%E5%83%B9%E6%96%87%E4%BB%B6.pdf",
+   "note": "小學部；須競投全部項目；校址澳門俾利喇街 126-128A 號；公告頁未列發佈日，按 PDF 所載詢價起始日標示；未見判給結果。",
+   "id": "n063efa6bb5c"
+  },
+  {
    "school": "080",
    "method": "書面詢價",
    "category": "體育用品",
@@ -3221,6 +3263,20 @@ window.BOARD={
    "id": "n0301e587445"
   },
   {
+   "school": "063",
+   "method": "書面詢價",
+   "category": "交通服務",
+   "published": "2026-09-15",
+   "basis": "詢價開始",
+   "deadline": "2026-09-23",
+   "title": "學生德育發展—校外研學活動交通服務（小學部）",
+   "url": "http://www.keangpeng.edu.mo/images/doc/2026_2027/20260915/2026-2027%E5%AD%B8%E5%B9%B4%E5%BA%A6%E9%8F%A1%E5%B9%B3%E5%AD%B8%E6%A0%A1%E5%B0%8F%E5%AD%B8%E9%83%A8%E5%AD%B8%E7%94%9F%E5%BE%B7%E8%82%B2%E7%99%BC%E5%B1%95-%E6%A0%A1%E5%A4%96%E7%A0%94%E5%AD%B8%E6%B4%BB%E5%8B%95%E6%9B%B8%E9%9D%A2%E8%A9%A2%E5%83%B9%E6%96%87%E4%BB%B6.pdf",
+   "note": "編號 KP202602；為小學部 10 項校外研學活動提供旅遊巴士接載；提交報價截止 2026-09-23（未列時間）；10/15 公佈判給結果（星王國際旅遊有限公司）。公告頁未列日期，按 PDF 資料夾日期 2026-09-15 標示。",
+   "label": "已公佈判給結果",
+   "closed": true,
+   "id": "n063d3860cb4"
+  },
+  {
    "school": "089",
    "method": "公開招標",
    "category": "交流及旅行",
@@ -3468,6 +3524,34 @@ window.BOARD={
    "label": "已公佈招標結果",
    "closed": true,
    "id": "n054b2141bd8"
+  },
+  {
+   "school": "063",
+   "method": "公開招標",
+   "category": "交流及旅行",
+   "published": "2026-09-11",
+   "basis": "收標開始",
+   "deadline": "2026-09-25T12:00",
+   "title": "參訪或學習交流活動（中學部）",
+   "url": "http://www.keangpeng.edu.mo/images/doc/2026_2027/20260911/2026_2027%E5%AD%B8%E6%A0%A1%E5%B9%B4%E5%BA%A6%E9%8F%A1%E5%B9%B3%E5%AD%B8%E6%A0%A1%E4%B8%AD%E5%AD%B8%E9%83%A8%E5%8F%83%E8%A8%AA%E6%88%96%E5%AD%B8%E7%BF%92%E4%BA%A4%E6%B5%81%E6%B4%BB%E5%8B%95%E5%85%AC%E9%96%8B%E6%8B%9B%E6%A8%99%E6%96%87%E4%BB%B6.pdf",
+   "note": "編號 26001；共 9 團行程服務（見附件活動列表）；遞交 2026-09-11 至 09-25 12:00，交馬場大馬路 389 號中學部；10/07 公佈判給結果。",
+   "label": "已公佈判給結果",
+   "closed": true,
+   "id": "n06353422353"
+  },
+  {
+   "school": "063",
+   "method": "公開招標",
+   "category": "培訓及活動",
+   "published": "2026-09-11",
+   "basis": "收標開始",
+   "deadline": "2026-09-25T12:00",
+   "title": "校本培訓—教學人員外出參訪或學習交流（中學部）",
+   "url": "http://www.keangpeng.edu.mo/images/doc/2026_2027/20260911/2026-2027%E5%AD%B8%E6%A0%A1%E5%B9%B4%E5%BA%A6%E9%8F%A1%E5%B9%B3%E5%AD%B8%E6%A0%A1%E4%B8%AD%E5%AD%B8%E9%83%A8%E6%A0%A1%E6%9C%AC%E5%9F%B9%E8%A8%93%E6%95%99%E5%AD%B8%E4%BA%BA%E5%93%A1%E5%A4%96%E5%87%BA%E5%8F%83%E8%A8%AA%E6%88%96%E5%AD%B8%E7%BF%92%E4%BA%A4%E6%B5%81%E5%85%AC%E9%96%8B%E6%8B%9B%E6%A8%99%E6%96%87%E4%BB%B6.pdf",
+   "note": "編號 26002；共 1 團（新加坡教育學習團）；遞交 2026-09-11 至 09-25 12:00；10/07 公佈判給結果。",
+   "label": "已公佈判給結果",
+   "closed": true,
+   "id": "n063bbfb6d10"
   },
   {
    "school": "095",
@@ -4147,6 +4231,20 @@ window.BOARD={
    "id": "n01249d5e19d"
   },
   {
+   "school": "063",
+   "method": "公開招標",
+   "category": "資訊及人工智能",
+   "published": "2026-08-25",
+   "basis": "招標開始",
+   "deadline": "2026-09-14T16:30",
+   "title": "人工智能實驗教室及資訊設備購置（小學部）",
+   "url": "http://www.keangpeng.edu.mo/images/doc/primary/2026_2027/2026-2027%E5%AD%B8%E6%A0%A1%E5%B9%B4%E5%BA%A6%E9%8F%A1%E5%B9%B3%E5%AD%B8%E6%A0%A1%E5%B0%8F%E5%AD%B8%E9%83%A8%E4%BA%BA%E5%B7%A5%E6%99%BA%E8%83%BD%E5%AF%A6%E9%A9%97%E6%95%99%E5%AE%A4%E5%8F%8A%E8%B3%87%E8%A8%8A%E8%A8%AD%E5%82%99%E8%B3%BC%E7%BD%AE%E6%8B%9B%E6%A8%99%E8%AA%AA%E6%98%8E%E6%96%87%E4%BB%B6.pdf",
+   "note": "教育基金資助項目 SC26-1189651（人工智能實驗教室）及 SC26-1189640（資訊設備購置）；可競投全部或部分項目；9/18 公佈判給結果（4 個項目分別判給光大數碼科技、國豐網絡工程、卓越科技）。",
+   "label": "已公佈判給結果",
+   "closed": true,
+   "id": "n0637f9fd65c"
+  },
+  {
    "school": "022",
    "method": "公開招標",
    "category": "資訊及人工智能",
@@ -4202,6 +4300,104 @@ window.BOARD={
    "label": "已公佈判給結果",
    "closed": true,
    "id": "n04601a390fc"
+  },
+  {
+   "school": "063",
+   "method": "公開招標",
+   "category": "資訊及人工智能",
+   "published": "2026-08-07",
+   "basis": "招標開始",
+   "deadline": "2026-08-27T16:30",
+   "title": "人工智能實驗教室設備購置（中學部）",
+   "url": "http://www.keangpeng.edu.mo/images/doc/2026_2027/202608/2026%E5%AD%B8%E6%A0%A1%E5%B9%B4%E5%BA%A6%E9%8F%A1%E5%B9%B3%E5%AD%B8%E6%A0%A1%E4%B8%AD%E5%AD%B8%E9%83%A8%E4%BA%BA%E5%B7%A5%E6%99%BA%E8%83%BD%E5%AF%A6%E9%A9%97%E6%95%99%E5%AE%A4%E8%A8%AD%E5%82%99%E8%B3%BC%E7%BD%AE_%E6%8B%9B%E6%A8%99%E8%AA%AA%E6%98%8E%E6%96%87%E4%BB%B6.pdf",
+   "note": "可選擇競投全部或部分項目；9/1 合併判給結果：教學平台與教學套件判給展澳科技有限公司（$698,250），教學基礎設施硬件及相關平台資源判給匯盈科技有限公司（$490,656）。",
+   "label": "已公佈判給結果",
+   "closed": true,
+   "id": "n063b0ac8ed7"
+  },
+  {
+   "school": "063",
+   "method": "書面詢價",
+   "category": "設備及家具",
+   "published": "2026-08-07",
+   "basis": "詢價開始",
+   "deadline": "2026-08-27T16:30",
+   "title": "更換健康工作室急救設備（中學部）",
+   "url": "http://www.keangpeng.edu.mo/images/doc/2026_2027/202608/2026%E5%AD%B8%E5%B9%B4%E5%BA%A6%E9%8F%A1%E5%B9%B3%E5%AD%B8%E6%A0%A1%E4%B8%AD%E5%AD%B8%E9%83%A8%E6%9B%B4%E6%8F%9B%E5%81%A5%E5%BA%B7%E5%B7%A5%E4%BD%9C%E5%AE%A4%E6%80%A5%E6%95%91%E8%A8%AD%E5%82%99%E6%9B%B8%E9%9D%A2%E8%A9%A2%E5%83%B9%E6%96%87%E4%BB%B6.pdf",
+   "note": "中學部；可選擇競投全部或部分項目；校方頁面標示已結束；9/1 合併判給結果（昊天有限公司，$24,550）。",
+   "label": "已公佈判給結果",
+   "closed": true,
+   "id": "n0632fcf38dc"
+  },
+  {
+   "school": "063",
+   "method": "書面詢價",
+   "category": "科普及教學設備",
+   "published": "2026-08-07",
+   "basis": "詢價開始",
+   "deadline": "2026-08-27T16:30",
+   "title": "添置化學室教學實驗設備（中學部）",
+   "url": "http://www.keangpeng.edu.mo/images/doc/2026_2027/202608/2026%E5%AD%B8%E5%B9%B4%E5%BA%A6%E9%8F%A1%E5%B9%B3%E5%AD%B8%E6%A0%A1%E4%B8%AD%E5%AD%B8%E9%83%A8%E6%B7%BB%E7%BD%AE%E5%8C%96%E5%AD%B8%E5%AE%A4%E6%95%99%E5%AD%B8%E5%AF%A6%E9%A9%97%E8%A8%AD%E5%82%99%E6%9B%B8%E9%9D%A2%E8%A9%A2%E5%83%B9%E6%96%87%E4%BB%B6.pdf",
+   "note": "中學部；可選擇競投全部或部分項目；9/1 合併判給結果（澳門實驗室設備有限公司，$13,301）。",
+   "label": "已公佈判給結果",
+   "closed": true,
+   "id": "n063dc3aca98"
+  },
+  {
+   "school": "063",
+   "method": "書面詢價",
+   "category": "設備及家具",
+   "published": "2026-08-07",
+   "basis": "詢價開始",
+   "deadline": "2026-08-27T16:30",
+   "title": "添置及更換音樂室樂器設備（中學部）",
+   "url": "http://www.keangpeng.edu.mo/images/doc/2026_2027/202608/2026%E5%AD%B8%E5%B9%B4%E5%BA%A6%E9%8F%A1%E5%B9%B3%E5%AD%B8%E6%A0%A1%E4%B8%AD%E5%AD%B8%E9%83%A8%E6%B7%BB%E7%BD%AE%E5%8F%8A%E6%9B%B4%E6%8F%9B%E9%9F%B3%E6%A8%82%E5%AE%A4%E6%A8%82%E5%99%A8%E8%A8%AD%E5%82%99%E6%9B%B8%E9%9D%A2%E8%A9%A2%E5%83%B9%E6%96%87%E4%BB%B6.pdf",
+   "note": "中學部；可選擇競投全部或部分項目；9/1 合併判給結果（通利琴行（澳門）有限公司，$84,976）。",
+   "label": "已公佈判給結果",
+   "closed": true,
+   "id": "n0631bf5eca3"
+  },
+  {
+   "school": "063",
+   "method": "書面詢價",
+   "category": "科普及教學設備",
+   "published": "2026-08-07",
+   "basis": "詢價開始",
+   "deadline": "2026-08-27T16:30",
+   "title": "添置生物室教學實驗設備（中學部）",
+   "url": "http://www.keangpeng.edu.mo/images/doc/2026_2027/202608/2026%E5%AD%B8%E5%B9%B4%E5%BA%A6%E9%8F%A1%E5%B9%B3%E5%AD%B8%E6%A0%A1%E4%B8%AD%E5%AD%B8%E9%83%A8%E6%B7%BB%E7%BD%AE%E7%94%9F%E7%89%A9%E5%AE%A4%E6%95%99%E5%AD%B8%E5%AF%A6%E9%A9%97%E8%A8%AD%E5%82%99%E6%9B%B8%E9%9D%A2%E8%A9%A2%E5%83%B9%E6%96%87%E4%BB%B6.pdf",
+   "note": "中學部；可選擇競投全部或部分項目；9/1 合併判給結果（澳門實驗室設備有限公司，$73,764）。",
+   "label": "已公佈判給結果",
+   "closed": true,
+   "id": "n063ef483100"
+  },
+  {
+   "school": "063",
+   "method": "書面詢價",
+   "category": "體育用品",
+   "published": "2026-08-07",
+   "basis": "詢價開始",
+   "deadline": "2026-08-27T16:30",
+   "title": "添置活力校園體育運動用品（中學部）",
+   "url": "http://www.keangpeng.edu.mo/images/doc/2026_2027/202608/2026%E5%AD%B8%E5%B9%B4%E5%BA%A6%E9%8F%A1%E5%B9%B3%E5%AD%B8%E6%A0%A1%E4%B8%AD%E5%AD%B8%E9%83%A8%E6%B7%BB%E7%BD%AE%E6%B4%BB%E5%8A%9B%E6%A0%A1%E5%9C%92%E9%AB%94%E8%82%B2%E9%81%8B%E5%8B%95%E7%94%A8%E5%93%81%E6%9B%B8%E9%9D%A2%E8%A9%A2%E5%83%B9%E6%96%87%E4%BB%B6.pdf",
+   "note": "中學部；可選擇競投全部或部分項目；9/1 合併判給結果：項目 A 判給展澳科技有限公司（$160,000），項目 B、C、D 判給理晴運動用品（$46,221）。",
+   "label": "已公佈判給結果",
+   "closed": true,
+   "id": "n063ec7e5e40"
+  },
+  {
+   "school": "063",
+   "method": "書面詢價",
+   "category": "設備及家具",
+   "published": "2026-08-07",
+   "basis": "詢價開始",
+   "deadline": "2026-08-27T16:30",
+   "title": "新增職業技術教育教學設備（中學部）",
+   "url": "http://www.keangpeng.edu.mo/images/doc/2026_2027/202608/2026%E5%AD%B8%E5%B9%B4%E5%BA%A6%E9%8F%A1%E5%B9%B3%E5%AD%B8%E6%A0%A1%E4%B8%AD%E5%AD%B8%E9%83%A8%E6%96%B0%E5%A2%9E%E8%81%B7%E6%A5%AD%E6%8A%80%E8%A1%93%E6%95%99%E8%82%B2%E6%95%99%E5%AD%B8%E8%A8%AD%E5%82%99%E6%9B%B8%E9%9D%A2%E8%A9%A2%E5%83%B9%E6%96%87%E4%BB%B6.pdf",
+   "note": "中學部；可選擇競投全部或部分項目；9/1 合併判給結果：設備 1 判給正品電腦文儀服務（$8,050），設備 2-5 判給創理科技資源顧問（$157,200）。",
+   "label": "已公佈判給結果",
+   "closed": true,
+   "id": "n063faeccffe"
   },
   {
    "school": "048",
