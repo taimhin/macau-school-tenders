@@ -1,5 +1,5 @@
 window.BOARD={
- "updated": "2026-12-24 21:51",
+ "updated": "2026-12-24 21:54",
  "start": "2026-08-01",
  "end": "2026-12-24",
  "final": false,
@@ -483,7 +483,12 @@ window.BOARD={
    "urls": [
     "http://tst.edu.mo"
    ],
-   "state": "pending"
+   "state": "partial",
+   "sources": [
+    "https://www.tst.edu.mo/zh_tw/tender.html",
+    "https://www.tst.edu.mo/zh_tw/schoolnews/page/0.html"
+   ],
+   "note": "已核對招標文件及校方消息列表（2026-08-01 至 2026-12-24）。各項招標文件存於校方 Google Drive 資料夾，本網未能讀取，截標時間未確認；6 月至 7 月發佈的招標及其 8 月結果不計入。"
   },
   {
    "id": "097",
@@ -754,6 +759,16 @@ window.BOARD={
    "id": "n002b6327ac6"
   },
   {
+   "school": "096",
+   "method": "公開招標",
+   "category": "交流及旅行",
+   "published": "2026-12-18",
+   "title": "2026-2027 幼稚園 參訪或學習交流活動",
+   "url": "https://drive.google.com/drive/folders/1Wg9WMcFWwcthZEckaBviwLKx-xka1Oxo?usp=sharing",
+   "note": "標書存於校方 Google Drive 資料夾，未能讀取，截標時間待核。",
+   "id": "n09616c3b3ed"
+  },
+  {
    "school": "002",
    "method": "書面詢價",
    "category": "圖書教材",
@@ -764,6 +779,26 @@ window.BOARD={
    "note": "收到書面詢價邀請者方可報價；填妥附件一（紙本圖書）後於限期內電郵至 coloane@puiching.edu.mo 及 chieong@puiching.edu.mo。須同時提供所有項目，以澳門幣報價；查詢：楊芷萱老師 28211188-501。",
    "file": "https://coloane.puiching.edu.mo/wp-content/uploads/2026/12/書面詢價方案及報價須知.pdf",
    "id": "n002afed20c8"
+  },
+  {
+   "school": "096",
+   "method": "書面詢價",
+   "category": "體育用品",
+   "published": "2026-12-08",
+   "title": "2026-2027 中小校部 活力校園－體育設備（書面詢價 3）",
+   "url": "https://drive.google.com/drive/folders/1MCGFco_n19QCmSvgWBTosX_Xp-a7P0D2?usp=drive_link",
+   "note": "標書存於校方 Google Drive 資料夾，未能讀取，截標時間待核。",
+   "id": "n0965c028261"
+  },
+  {
+   "school": "096",
+   "method": "書面詢價",
+   "category": "圖書教材",
+   "published": "2026-11-13",
+   "title": "2026-2027 中小校部 閱讀推廣（圖書購置）（書面詢價）",
+   "url": "https://drive.google.com/drive/folders/1RBG5Rg6MRlJIQotlgsWkDlMt84XaTMFT?usp=sharing",
+   "note": "校方標題寫「2025-2026學年」；標書存於 Google Drive 資料夾，未能讀取，截標時間待核。",
+   "id": "n0962187b1b6"
   },
   {
    "school": "002",
@@ -792,6 +827,54 @@ window.BOARD={
    "label": "已公佈判給結果",
    "closed": true,
    "id": "n002892d736f"
+  },
+  {
+   "school": "096",
+   "method": "書面詢價",
+   "category": "體育用品",
+   "published": "2026-10-13",
+   "title": "2026-2027 幼稚園 活力校園－體育設備（書面詢價 2）",
+   "url": "https://drive.google.com/drive/folders/1utFi35BF2EyWacJOHm-L3w4mmKNK4ayb?usp=sharing",
+   "note": "標書存於校方 Google Drive 資料夾，未能讀取，截標時間待核；詢價結果於 2026-12-03 公佈。",
+   "label": "已公佈詢價結果",
+   "closed": true,
+   "id": "n0965b2801d1"
+  },
+  {
+   "school": "096",
+   "method": "書面詢價",
+   "category": "體育用品",
+   "published": "2026-10-13",
+   "title": "2026-2027 中小校部 活力校園－體育設備（書面詢價 2）",
+   "url": "https://drive.google.com/drive/folders/1bpDyPj8eGxDBzsfh82oAQFw2HNrB7Vzp?usp=sharing",
+   "note": "標書存於校方 Google Drive 資料夾，未能讀取，截標時間待核；詢價結果於 2026-12-03 公佈。",
+   "label": "已公佈詢價結果",
+   "closed": true,
+   "id": "n0962c1197a7"
+  },
+  {
+   "school": "096",
+   "method": "公開招標",
+   "category": "資訊及人工智能",
+   "published": "2026-10-12",
+   "title": "2026-2027 幼稚園 設備購置－資訊設備（暑期）（第二次招標）",
+   "url": "https://drive.google.com/drive/folders/1Gqbtri3veJuSpUQmFDzfyrdcehjk7F2j?usp=sharing",
+   "note": "標書存於校方 Google Drive 資料夾，未能讀取，截標時間待核；招標結果於 2026-12-01 公佈。",
+   "label": "已公佈招標結果",
+   "closed": true,
+   "id": "n096a637caca"
+  },
+  {
+   "school": "096",
+   "method": "公開招標",
+   "category": "資訊及人工智能",
+   "published": "2026-10-12",
+   "title": "2026-2027 中小校部 設備購置－資訊設備",
+   "url": "https://drive.google.com/drive/folders/1HfDKHAe08YGzuPLt9uqsz4-f_8IXlYVq?usp=sharing",
+   "note": "標書存於校方 Google Drive 資料夾，未能讀取，截標時間待核；招標結果於 2026-12-03 公佈。",
+   "label": "已公佈招標結果",
+   "closed": true,
+   "id": "n09657e2a041"
   },
   {
    "school": "002",
@@ -960,6 +1043,28 @@ window.BOARD={
    "label": "已公佈判給結果",
    "closed": true,
    "id": "n002642f8561"
+  },
+  {
+   "school": "096",
+   "method": "公開招標",
+   "category": "交流及旅行",
+   "published": "2026-08-28",
+   "title": "2026-2027 學校年度「參訪或學習交流活動」",
+   "url": "https://drive.google.com/drive/folders/1-oXaELf_53kC3FtWdHqVADzr80dYI2B5?usp=sharing",
+   "note": "標書存於校方 Google Drive 資料夾，未能讀取，截標時間待核。",
+   "id": "n0964ce61b2a"
+  },
+  {
+   "school": "096",
+   "method": "書面詢價",
+   "category": "科普及教學設備",
+   "published": "2026-08-04",
+   "title": "2026-2027 幼稚園 科普教育設備（書面詢價）",
+   "url": "https://drive.google.com/drive/folders/1q_MRJxjeztuSoKDisZJBzgwio_lDNTlO?usp=sharing",
+   "note": "標書存於校方 Google Drive 資料夾，未能讀取，截標時間待核；詢價結果於 2026-10-07 公佈。",
+   "label": "已公佈詢價結果",
+   "closed": true,
+   "id": "n096192a6aeb"
   }
  ]
 };
