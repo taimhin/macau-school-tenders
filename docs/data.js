@@ -249,7 +249,12 @@ window.BOARD={
    "urls": [
     "http://www.shcc.edu.mo"
    ],
-   "state": "pending"
+   "state": "checked",
+   "sources": [
+    "https://www.shcc.edu.mo/site/announce",
+    "https://www.shcc.edu.mo/site/board"
+   ],
+   "note": "已核對官網、本年度通告及校事板，未見招標或採購公告。"
   },
   {
    "id": "061",
