@@ -171,10 +171,16 @@ window.BOARD={
    "urls": [
     "http://www.cskphc.edu.mo/"
    ],
-   "state": "pending",
+   "state": "checked",
    "campuses": [
     "030"
-   ]
+   ],
+   "sources": [
+    "https://www.cskphc.edu.mo/list-134",
+    "https://www.cskphc.edu.mo/list-134/909",
+    "https://www.cskphc.edu.mo/list-134/928"
+   ],
+   "note": "已核對學校招標文件頁；期內 1 項第三次公開招標（10/2 公告、10/26 截標），11/13 已公佈開標及甄選結果，判給承建建築工程有限公司。6-7 月第二次招標及 9/18 甄選結果補充屬期前招標的跟進，未另收。"
   },
   {
    "id": "020",
@@ -2782,6 +2788,20 @@ window.BOARD={
    "note": "同一份招標文件涵蓋五類採購（SC26-1190685、SC26-1192071、SC26-1192082、SC26-1190450、SC26-1190449）；10 月 26 日 16:00 開標。",
    "file": "https://www.esf.edu.mo/images/2026Schoolnews/1001/2026-2027%E5%AD%B8%E5%B9%B4%E6%A0%A1%E8%88%8D%E8%88%88%E5%BB%BA%E8%88%87%E4%BF%AE%E8%91%BA%E5%8F%8A%E8%A8%AD%E5%82%99%E8%B3%BC%E7%BD%AE%20%E5%85%AC%E9%96%8B%E6%8B%9B%E6%A8%99.pdf",
    "id": "n0060ac46f98"
+  },
+  {
+   "school": "019",
+   "method": "公開招標",
+   "category": "校舍工程",
+   "published": "2026-10-02",
+   "deadline": "2026-10-26T12:00",
+   "title": "B 座教學樓二至五樓走廊地台翻新工程（第三次招標）",
+   "url": "https://www.cskphc.edu.mo/list-134/909",
+   "note": "資助編號 14.6.2／M26-0005930154；招標期 10/2 09:00 至 10/26 12:00，10/27 11:00 公開開標；11/12 開標及甄選結果，判給承建建築工程有限公司（MOP 451,440，82 分）。",
+   "file": "https://www.cskphc.edu.mo/uploads/ueditor/file/20260930/1790754473912393.pdf",
+   "label": "已公佈甄選結果",
+   "closed": true,
+   "id": "n019bbca0d70"
   },
   {
    "school": "042",
