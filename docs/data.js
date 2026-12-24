@@ -439,7 +439,11 @@ window.BOARD={
    "urls": [
     "http://www.sjkaho.edu.mo"
    ],
-   "state": "pending"
+   "state": "checked",
+   "sources": [
+    "https://www.sjkaho.edu.mo/?list_36/"
+   ],
+   "note": "已核對招標通告；B01 校舍修葺公告於 7 月 29 日發佈（期前），不計入。"
   },
   {
    "id": "092",
@@ -844,6 +848,20 @@ window.BOARD={
    "label": "已公佈判給結果",
    "closed": true,
    "id": "n0024601c9d8"
+  },
+  {
+   "school": "091",
+   "method": "公開招標",
+   "category": "資訊及人工智能",
+   "published": "2026-10-05",
+   "deadline": "2026-11-06T12:00",
+   "title": "人工智能實驗教室",
+   "url": "https://www.sjkaho.edu.mo/?list_36/703.html",
+   "note": "報價書編號 SJ-26/27-B02。施工地點 D 座，施工日期 2026/11/23 至 2027/01/23。詢價文件本體須親臨學校校務處蓋章領取，附件不含文件本體；查詢 it@sjkaho.edu.mo 或 28870266 轉 高sir。",
+   "file": "https://sjkaho.edu.mo/uploads/price_check/2026-2027_SJKAHO_pricecheck_SJ-2627-B02.zip",
+   "label": "已公佈判給結果",
+   "closed": true,
+   "id": "n0915ea4f79f"
   },
   {
    "school": "002",
