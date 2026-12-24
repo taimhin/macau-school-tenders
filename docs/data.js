@@ -572,7 +572,12 @@ window.BOARD={
    "urls": [
     "https://www.iv.edu.mo"
    ],
-   "state": "pending"
+   "state": "checked",
+   "sources": [
+    "https://www.iv.edu.mo/list-52",
+    "https://www.iv.edu.mo/list-52?&p=2"
+   ],
+   "note": "已核對招標資訊首兩頁（其餘為 2025 年或更早）。期內 2 項公開招標；另 11 月 19 日「活力校園—體育設備書面詢價判給結果」未見原詢價公告，未收；7 月底公告的校舍修葺、資訊設備、其他設備、參訪或學習交流及人工智能實驗教室（9 月 14 日流標及判給）均屬期前招標，未收。"
   },
   {
    "id": "104",
@@ -1156,6 +1161,32 @@ window.BOARD={
    "label": "已公佈判給結果",
    "closed": true,
    "id": "n04622db22d7"
+  },
+  {
+   "school": "102",
+   "method": "公開招標",
+   "category": "資訊及人工智能",
+   "published": "2026-10-16",
+   "deadline": "2026-11-16T12:00",
+   "title": "人工智能實驗教室（第二次招標）",
+   "url": "https://www.iv.edu.mo/list-52/955",
+   "note": "編號 SC26-1190419；第一次招標其中 6 個項目流標後重新招標；11 月 18 日 10:00 開標；11 月 23 日公佈判給結果。",
+   "file": "https://www.iv.edu.mo/uploads/ueditor/file/20261016/1792116439434005.pdf",
+   "label": "已公佈判給結果",
+   "closed": true,
+   "id": "n102e592b9cc"
+  },
+  {
+   "school": "102",
+   "method": "公開招標",
+   "category": "資訊及人工智能",
+   "published": "2026-10-16",
+   "deadline": "2026-11-16T12:00",
+   "title": "資訊設備（第二次招標）",
+   "url": "https://www.iv.edu.mo/list-52/956",
+   "note": "編號 SC26-1190348；11 月 18 日 10:30 開標；11 月 19 日校方另刊內容更新（同一招標）。",
+   "file": "https://www.iv.edu.mo/uploads/ueditor/file/20261111/1794378154777931.pdf",
+   "id": "n10215afc7b5"
   },
   {
    "school": "096",
