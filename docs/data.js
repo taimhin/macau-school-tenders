@@ -566,7 +566,12 @@ window.BOARD={
    "urls": [
     "http://www.lcht.k12.edu.mo"
    ],
-   "state": "pending"
+   "state": "checked",
+   "sources": [
+    "https://www.lcht.k12.edu.mo/lcht/",
+    "https://www.lcht.k12.edu.mo/lcht/normal.htm"
+   ],
+   "note": "已核對官網及公告頁，未設招標欄目，未見期內招標或採購公告。"
   },
   {
    "id": "124",
