@@ -1000,13 +1000,19 @@ window.BOARD={
    "urls": [
     "http://www.eslc.k12.edu.mo"
    ],
-   "state": "pending",
+   "state": "checked",
    "campuses": [
     "100",
     "136",
     "143",
     "148"
-   ]
+   ],
+   "sources": [
+    "https://www.eslc.k12.edu.mo/",
+    "https://www.eslc.k12.edu.mo/nav.js",
+    "https://www.eslc.k12.edu.mo/new/"
+   ],
+   "note": "官網（重構中）全站導覽未設招標欄目；已核對首頁校內通告、最新消息、/new/ 頁及全站選單，內容多為招生及活動消息，未見期內招標或採購公告。"
   },
   {
    "id": "128",
