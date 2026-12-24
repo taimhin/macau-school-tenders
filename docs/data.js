@@ -1,5 +1,5 @@
 window.BOARD={
- "updated": "2026-12-24 22:20",
+ "updated": "2026-12-24 22:21",
  "start": "2026-08-01",
  "end": "2026-12-24",
  "final": false,
@@ -728,10 +728,15 @@ window.BOARD={
    "urls": [
     "http://www.santarosasc.edu.mo"
    ],
-   "state": "pending",
+   "state": "checked",
    "campuses": [
     "045"
-   ]
+   ],
+   "sources": [
+    "https://www.santarosasc.edu.mo/news",
+    "https://www.santarosasc.edu.mo/news/view/2642"
+   ],
+   "note": "已核對校網「最新資訊」列表及公告頁；期內 2 項公告（12 月 14 日），均未見判給結果。"
   },
   {
    "id": "093",
@@ -1316,6 +1321,29 @@ window.BOARD={
    "note": "收到書面詢價邀請者方可報價；填妥附件一（紙本圖書）後於限期內電郵至 coloane@puiching.edu.mo 及 chieong@puiching.edu.mo。須同時提供所有項目，以澳門幣報價；查詢：楊芷萱老師 28211188-501。",
    "file": "https://coloane.puiching.edu.mo/wp-content/uploads/2026/12/書面詢價方案及報價須知.pdf",
    "id": "n002afed20c8"
+  },
+  {
+   "school": "092",
+   "method": "書面詢價",
+   "category": "圖書教材",
+   "published": "2026-12-14",
+   "deadline": "2027-01-06T16:00",
+   "title": "閱讀推廣紙本圖書購置",
+   "url": "https://www.santarosasc.edu.mo/news/view/2642",
+   "note": "須就全部書目報價；招標期 2026-12-14 09:00 至 2027-01-06 16:00，須親臨忠誠樓接待室交標（週一至五 09:00–12:00、14:00–16:00，週六 09:00–12:00）；12 月 20 日至 1 月 1 日為學校假期。另附圖書購置清單 PDF/Excel。",
+   "file": "https://www.santarosasc.edu.mo/uploads/ueditor/image/20261211/1796952819519860.png",
+   "id": "n092aa9d9e68"
+  },
+  {
+   "school": "092",
+   "method": "公開招標",
+   "category": "交流及旅行",
+   "published": "2026-12-14",
+   "deadline": "2027-01-21T16:00",
+   "title": "參訪或學習交流活動行程服務",
+   "url": "https://www.santarosasc.edu.mo/uploads/ueditor/file/20261211/1796977283479590.pdf",
+   "note": "招標期 2026-12-14 至 2027-01-21 16:00，須親臨忠誠樓接待室交標（週一至五 09:00–12:00、14:00–16:00）；開標 2027-01-26 11:40 於千禧堂。同一招標含「高中畢業旅行」（SC26-1190548）及「認識祖國、愛我中華」（SC26-1190707）兩份報價書。",
+   "id": "n09291f00328"
   },
   {
    "school": "096",
