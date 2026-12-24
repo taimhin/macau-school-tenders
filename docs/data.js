@@ -551,7 +551,14 @@ window.BOARD={
    "urls": [
     "http://www.fcp.edu.mo"
    ],
-   "state": "pending"
+   "state": "checked",
+   "sources": [
+    "https://www.fcp.edu.mo/xiaozhaowenjian.html",
+    "https://www.fcp.edu.mo/xiaozhaowenjian/show/790.html",
+    "https://www.fcp.edu.mo/xiaozhaowenjian/show/792.html",
+    "https://www.fcp.edu.mo/xiaozhaowenjian/show/795.html"
+   ],
+   "note": "已核對招標文件列表、判給結果頁及 show/792、show/795 的招標 PDF；7 月 15 日或之前發佈的家具、資訊設備、人工智能實驗教室及暑期校舍修葺招標屬期前，不計入。體育設備判給 2 個子項目、校舍修葺詢價 4 個可單獨承攬子項目、參訪交流 4 個活動子項目均按分項判給分列；校舍修葺及參訪交流文件於 12 月 11 日彙列。"
   },
   {
    "id": "096",
@@ -2012,6 +2019,62 @@ window.BOARD={
    "id": "n08941a6e9c4"
   },
   {
+   "school": "095",
+   "method": "公開招標",
+   "category": "交流及旅行",
+   "published": "2026-09-18",
+   "deadline": "2026-10-23T17:00",
+   "title": "地球·長空—地理生態與航天科普一天學習團",
+   "url": "https://www.fcp.edu.mo/xiaozhaowenjian/show/792.html",
+   "note": "同一招標公告 4 個活動子項目之一（附表 1 編號 FCP01-M26-0005926180；SC26-1190529）；每項活動須獨立填寫報價表，校方保留部分判給；須親臨麻子街 99 號傳達室交標；開標 2026-10-26 15:30、甄選 2026-10-27 14:00；判給日期 2026-10-27，連同其餘 3 項判給澧順（澳門）國際旅行社有限公司，本項 $28,860。",
+   "file": "https://www.fcp.edu.mo/public/static/uploads/file/20260918/1789721110950865.pdf",
+   "label": "已公佈判給結果",
+   "closed": true,
+   "id": "n0957fa8ae51"
+  },
+  {
+   "school": "095",
+   "method": "公開招標",
+   "category": "交流及旅行",
+   "published": "2026-09-18",
+   "deadline": "2026-10-23T17:00",
+   "title": "姐妹學校交流—廣州鄺維煜紀念中學附屬雅正學校參訪及交流",
+   "url": "https://www.fcp.edu.mo/xiaozhaowenjian/show/792.html",
+   "note": "同一招標公告 4 個活動子項目之一（附表 1 編號 FCP02-M26-0005926044；SC26-1190531）；每項活動須獨立填寫報價表，校方保留部分判給；須親臨麻子街 99 號傳達室交標；開標 2026-10-26 15:30、甄選 2026-10-27 14:00；判給日期 2026-10-27，判予澧順（澳門）國際旅行社有限公司，本項 $52,000。",
+   "file": "https://www.fcp.edu.mo/public/static/uploads/file/20260918/1789721110950865.pdf",
+   "label": "已公佈判給結果",
+   "closed": true,
+   "id": "n095ca57734e"
+  },
+  {
+   "school": "095",
+   "method": "公開招標",
+   "category": "交流及旅行",
+   "published": "2026-09-18",
+   "deadline": "2026-10-23T17:00",
+   "title": "關愛及生活體驗一天團",
+   "url": "https://www.fcp.edu.mo/xiaozhaowenjian/show/792.html",
+   "note": "同一招標公告 4 個活動子項目之一（附表 1 編號 FCP03-M26-0005926169；SC26-1190529「認識祖國、愛我中華」）；每項活動須獨立填寫報價表，校方保留部分判給；須親臨麻子街 99 號傳達室交標；開標 2026-10-26 15:30、甄選 2026-10-27 14:00；判給日期 2026-10-27，判予澧順（澳門）國際旅行社有限公司，本項 $10,890。",
+   "file": "https://www.fcp.edu.mo/public/static/uploads/file/20260918/1789721110950865.pdf",
+   "label": "已公佈判給結果",
+   "closed": true,
+   "id": "n095483d2295"
+  },
+  {
+   "school": "095",
+   "method": "公開招標",
+   "category": "交流及旅行",
+   "published": "2026-09-18",
+   "deadline": "2026-10-23T17:00",
+   "title": "教學人員學習及弘揚中國歷史文化—福建省歷史文化教學人員學習團",
+   "url": "https://www.fcp.edu.mo/xiaozhaowenjian/show/792.html",
+   "note": "同一招標公告 4 個活動子項目之一（附表 1 編號 FCP04-M26-0005923583；SC26-1189439）；每項活動須獨立填寫報價表，校方保留部分判給；須親臨麻子街 99 號傳達室交標；開標 2026-10-26 15:30、甄選 2026-10-27 14:00；判給日期 2026-10-27，判予澧順（澳門）國際旅行社有限公司，本項 $110,000。",
+   "file": "https://www.fcp.edu.mo/public/static/uploads/file/20260918/1789721110950865.pdf",
+   "label": "已公佈判給結果",
+   "closed": true,
+   "id": "n095f2d0f858"
+  },
+  {
    "school": "030",
    "method": "公開招標",
    "category": "資訊及人工智能",
@@ -2167,6 +2230,94 @@ window.BOARD={
    "label": "已公佈判給結果",
    "closed": true,
    "id": "n088260e2092"
+  },
+  {
+   "school": "095",
+   "method": "公開招標",
+   "category": "體育用品",
+   "published": "2026-09-14",
+   "deadline": "2026-10-06T12:00",
+   "title": "購置龍獅隊設備",
+   "url": "https://www.fcp.edu.mo/xiaozhaowenjian/show/795.html",
+   "note": "SC26-1191697 子項目 15.2.1（共 2 個子項目）；公開招標，可競投全部或部分項目；投標期 2026-09-14 09:00 至 2026-10-06 12:00，交回麻子街 99 號；判給日期 2026-10-13（10 月 16 日刊載），判給鶴兄工作室 $6,920，交貨 1 天。",
+   "file": "https://www.fcp.edu.mo/public/static/uploads/file/20260914/1789375906336395.pdf",
+   "label": "已公佈判給結果",
+   "closed": true,
+   "id": "n09582545b71"
+  },
+  {
+   "school": "095",
+   "method": "公開招標",
+   "category": "體育用品",
+   "published": "2026-09-14",
+   "deadline": "2026-10-06T12:00",
+   "title": "增設智慧體育教學系統",
+   "url": "https://www.fcp.edu.mo/xiaozhaowenjian/show/795.html",
+   "note": "SC26-1191697 子項目 15.2.2（共 2 個子項目）；公開招標，可競投全部或部分項目；投標期 2026-09-14 09:00 至 2026-10-06 12:00，交回麻子街 99 號；判給日期 2026-10-13（10 月 16 日刊載），判給澳門大溈國際人工智能科技有限公司 $157,078，交貨 21 天。",
+   "file": "https://www.fcp.edu.mo/public/static/uploads/file/20260914/1789375906336395.pdf",
+   "label": "已公佈判給結果",
+   "closed": true,
+   "id": "n0952a9967d6"
+  },
+  {
+   "school": "095",
+   "method": "書面詢價",
+   "category": "校舍工程",
+   "published": "2026-09-11",
+   "basis": "詢價開始",
+   "deadline": "2026-09-21T12:00",
+   "title": "更換課室及活動空間空調",
+   "url": "https://www.fcp.edu.mo/xiaozhaowenjian/show/792.html",
+   "note": "SC26-1190537 子項目 14.4.1（共 4 個可單獨承攬報價的子項目）；詢價期 2026-09-11 09:00 至 2026-09-21 12:00；可密封交回麻子街 99 號或電郵至 fcpmacau28576838@gmail.com（聯絡梁兆昌老師 28576838）；判給日期 2026-09-30（12 月 11 日刊載），判給日盛電業貿易行 $26,700，交貨 20 天。",
+   "file": "https://www.fcp.edu.mo/public/static/uploads/file/20261211/1796951094155213.pdf",
+   "label": "已公佈判給結果",
+   "closed": true,
+   "id": "n095ee9c7356"
+  },
+  {
+   "school": "095",
+   "method": "書面詢價",
+   "category": "校舍工程",
+   "published": "2026-09-11",
+   "basis": "詢價開始",
+   "deadline": "2026-09-21T12:00",
+   "title": "更換消防安全設施",
+   "url": "https://www.fcp.edu.mo/xiaozhaowenjian/show/792.html",
+   "note": "SC26-1190537 子項目 14.4.2（共 4 個可單獨承攬報價的子項目）；詢價期 2026-09-11 09:00 至 2026-09-21 12:00；可密封交回麻子街 99 號或電郵至 fcpmacau28576838@gmail.com；判給日期 2026-09-30（12 月 11 日刊載），判給訊發工程策劃一人有限公司 $16,200，交貨 30 天。",
+   "file": "https://www.fcp.edu.mo/public/static/uploads/file/20261211/1796951094155213.pdf",
+   "label": "已公佈判給結果",
+   "closed": true,
+   "id": "n095f6545a8f"
+  },
+  {
+   "school": "095",
+   "method": "書面詢價",
+   "category": "設備及家具",
+   "published": "2026-09-11",
+   "basis": "詢價開始",
+   "deadline": "2026-09-21T12:00",
+   "title": "增添校園滅蚊燈",
+   "url": "https://www.fcp.edu.mo/xiaozhaowenjian/show/792.html",
+   "note": "SC26-1190537 子項目 14.4.3（共 4 個可單獨承攬報價的子項目）；詢價期 2026-09-11 09:00 至 2026-09-21 12:00；可密封交回麻子街 99 號或電郵至 fcpmacau28576838@gmail.com；判給日期 2026-09-30（12 月 11 日刊載），判給訊發工程策劃一人有限公司 $20,800，交貨 30 天。",
+   "file": "https://www.fcp.edu.mo/public/static/uploads/file/20261211/1796951094155213.pdf",
+   "label": "已公佈判給結果",
+   "closed": true,
+   "id": "n09542151c00"
+  },
+  {
+   "school": "095",
+   "method": "書面詢價",
+   "category": "設備及家具",
+   "published": "2026-09-11",
+   "basis": "詢價開始",
+   "deadline": "2026-09-21T12:00",
+   "title": "購置飲用水機",
+   "url": "https://www.fcp.edu.mo/xiaozhaowenjian/show/792.html",
+   "note": "SC26-1190537 子項目 14.4.4（共 4 個可單獨承攬報價的子項目）；詢價期 2026-09-11 09:00 至 2026-09-21 12:00；可密封交回麻子街 99 號或電郵至 fcpmacau28576838@gmail.com；判給日期 2026-09-30（12 月 11 日刊載），判給淨能量科技有限公司 $16,982，交貨 10 天。",
+   "file": "https://www.fcp.edu.mo/public/static/uploads/file/20261211/1796951094155213.pdf",
+   "label": "已公佈判給結果",
+   "closed": true,
+   "id": "n095ba10ef2c"
   },
   {
    "school": "075",
