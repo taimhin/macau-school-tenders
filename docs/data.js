@@ -1,5 +1,5 @@
 window.BOARD={
- "updated": "2026-12-24 22:09",
+ "updated": "2026-12-24 22:10",
  "start": "2026-08-01",
  "end": "2026-12-24",
  "final": false,
@@ -665,7 +665,12 @@ window.BOARD={
    "urls": [
     "https://www.asum.edu.mo"
    ],
-   "state": "pending"
+   "state": "checked",
+   "sources": [
+    "https://www.asum.edu.mo/tender",
+    "https://www.asum.edu.mo/tender?&p=2"
+   ],
+   "note": "已核對招標資訊兩頁，包括 12 月兩項設備採購。"
   },
   {
    "id": "154",
@@ -907,6 +912,28 @@ window.BOARD={
    "url": "https://drive.google.com/drive/folders/1MCGFco_n19QCmSvgWBTosX_Xp-a7P0D2?usp=drive_link",
    "note": "標書存於校方 Google Drive 資料夾，未能讀取，截標時間待核。",
    "id": "n0965c028261"
+  },
+  {
+   "school": "131",
+   "method": "公開招標",
+   "category": "科普及教學設備",
+   "published": "2026-12-07",
+   "deadline": "2027-01-04T12:00",
+   "title": "科普教育設備購置",
+   "url": "https://www.asum.edu.mo/uploads/ueditor/file/20261207/1796605250257975.pdf",
+   "note": "ASUM/TENDER/005/2627；遞交至氹仔花城大連街 BT-34 地段澳門大學附屬應用學校。",
+   "id": "n131bc4ab25d"
+  },
+  {
+   "school": "131",
+   "method": "公開招標",
+   "category": "資訊及人工智能",
+   "published": "2026-12-07",
+   "deadline": "2027-01-15T12:00",
+   "title": "資訊設備購置",
+   "url": "https://www.asum.edu.mo/uploads/ueditor/file/20261207/1796605277802372.pdf",
+   "note": "ASUM/TENDER/006/2627；遞交至氹仔花城大連街 BT-34 地段澳門大學附屬應用學校。",
+   "id": "n1310bbb9345"
   },
   {
    "school": "088",
@@ -1189,6 +1216,19 @@ window.BOARD={
    "id": "n10215afc7b5"
   },
   {
+   "school": "131",
+   "method": "書面詢價",
+   "category": "圖書教材",
+   "published": "2026-10-16",
+   "deadline": "2026-11-13T17:00",
+   "title": "閱讀推廣圖書購置",
+   "url": "https://www.asum.edu.mo/uploads/ueditor/file/20261014/1791949437710234.pdf",
+   "note": "ASUM/TENDER/004/2627；12 月 18 日公佈判給結果。",
+   "label": "已公佈判給結果",
+   "closed": true,
+   "id": "n13115d9a8bc"
+  },
+  {
    "school": "096",
    "method": "書面詢價",
    "category": "體育用品",
@@ -1389,6 +1429,32 @@ window.BOARD={
    "id": "n0060ac46f98"
   },
   {
+   "school": "131",
+   "method": "書面詢價",
+   "category": "影音及監控",
+   "published": "2026-09-28",
+   "deadline": "2026-10-16T12:00",
+   "title": "音響及監控設備",
+   "url": "https://www.asum.edu.mo/uploads/ueditor/file/20260928/1790557263763995.pdf",
+   "note": "ASUM/TENDER/003/2627；11 月 11 日公佈判給結果。",
+   "label": "已公佈判給結果",
+   "closed": true,
+   "id": "n131d9a91a7c"
+  },
+  {
+   "school": "131",
+   "method": "公開招標",
+   "category": "資訊及人工智能",
+   "published": "2026-09-28",
+   "deadline": "2026-10-20T12:00",
+   "title": "資訊設備購置（9 月）",
+   "url": "https://www.asum.edu.mo/uploads/ueditor/file/20260928/1790581136342154.pdf",
+   "note": "ASUM/TENDER/004/2627；10 月 29 日公佈判給結果。",
+   "label": "已公佈判給結果",
+   "closed": true,
+   "id": "n131f8dff30e"
+  },
+  {
    "school": "089",
    "method": "公開招標",
    "category": "資訊及人工智能",
@@ -1485,6 +1551,19 @@ window.BOARD={
    "label": "已公佈判給結果",
    "closed": true,
    "id": "n04409e3c011"
+  },
+  {
+   "school": "131",
+   "method": "書面詢價",
+   "category": "設備及家具",
+   "published": "2026-09-16",
+   "deadline": "2026-09-30T12:00",
+   "title": "教學家具、科普、特別室、藝術設備及人工智能實驗教室",
+   "url": "https://www.asum.edu.mo/uploads/ueditor/file/20260915/1789454662474831.pdf",
+   "note": "ASUM/TENDER/002/2627；同一詢價涵蓋五類設備；10 月 14 日公佈判給結果。",
+   "label": "已公佈判給結果",
+   "closed": true,
+   "id": "n131b2d8eab9"
   },
   {
    "school": "030",
@@ -1797,6 +1876,19 @@ window.BOARD={
    "label": "已公佈判給結果",
    "closed": true,
    "id": "n08813309566"
+  },
+  {
+   "school": "131",
+   "method": "公開招標",
+   "category": "交流及旅行",
+   "published": "2026-09-07",
+   "deadline": "2026-09-28T16:00",
+   "title": "參訪或學習交流行程規劃及組織服務",
+   "url": "https://www.asum.edu.mo/uploads/ueditor/file/20260904/1788487080612175.pdf",
+   "note": "ASUM/TENDER/001/2627；須對所有活動項目投標；10 月 14 日公佈判給結果。",
+   "label": "已公佈判給結果",
+   "closed": true,
+   "id": "n1318757106b"
   },
   {
    "school": "002",
