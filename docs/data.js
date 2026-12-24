@@ -1,5 +1,5 @@
 window.BOARD={
- "updated": "2026-12-24 22:12",
+ "updated": "2026-12-24 22:13",
  "start": "2026-08-01",
  "end": "2026-12-24",
  "final": false,
@@ -621,7 +621,12 @@ window.BOARD={
    "urls": [
     "http://www.csse.k12.edu.mo"
    ],
-   "state": "pending"
+   "state": "checked",
+   "sources": [
+    "https://csse.k12.edu.mo/%e6%8b%9b%e6%a8%99%e8%b3%87%e8%a8%8a/%e6%9b%b8%e9%9d%a2%e8%a9%a2%e5%83%b9/",
+    "https://csse.k12.edu.mo/%e6%8b%9b%e6%a8%99%e8%b3%87%e8%a8%8a/%e5%85%ac%e9%96%8b%e6%8b%9b%e6%a8%99/"
+   ],
+   "note": "已核對書面詢價及公開招標頁；期內 1 項書面詢價（體育設備）。公開招標頁的「健康早午餐」、「上下課接載服務」（2026-07-20 公告，8/25 判給結果）及「資訊設備、監控及音響」（2026-07-20 公告，9/9 結果）均為期前招標，未收。"
   },
   {
    "id": "121",
@@ -1028,6 +1033,17 @@ window.BOARD={
    "url": "https://www.louhau.edu.mo/www/bidding/p/2026-2027%E5%AD%B8%E5%B9%B4%E5%8B%9E%E6%A0%A1%E4%B8%AD%E5%AD%B8%E9%99%84%E5%B1%AC%E5%B0%8F%E5%AD%B8-%E6%A0%A1%E8%88%8D%E8%88%88%E5%BB%BA%E8%88%87%E4%BF%AE%E8%91%BA%E5%8F%8A%E8%A8%AD%E5%82%99%E8%B3%BC%E7%BD%AE-%E5%85%B6%E4%BB%96%E8%A8%AD%E5%82%99%E6%8B%9B%E6%A8%99(%E6%9B%B8%E9%9D%A2%E8%A9%A2%E5%83%B9).pdf",
    "note": "同一招標文件包含 SC26-1191525（三丁、三戊、三己班學生檯椅更換）及 SC26-1191743（北教學樓課室更換喇叭）；截止 2026-12-17 17:00；開標 2026-12-28。",
    "id": "n0124b1b25c6"
+  },
+  {
+   "school": "111",
+   "method": "書面詢價",
+   "category": "體育用品",
+   "published": "2026-11-16",
+   "deadline": "2026-12-12T17:00",
+   "title": "體育設備供應",
+   "url": "https://csse.k12.edu.mo/wp-content/uploads/2026/11/20261116.pdf",
+   "note": "編號 CSSE_2627_001；親身遞交至澳門青洲收容所街35號；報價公司須在本地有營業點及提供售後保養；查詢：梁小姐 28378582。",
+   "id": "n111fd692557"
   },
   {
    "school": "096",
