@@ -838,12 +838,16 @@ window.BOARD={
    "urls": [
     "http://www.choinong.edu.mo"
    ],
-   "state": "pending",
+   "state": "checked",
    "campuses": [
     "002",
     "117",
     "175"
-   ]
+   ],
+   "sources": [
+    "https://www.choinong.edu.mo/bidlist.php"
+   ],
+   "note": "已核對招標公告頁 2026/2027 學年全部項目；期內 3 項。12 月 8 日更新之兩份交流附件已併入 11 月 21 日公告。另 SC26-1190204 其他設備（特別室）原公開招標於 7 月 9 日（期前），因標書不合規格投標無效而重新啟動書面詢價，11 月 19 日公佈判給結果（名海設計裝修工程，生物室智慧種植設備），不另計。"
   },
   {
    "id": "102",
@@ -1565,6 +1569,32 @@ window.BOARD={
    "label": "已公佈開標結果",
    "closed": true,
    "id": "n16772316be2"
+  },
+  {
+   "school": "099",
+   "method": "公開招標",
+   "category": "交流及旅行",
+   "published": "2026-11-21",
+   "deadline": "2026-12-14T17:30",
+   "title": "參訪或學習交流行程（002 及 175 校部）",
+   "url": "https://www.choinong.edu.mo/bidlist.php",
+   "note": "002 及 175 校部合併一招標；截標 2026-12-14 17:30 前交正校傳達室（關閘馬路 40 號）；開標會議 2026-12-28 10:00 於正校會議室。12 月 8 日更新兩校部附件（行程日期改為 2027 年 3 月中至 4 月中）。",
+   "file": "https://www.choinong.edu.mo/bids/26-27/2.1%E5%8F%83%E8%A8%AA%E6%88%96%E5%AD%B8%E7%BF%92%E4%BA%A4%E6%B5%81%E5%85%AC%E9%96%8B%E6%8B%9B%E6%A8%99%E5%85%AC%E5%91%8A(002&175).pdf",
+   "id": "n099b6e10fa6"
+  },
+  {
+   "school": "099",
+   "method": "書面詢價",
+   "category": "圖書教材",
+   "published": "2026-11-20",
+   "deadline": "2026-12-06T13:00",
+   "title": "閱讀推廣圖書購置（002 校部）",
+   "url": "https://www.choinong.edu.mo/bidlist.php",
+   "note": "SC26-1191220，按招標文件第一條列作書面詢價；須於 2026-12-06 13:00 前交正校傳達室，12 月 7 日 17:00 不公開開標。分紙本圖書（R26-0005918114）及電子閱讀資源（R26-0005918115）兩子項，12 月 9 日公佈判給結果（一書齋、天窗出版社）。",
+   "file": "https://www.choinong.edu.mo/bids/26-27/2026-2027%E8%8F%9C%E8%BE%B2%E5%AD%90%E5%BC%9F%E5%AD%B8%E6%A0%A1(002%E6%A0%A1%E9%83%A8)%E5%AD%B8%E5%B9%B4%E5%AD%B8%E6%A0%A1%E7%99%BC%E5%B1%95%E8%A8%88%E5%8A%83%E9%96%B1%E8%AE%80%E6%8E%A8%E5%BB%A3%E5%9C%96%E6%9B%B8%E8%B3%BC%E7%BD%AE%E6%8B%9B%E6%A8%99%E6%96%87%E4%BB%B6.pdf",
+   "label": "已公佈判給結果",
+   "closed": true,
+   "id": "n0994e788572"
   },
   {
    "school": "012",
@@ -3467,6 +3497,20 @@ window.BOARD={
    "label": "已公佈判給結果",
    "closed": true,
    "id": "n08813309566"
+  },
+  {
+   "school": "099",
+   "method": "公開招標",
+   "category": "交流及旅行",
+   "published": "2026-09-07",
+   "deadline": "2026-09-28T17:00",
+   "title": "高中畢業旅行及姐妹學校交流（002 校部）",
+   "url": "https://www.choinong.edu.mo/bidlist.php",
+   "note": "截標 2026-09-28 17:00 前交傳達室（辦公時間週一至六 09:00–12:00、14:30–17:00），開標 9 月 30 日 10:00 於會議室；10 月 15 日公佈判給結果（高中畢業旅行：澳門錦倫旅行社；姐妹學校交流：澧順(澳門)國際旅行社）。",
+   "file": "https://www.choinong.edu.mo/bids/26-27/%E8%8F%9C%E8%BE%B2%E5%AD%90%E5%BC%9F%E5%AD%B8%E6%A0%A1(002%E6%A0%A1%E9%83%A8)2026-2027%E5%B9%B4%E5%BA%A6%E5%AD%B8%E6%A0%A1%E7%99%BC%E5%B1%95%E8%A8%88%E5%8A%83%E8%B3%87%E5%8A%A9%E4%B9%8B%E9%AB%98%E4%B8%AD%E7%95%A2%E6%A5%AD%E6%97%85%E8%A1%8C%E5%8F%8A%E5%A7%90%E5%A6%B9%E5%AD%B8%E6%A0%A1%E4%BA%A4%E6%B5%81%E6%8B%9B%E6%A8%99%E6%96%87%E4%BB%B6.pdf",
+   "label": "已公佈判給結果",
+   "closed": true,
+   "id": "n0997f6a6ddd"
   },
   {
    "school": "131",
