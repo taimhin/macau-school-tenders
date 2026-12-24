@@ -1,5 +1,5 @@
 window.BOARD={
- "updated": "2026-12-24 21:46",
+ "updated": "2026-12-24 21:47",
  "start": "2026-08-01",
  "end": "2026-12-24",
  "final": false,
@@ -484,7 +484,8 @@ window.BOARD={
    "urls": [
     "http://www.hwbs.edu.mo"
    ],
-   "state": "pending"
+   "state": "failed",
+   "note": "官網被 Cloudflare 攔截（403），未能讀取。"
   },
   {
    "id": "098",
