@@ -1,5 +1,5 @@
 window.BOARD={
- "updated": "2026-12-24 22:21",
+ "updated": "2026-12-24 22:25",
  "start": "2026-08-01",
  "end": "2026-12-24",
  "final": false,
@@ -30,11 +30,17 @@ window.BOARD={
    "urls": [
     "http://www.kaoyip.edu.mo"
    ],
-   "state": "pending",
+   "state": "checked",
    "campuses": [
     "019",
     "170"
-   ]
+   ],
+   "sources": [
+    "https://www.kaoyip.edu.mo/",
+    "https://wp.kaoyip.edu.mo/pri/",
+    "https://wp.kaoyip.edu.mo/secib/"
+   ],
+   "note": "已核對教業中學校網（期內內容 API 共 55 條學校通告／新聞，全為活動、校曆、餐單等）及校本小幼部、國際部 WordPress 網站（期內無新文章），全站欄目及搜尋未見招標、採購、詢價或報價公告。"
   },
   {
    "id": "005",
