@@ -1,5 +1,5 @@
 window.BOARD={
- "updated": "2026-12-24 21:55",
+ "updated": "2026-12-24 21:56",
  "start": "2026-08-01",
  "end": "2026-12-24",
  "final": false,
@@ -448,7 +448,13 @@ window.BOARD={
    "urls": [
     "http://www.madalena.edu.mo"
    ],
-   "state": "pending"
+   "state": "checked",
+   "sources": [
+    "https://www.madalena.edu.mo/index.php?catid=173",
+    "https://www.madalena.edu.mo/index.php?id=1692",
+    "https://www.madalena.edu.mo/index.php?id=1643"
+   ],
+   "note": "已核對學校招標文件列表及公告、結果頁。正校（027）及分校（178）按報價表分開列出 5 項，另有教學人員中國歷史文化團及校外活動接載服務，共 7 項。已套用接載服務最新補充說明；同一計劃的期前預告、開標及判給結果不另計。"
   },
   {
    "id": "090",
@@ -1213,6 +1219,76 @@ window.BOARD={
    "id": "n0915ea4f79f"
   },
   {
+   "school": "089",
+   "method": "公開招標",
+   "category": "資訊及人工智能",
+   "published": "2026-09-18",
+   "deadline": "2026-10-07T12:00",
+   "title": "正校資訊設備、課室電腦及網絡更新",
+   "url": "https://www.madalena.edu.mo/index.php?id=1643",
+   "note": "027 校部，14.1。包括儲存設備、交換機、軟件、打印機、充電車及禮堂投影幕；10 月 27 日已公佈判給結果。",
+   "file": "https://www.madalena.edu.mo/data/upload/image/20260918/1789722867192983.pdf",
+   "label": "已公佈判給結果",
+   "closed": true,
+   "id": "n0891f516495"
+  },
+  {
+   "school": "089",
+   "method": "公開招標",
+   "category": "影音及監控",
+   "published": "2026-09-18",
+   "deadline": "2026-10-07T12:00",
+   "title": "正校課室、禮堂及操場音響",
+   "url": "https://www.madalena.edu.mo/index.php?id=1643",
+   "note": "027 校部，14.3。10 月 27 日公佈判給結果。",
+   "file": "https://www.madalena.edu.mo/data/upload/image/20260918/1789723182327917.pdf",
+   "label": "已公佈判給結果",
+   "closed": true,
+   "id": "n089a869903d"
+  },
+  {
+   "school": "089",
+   "method": "公開招標",
+   "category": "資訊及人工智能",
+   "published": "2026-09-18",
+   "deadline": "2026-10-07T12:00",
+   "title": "分校電腦、平板、網絡及教學設備",
+   "url": "https://www.madalena.edu.mo/index.php?id=1643",
+   "note": "178 校部，14.1。包括軟件、3D 打印機、鐳射雕刻機及投影設備；10 月 27 日已公佈判給結果。",
+   "file": "https://www.madalena.edu.mo/data/upload/image/20260918/1789722917802116.pdf",
+   "label": "已公佈判給結果",
+   "closed": true,
+   "id": "n0898d960d9f"
+  },
+  {
+   "school": "089",
+   "method": "公開招標",
+   "category": "影音及監控",
+   "published": "2026-09-18",
+   "deadline": "2026-10-07T12:00",
+   "title": "分校課室、禮堂音響及監控更換",
+   "url": "https://www.madalena.edu.mo/index.php?id=1643",
+   "note": "178 校部，14.8。校網另附樓層攝像機位置圖；10 月 27 日已公佈判給結果。",
+   "file": "https://www.madalena.edu.mo/data/upload/image/20260918/1789693548856674.pdf",
+   "label": "已公佈判給結果",
+   "closed": true,
+   "id": "n089a5786d11"
+  },
+  {
+   "school": "089",
+   "method": "公開招標",
+   "category": "資訊及人工智能",
+   "published": "2026-09-18",
+   "deadline": "2026-10-07T12:00",
+   "title": "分校人工智能實驗教室、網上學習平台及硬件",
+   "url": "https://www.madalena.edu.mo/index.php?id=1643",
+   "note": "178 校部，16.1。包括人工智能教學活動用硬體套裝；10 月 27 日已公佈判給結果。",
+   "file": "https://www.madalena.edu.mo/data/upload/image/20260918/1789693548396137.pdf",
+   "label": "已公佈判給結果",
+   "closed": true,
+   "id": "n08941a6e9c4"
+  },
+  {
    "school": "044",
    "method": "公開招標",
    "category": "交流及旅行",
@@ -1225,6 +1301,20 @@ window.BOARD={
    "label": "已公佈判給結果",
    "closed": true,
    "id": "n04409e3c011"
+  },
+  {
+   "school": "089",
+   "method": "公開招標",
+   "category": "交流及旅行",
+   "published": "2026-09-15",
+   "deadline": "2026-10-07T17:00",
+   "title": "教學人員學習及弘揚中國歷史文化團",
+   "url": "https://www.madalena.edu.mo/index.php?id=1642",
+   "note": "027 及 178 校部共用公告；校網列公開招標，附件為邀請報價公函；10 月 23 日已公佈判給結果。",
+   "file": "https://www.madalena.edu.mo/data/upload/image/20260915/1789443021351465.pdf",
+   "label": "已公佈判給結果",
+   "closed": true,
+   "id": "n089b14c3d1a"
   },
   {
    "school": "088",
@@ -1649,6 +1739,20 @@ window.BOARD={
    "label": "已公佈甄選結果",
    "closed": true,
    "id": "n083e10ae18d"
+  },
+  {
+   "school": "089",
+   "method": "書面詢價",
+   "category": "交通服務",
+   "published": "2026-08-28",
+   "deadline": "2026-09-22T15:00",
+   "title": "活力校園校外活動接載服務（澳門）",
+   "url": "https://www.madalena.edu.mo/index.php?id=1632",
+   "note": "M26-0005916364。原定 9 月 18 日截止，校方更新附件二服務明細並延長交件期至 9 月 22 日下午 3 時；9 月 24 日公佈開標結果、9 月 29 日公佈甄標結果。",
+   "file": "https://www.madalena.edu.mo/data/upload/image/20260915/1789443906264879.pdf",
+   "label": "已公佈甄標結果",
+   "closed": true,
+   "id": "n08934507dea"
   },
   {
    "school": "096",
