@@ -1,5 +1,5 @@
 window.BOARD={
- "updated": "2026-12-24 22:55",
+ "updated": "2026-12-24 23:29",
  "start": "2026-08-01",
  "end": "2026-12-24",
  "final": false,
@@ -455,10 +455,12 @@ window.BOARD={
    ],
    "state": "checked",
    "sources": [
-    "https://www.shcc.edu.mo/site/announce",
-    "https://www.shcc.edu.mo/site/board"
+    "https://www.shcc.edu.mo/site/index/id/146",
+    "https://www.shcc.edu.mo/site/index/id/302",
+    "https://www.shcc.edu.mo/site/index/id/303",
+    "https://www.shcc.edu.mo/site/index/id/304"
    ],
-   "note": "已核對官網、本年度通告及校事板，未見招標或採購公告。",
+   "note": "補核「學校公開招標文件」頁（id/146）：期內 3 項公開招標（中小學校部圖書購置、幼稚園校部參訪或學習交流、中小學校部參訪或學習交流），均於 2026-09-17 17:00 截止、9 月 18 日 16:00 開標；校網頁面未列發佈日期，日期以截止日標示。7 月 16 日截止的暑期招標（id/284、285）屬期前，不計入。",
    "campuses": [
     "066",
     "183"
@@ -5250,6 +5252,45 @@ window.BOARD={
     "files/n0304e3f4935.jpg"
    ],
    "src": "https://www.hoifai.edu.mo/images/%E6%8B%9B%E6%A8%99%E6%96%87%E4%BB%B6/2026/Core_Switch/26-27%E5%AD%B8%E5%B9%B4_M26-0005933145_%E6%A0%B8%E5%BF%83%E7%B6%B2%E7%B5%A1%E4%BA%A4%E6%8F%9B%E6%A9%9F%EF%A6%9A%E9%85%8D%E4%BB%B6_%E5%85%AC%E9%96%8B%E6%8B%9B%E6%A8%99_%E6%A8%99%E6%9B%B8.pdf"
+  },
+  {
+   "school": "055",
+   "method": "公開招標",
+   "category": "圖書教材",
+   "published": "2026-09-17",
+   "basis": "截止日期",
+   "deadline": "2026-09-17T17:00",
+   "title": "中小學校部圖書購置（閱讀推廣）",
+   "url": "https://www.shcc.edu.mo/site/index/id/303",
+   "note": "報價編號 2627-SHCCQUO-06；教青局項目編號 SC26-1190222（閱讀推廣圖書購置 M26-0005926502）。由即日起至 2026-09-17 辦工時間（9:00-12:00、14:00-17:00）收標，9 月 18 日 16:00 開標；密封送交中小校部校務處（連勝馬路 169 號），須附商業登記及無欠稅證明。",
+   "file": "https://www.shcc.edu.mo/uploads/files/announce/quote/20260725/066/2627_SHCCQUO_06.pdf",
+   "id": "n0559e22d952"
+  },
+  {
+   "school": "055",
+   "method": "公開招標",
+   "category": "交流及旅行",
+   "published": "2026-09-17",
+   "basis": "截止日期",
+   "deadline": "2026-09-17T17:00",
+   "title": "幼稚園校部參訪或學習交流（教學人員學習及弘揚中國歷史文化－廣州研學行）",
+   "url": "https://www.shcc.edu.mo/site/index/id/304",
+   "note": "報價編號 2627-SHCCKGQUO-03；教青局項目編號 SC26-1192374（M26-0005941753 廣州研學行，2026-10-31 至 11-02）。截止 2026-09-17 17:00，9 月 18 日 16:00 開標；密封送交中小校部校務處。",
+   "file": "https://www.shcc.edu.mo/uploads/files/announce/quote/20260725/183/2627-SHCCKGQUO-03.pdf",
+   "id": "n055e5005e3a"
+  },
+  {
+   "school": "055",
+   "method": "公開招標",
+   "category": "交流及旅行",
+   "published": "2026-09-17",
+   "basis": "截止日期",
+   "deadline": "2026-09-17T17:00",
+   "title": "中小學校部參訪或學習交流（安徽合肥科普研學、小學生科普研學團、高中畢業旅行北京之旅）",
+   "url": "https://www.shcc.edu.mo/site/index/id/302",
+   "note": "報價編號 2627-SHCCQUO-05；教青局項目編號 SC26-1190211 認識祖國、愛我中華（M26-0005916661 科普研學行_安徽合肥；M26-0005916643 小學生科普研學團）、SC26-1190212 高中畢業旅行（M26-0005919209 北京之旅）；可提供多個項目報價。截止 2026-09-17 17:00，9 月 18 日 16:00 開標。",
+   "file": "https://www.shcc.edu.mo/uploads/files/announce/quote/20260725/066/2627-SHCCQUO-05.pdf",
+   "id": "n0553a9d9405"
   },
   {
    "school": "168",
