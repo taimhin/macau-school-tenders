@@ -398,7 +398,13 @@ window.BOARD={
    "urls": [
     "http://www.edsf.edu.mo"
    ],
-   "state": "pending"
+   "state": "checked",
+   "sources": [
+    "https://www.edsf.edu.mo/index.php?catid=198",
+    "https://www.edsf.edu.mo/index.php?id=4220",
+    "https://www.edsf.edu.mo/index.php?id=4181"
+   ],
+   "note": "已核對招標公告列表及各公告頁。期內 3 項採購：交流活動公開招標（文件分項目一至三，按可獨立競投分列 3 項）、中文圖書書面詢價（1 項）、活力校園體育設備書面詢價（清單 6 個子項分別判給，分列 6 項）；全部已公佈甄選結果。"
   },
   {
    "id": "086",
@@ -914,6 +920,20 @@ window.BOARD={
    "id": "n09066c3cf96"
   },
   {
+   "school": "083",
+   "method": "書面詢價",
+   "category": "圖書教材",
+   "published": "2026-10-26",
+   "deadline": "2026-11-13T17:00",
+   "title": "中文圖書購置",
+   "url": "https://www.edsf.edu.mo/index.php?id=4251",
+   "note": "2026/2027 學年學校發展計劃圖書購置項目（中文圖書）；書單見附件《中文圖書訂購書單_BKC2601.xlsx》，11 月 13 日下午 5 時截止；11 月 26 日已公佈甄選結果。",
+   "file": "https://www.edsf.edu.mo/data/upload/image/20261104/1793764243466225.xlsx",
+   "label": "已公佈甄選結果",
+   "closed": true,
+   "id": "n0838630024f"
+  },
+  {
    "school": "087",
    "method": "招標",
    "category": "交流及旅行",
@@ -1090,6 +1110,48 @@ window.BOARD={
    "label": "已公佈判給結果",
    "closed": true,
    "id": "n0024601c9d8"
+  },
+  {
+   "school": "083",
+   "method": "公開招標",
+   "category": "交流及旅行",
+   "published": "2026-10-09",
+   "deadline": "2026-11-13T17:00",
+   "title": "科普學習體驗營",
+   "url": "https://www.edsf.edu.mo/index.php?id=4220",
+   "note": "項目一（6.1.1 M26-0005928206）；2027 年 1 月 30 日，學生 104 人及老師 10 人，行程珠海太空中心、湯臣倍健透明工廠。招標文件分項目一至三，須於附件三「投標項目登記表」勾選競投項目；11 月 13 日下午 5 時截止，11 月 18 日下午 3:45 開標；12 月 5 日已公佈甄選結果（SC26-1190611）。",
+   "file": "https://www.edsf.edu.mo/data/upload/image/20261008/1791425673944885.pdf",
+   "label": "已公佈甄選結果",
+   "closed": true,
+   "id": "n083cab7b948"
+  },
+  {
+   "school": "083",
+   "method": "公開招標",
+   "category": "交流及旅行",
+   "published": "2026-10-09",
+   "deadline": "2026-11-13T17:00",
+   "title": "中華文化歷史學習之旅",
+   "url": "https://www.edsf.edu.mo/index.php?id=4220",
+   "note": "項目二（6.1.2 M26-0005928208）；2027 年 1 月 30 日，學生 100 人及老師 10 人，行程孫中山故居紀念館、紫馬嶺動物園。與項目一同屬 SC26-1190611，11 月 13 日下午 5 時截止；12 月 4 日公佈開標結果、12 月 5 日公佈甄選結果。",
+   "file": "https://www.edsf.edu.mo/data/upload/image/20261008/1791425673944885.pdf",
+   "label": "已公佈甄選結果",
+   "closed": true,
+   "id": "n083aabfb7f5"
+  },
+  {
+   "school": "083",
+   "method": "公開招標",
+   "category": "交流及旅行",
+   "published": "2026-10-09",
+   "deadline": "2026-11-13T17:00",
+   "title": "弘揚中國歷史文化—教學人員學習之旅",
+   "url": "https://www.edsf.edu.mo/index.php?id=4220",
+   "note": "項目三（6.2.1 M26-0005919405）；2027 年 7 月 9 至 13 日，教學人員 25 人，行程上海（中共一大會址、四行倉庫、上海博物館等）。SC26-1190612，11 月 13 日下午 5 時截止；12 月 4 日公佈開標結果、12 月 9 日公佈甄選結果。",
+   "file": "https://www.edsf.edu.mo/data/upload/image/20261008/1791425673944885.pdf",
+   "label": "已公佈甄選結果",
+   "closed": true,
+   "id": "n083d2896bbf"
   },
   {
    "school": "087",
@@ -1381,6 +1443,90 @@ window.BOARD={
    "label": "已公佈判給結果",
    "closed": true,
    "id": "n002642f8561"
+  },
+  {
+   "school": "083",
+   "method": "書面詢價",
+   "category": "體育用品",
+   "published": "2026-09-04",
+   "deadline": "2026-09-10T12:00",
+   "title": "舞龍",
+   "url": "https://www.edsf.edu.mo/index.php?id=4181",
+   "note": "15.1.1（M26-0005918787）；舞龍 1 個；9 月 12 日判給維特設計建築有限公司 MOP1,500。可全部或部分項目報價，報價電郵至 macausf@edsf.edu.mo，9 月 10 日中午 12 時截止，9 月 11 日開標。",
+   "file": "https://www.edsf.edu.mo/data/upload/image/20260903/1788419508681776.pdf",
+   "label": "已公佈甄選結果",
+   "closed": true,
+   "id": "n083524f7114"
+  },
+  {
+   "school": "083",
+   "method": "書面詢價",
+   "category": "體育用品",
+   "published": "2026-09-04",
+   "deadline": "2026-09-10T12:00",
+   "title": "智慧體育一體機",
+   "url": "https://www.edsf.edu.mo/index.php?id=4181",
+   "note": "15.1.2（M26-0005921048）；85 吋一體顯示屏及運動驛站等，2 台；9 月 12 日判給澳門電訊股份有限公司 MOP70,300。可全部或部分項目報價，報價電郵至 macausf@edsf.edu.mo，9 月 10 日中午 12 時截止，9 月 11 日開標。",
+   "file": "https://www.edsf.edu.mo/data/upload/image/20260903/1788419508681776.pdf",
+   "label": "已公佈甄選結果",
+   "closed": true,
+   "id": "n083abc2698f"
+  },
+  {
+   "school": "083",
+   "method": "書面詢價",
+   "category": "體育用品",
+   "published": "2026-09-04",
+   "deadline": "2026-09-10T12:00",
+   "title": "智慧校園一體機（競技π）",
+   "url": "https://www.edsf.edu.mo/index.php?id=4181",
+   "note": "15.1.3（M26-0005923359）；1 台；9 月 12 日判給澳門電訊股份有限公司 MOP9,078。可全部或部分項目報價，報價電郵至 macausf@edsf.edu.mo，9 月 10 日中午 12 時截止，9 月 11 日開標。",
+   "file": "https://www.edsf.edu.mo/data/upload/image/20260903/1788419508681776.pdf",
+   "label": "已公佈甄選結果",
+   "closed": true,
+   "id": "n0830fe04101"
+  },
+  {
+   "school": "083",
+   "method": "書面詢價",
+   "category": "體育用品",
+   "published": "2026-09-04",
+   "deadline": "2026-09-10T12:00",
+   "title": "智慧體育管理系統（年度校端應用費）",
+   "url": "https://www.edsf.edu.mo/index.php?id=4181",
+   "note": "15.1.4（M26-0005923406）；1 年；9 月 12 日判給澳門電訊股份有限公司 MOP5,137。可全部或部分項目報價，報價電郵至 macausf@edsf.edu.mo，9 月 10 日中午 12 時截止，9 月 11 日開標。",
+   "file": "https://www.edsf.edu.mo/data/upload/image/20260903/1788419508681776.pdf",
+   "label": "已公佈甄選結果",
+   "closed": true,
+   "id": "n08318757520"
+  },
+  {
+   "school": "083",
+   "method": "書面詢價",
+   "category": "體育用品",
+   "published": "2026-09-04",
+   "deadline": "2026-09-10T12:00",
+   "title": "體育設備（羽毛球及訓練用品）",
+   "url": "https://www.edsf.edu.mo/index.php?id=4181",
+   "note": "15.1.5（M26-0005925017）；羽毛球 240 個、實心球、藥球、啞鈴套裝、瑜珈墊、彈力帶、躲避球、計分牌、繩梯、拉尺及羽毛球柱；9 月 12 日判給澳門勝盈體育服裝及用品專門店 MOP9,458。可全部或部分項目報價，報價電郵至 macausf@edsf.edu.mo，9 月 10 日中午 12 時截止，9 月 11 日開標。",
+   "file": "https://www.edsf.edu.mo/data/upload/image/20260903/1788419508681776.pdf",
+   "label": "已公佈甄選結果",
+   "closed": true,
+   "id": "n0832236cdf0"
+  },
+  {
+   "school": "083",
+   "method": "書面詢價",
+   "category": "體育用品",
+   "published": "2026-09-04",
+   "deadline": "2026-09-10T12:00",
+   "title": "匹克球器材",
+   "url": "https://www.edsf.edu.mo/index.php?id=4181",
+   "note": "15.1.6（M26-0005927666）；匹克球拍 30 個、球網 3 副、匹克球 50 個；9 月 12 日判給澳門勝盈體育服裝及用品專門店 MOP8,175。可全部或部分項目報價，報價電郵至 macausf@edsf.edu.mo，9 月 10 日中午 12 時截止，9 月 11 日開標。",
+   "file": "https://www.edsf.edu.mo/data/upload/image/20260903/1788419508681776.pdf",
+   "label": "已公佈甄選結果",
+   "closed": true,
+   "id": "n083e10ae18d"
   },
   {
    "school": "096",
