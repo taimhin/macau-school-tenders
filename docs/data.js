@@ -312,10 +312,15 @@ window.BOARD={
    "urls": [
     "http://www.phcsuc.edu.mo"
    ],
-   "state": "pending",
+   "state": "checked",
    "campuses": [
     "031"
-   ]
+   ],
+   "sources": [
+    "https://www.phcsuc.edu.mo/?page_id=24177",
+    "https://www.phcsuc.edu.mo/?page_id=19002"
+   ],
+   "note": "已核對 2026/2027 招標資訊；期內 1 項公開招標（031/26/004，9/21-10/12 收標，10/13 開標），10/15 已公佈判給結果。暑期校舍修葺、資訊設備及體育設備招標及判給均在期前。"
   },
   {
    "id": "044",
@@ -3336,6 +3341,21 @@ window.BOARD={
    "label": "已公佈判給結果",
    "closed": true,
    "id": "n0121152c744"
+  },
+  {
+   "school": "043",
+   "method": "公開招標",
+   "category": "交流及旅行",
+   "published": "2026-09-21",
+   "basis": "收標開始",
+   "deadline": "2026-10-12T16:00",
+   "title": "教學人員學習及弘揚中國歷史文化行程服務",
+   "url": "https://www.phcsuc.edu.mo/?page_id=24177",
+   "note": "編號 031/26/004；須帶公司印章到分校校務處遞交；10/13 09:30 開標（5 間公司），10/15 判給華盛國際旅遊有限公司（上海中華文化及科技探索 5 天學習團，M26-0005939198）。",
+   "file": "https://www.phcsuc.edu.mo/wp-content/uploads/2026/09/031-26-0042026-2027_%E5%85%AC%E9%96%8B%E6%8B%9B%E6%A8%99%E6%96%87%E4%BB%B6_%E5%8F%83%E8%A8%AA%E6%88%96%E5%AD%B8%E7%BF%92%E4%BA%A4%E6%B5%81%E6%B4%BB%E5%8B%95-%E6%95%99%E5%AD%B8%E4%BA%BA%E5%93%A1%E5%AD%B8%E7%BF%92%E5%8F%8A%E5%BC%98%E6%8F%9A%E4%B8%AD%E5%9C%8B%E6%AD%B7%E5%8F%B2%E6%96%87%E5%8C%96.pdf",
+   "label": "已公佈判給結果",
+   "closed": true,
+   "id": "n043c439ee65"
   },
   {
    "school": "005",
