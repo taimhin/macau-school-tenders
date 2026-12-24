@@ -598,7 +598,8 @@ window.BOARD={
    "name": "德明學校",
    "address": "祐漢市場街樂富新村一樓",
    "urls": [],
-   "state": "pending"
+   "state": "missing",
+   "note": "教青局名錄未列網址，無官網可核對。"
   },
   {
    "id": "108",
