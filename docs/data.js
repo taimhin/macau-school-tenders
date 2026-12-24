@@ -1183,10 +1183,15 @@ window.BOARD={
    "urls": [
     "http://www.eospv.k12.edu.mo"
    ],
-   "state": "pending",
+   "state": "checked",
    "campuses": [
     "184"
-   ]
+   ],
+   "sources": [
+    "https://www.eospv.k12.edu.mo/",
+    "https://www.pcp.gov.mo/#/noticeInfo"
+   ],
+   "note": "校網（SPA）之學校通告 API 最新一則為 2026-03-04，期內無招標公告；另於澳門公共採購平台查到一則由教青局為石排灣公立學校刊登的諮詢公告（2026-12-16，編號 626/EOSPV/20267750），已收錄。平台附件《投標邀請書626EOSPV2026.pdf》為掃描影像，未能抽取文字，是否限獲邀未能確認。"
   },
   {
    "id": "196",
@@ -1457,6 +1462,17 @@ window.BOARD={
    "note": "報價項目 B（附件 B，智慧體育設備）；可選擇競投 A 項或 B 項，但須對所選項內全部項目報價；電郵至 callyleelee@gmail.com；開標 2026-12-30 10:00，甄選 2027-01-04 09:00；查詢 28573510 李主任。",
    "file": "https://www.tongnam.edu.mo/uploads/ueditor/file/20261216/1797411234815239.pdf",
    "id": "n00876974e71"
+  },
+  {
+   "school": "195",
+   "method": "詢價",
+   "category": "資訊及人工智能",
+   "published": "2026-12-16",
+   "deadline": "2027-01-04T12:00",
+   "title": "人工智能實驗室設備",
+   "url": "https://www.pcp.gov.mo/#/infoDetail?id=c45a8e8d-6d86-46f5-b6c6-08672bf43cc2&publishNumber=626%2FEOSPV%2F20267750&cgType=4&parentPath=noticeInfo",
+   "note": "公共採購平台程序類型：諮詢（財貨），基礎文件的公開；編號 626/EOSPV/20267750；採購實體教育及青年發展局，聯絡石排灣公立學校陳小姐及吳小姐（+853-85998599）。投標書須於截止前交至澳門約翰四世大馬路7-9號一定好商業中心一樓教青局；開標 2027-01-06 17:00（教青局總部會議室）；判給準則為整體最有利投標書。",
+   "id": "n195358a4fbc"
   },
   {
    "school": "002",
