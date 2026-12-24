@@ -653,10 +653,16 @@ window.BOARD={
    "urls": [
     "http://www.esmm.edu.mo"
    ],
-   "state": "pending",
+   "state": "checked",
    "campuses": [
     "042"
-   ]
+   ],
+   "sources": [
+    "https://www.esmm.edu.mo/index.php?catid=176",
+    "https://www.esmm.edu.mo/index.php?c=index&catid=176&page=2",
+    "https://www.esmm.edu.mo/index.php?c=index&catid=176&page=3"
+   ],
+   "note": "已核對「學校通告」全部 6 頁及「最新公告」，校網未設獨立招標頁。期內僅見 2026-09-03 上載的「2026/2027 書面詢價甄選結果」（2026-09-02 判給：資訊設備、人工智能及科普教育設備、校舍修葺），其原採購公告（人工智能及科普教育設備、工程書面公開詢價，檔案日期 2026-07-17；資訊設備更早）均在 2026-08-01 前發布，按規則不另收。"
   },
   {
    "id": "083",
