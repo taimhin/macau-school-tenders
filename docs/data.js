@@ -1,5 +1,5 @@
 window.BOARD={
- "updated": "2026-12-24 22:43",
+ "updated": "2026-12-24 22:55",
  "start": "2026-08-01",
  "end": "2026-12-24",
  "final": false,
@@ -1313,8 +1313,12 @@ window.BOARD={
    "title": "閱讀推廣圖書採購（004 及 165 校部）",
    "url": "https://edm.edu.mo/2026/12/21/%e3%80%942026-12-21%e3%80%95%e5%85%ac%e5%91%8a%ef%bc%9a26-27%e5%ad%b8%e6%a0%a1%e5%b9%b4%e5%ba%a6%e9%96%b1%e8%ae%80%e6%8e%a8%e5%bb%a3%ef%bc%88004%e5%8f%8a165%ef%bc%89%e6%9b%b8%e9%9d%a2%e8%a9%a2/",
    "note": "項目編號 SC26-1189452、SC26-1190400；書面詢價，限獲邀請的三間公司（星光書店有限公司、正能量書房、一書齋）報價，須競投全部項目；交至高樓街 36 號；查詢伍思琪 28976464。",
-   "file": "https://edm.edu.mo/wp-content/uploads/2026/12/%E6%B5%B7%E6%98%9F%E4%B8%AD%E5%AD%B8004%E5%8F%8A1652627%E5%AD%B8%E5%B9%B4%E9%96%B1%E8%AE%80%E6%8E%A8%E5%BB%A3_%E9%82%80%E8%AB%8B%E8%A9%A2%E5%83%B9%E5%85%AC%E5%87%BD.pdf",
-   "id": "n09367f8261b"
+   "file": "files/n09367f8261b.jpg",
+   "id": "n09367f8261b",
+   "imgs": [
+    "files/n09367f8261b.jpg"
+   ],
+   "src": "https://edm.edu.mo/wp-content/uploads/2026/12/%E6%B5%B7%E6%98%9F%E4%B8%AD%E5%AD%B8004%E5%8F%8A1652627%E5%AD%B8%E5%B9%B4%E9%96%B1%E8%AE%80%E6%8E%A8%E5%BB%A3_%E9%82%80%E8%AB%8B%E8%A9%A2%E5%83%B9%E5%85%AC%E5%87%BD.pdf"
   },
   {
    "school": "021",
@@ -1325,7 +1329,12 @@ window.BOARD={
    "title": "Minimax Token Plan",
    "url": "https://www.yuetwah.edu.mo/86/pdf/26-27/26-27%E6%BE%B3%E9%96%80%E7%B2%B5%E8%8F%AF%E4%B8%AD%E5%AD%B8_2026-2027%E4%BA%BA%E5%B7%A5%E6%99%BA%E8%83%BD%E5%AF%A6%E9%A9%97%E6%95%99%E5%AE%A4%E5%8F%8A%E6%A0%A1%E8%88%8D%E8%88%88%E5%BB%BA%E8%88%87%E4%BF%AE%E8%91%BA%E5%8F%8A%E8%A8%AD%E5%82%99%E8%B3%BC%E7%BD%AE-%E8%B3%87%E8%A8%8A%E8%A8%AD%E5%82%99_Final.pdf",
    "note": "公開招標子項目一（共 6 項，可單獨投標或兼投兼中）：Minimax M Plan／MiniMax Token Plan（Explore 方案，10 項，訂閱期 1 年）。招標期 12 月 19 日 09:00 至 2027 年 1 月 9 日 12:00；1 月 4 日 09:00 起收標，交粵華中學電腦部；1 月 12 日 14:30 開標。",
-   "id": "n02143e9a137"
+   "id": "n02143e9a137",
+   "imgs": [
+    "files/n02143e9a137.jpg"
+   ],
+   "src": "https://www.yuetwah.edu.mo/86/pdf/26-27/26-27%E6%BE%B3%E9%96%80%E7%B2%B5%E8%8F%AF%E4%B8%AD%E5%AD%B8_2026-2027%E4%BA%BA%E5%B7%A5%E6%99%BA%E8%83%BD%E5%AF%A6%E9%A9%97%E6%95%99%E5%AE%A4%E5%8F%8A%E6%A0%A1%E8%88%8D%E8%88%88%E5%BB%BA%E8%88%87%E4%BF%AE%E8%91%BA%E5%8F%8A%E8%A8%AD%E5%82%99%E8%B3%BC%E7%BD%AE-%E8%B3%87%E8%A8%8A%E8%A8%AD%E5%82%99_Final.pdf",
+   "file": "files/n02143e9a137.jpg"
   },
   {
    "school": "021",
@@ -1336,7 +1345,12 @@ window.BOARD={
    "title": "初一 F1 設計與應用科技課程套裝及配件",
    "url": "https://www.yuetwah.edu.mo/86/pdf/26-27/26-27%E6%BE%B3%E9%96%80%E7%B2%B5%E8%8F%AF%E4%B8%AD%E5%AD%B8_2026-2027%E4%BA%BA%E5%B7%A5%E6%99%BA%E8%83%BD%E5%AF%A6%E9%A9%97%E6%95%99%E5%AE%A4%E5%8F%8A%E6%A0%A1%E8%88%8D%E8%88%88%E5%BB%BA%E8%88%87%E4%BF%AE%E8%91%BA%E5%8F%8A%E8%A8%AD%E5%82%99%E8%B3%BC%E7%BD%AE-%E8%B3%87%E8%A8%8A%E8%A8%AD%E5%82%99_Final.pdf",
    "note": "公開招標子項目二（共 6 項，可單獨投標或兼投兼中）：mBot 教學套件 25 套。招標期 12 月 19 日 09:00 至 2027 年 1 月 9 日 12:00；1 月 4 日 09:00 起收標，交粵華中學電腦部；1 月 12 日 14:30 開標。",
-   "id": "n02192e77cde"
+   "id": "n02192e77cde",
+   "imgs": [
+    "files/n02192e77cde.jpg"
+   ],
+   "src": "https://www.yuetwah.edu.mo/86/pdf/26-27/26-27%E6%BE%B3%E9%96%80%E7%B2%B5%E8%8F%AF%E4%B8%AD%E5%AD%B8_2026-2027%E4%BA%BA%E5%B7%A5%E6%99%BA%E8%83%BD%E5%AF%A6%E9%A9%97%E6%95%99%E5%AE%A4%E5%8F%8A%E6%A0%A1%E8%88%8D%E8%88%88%E5%BB%BA%E8%88%87%E4%BF%AE%E8%91%BA%E5%8F%8A%E8%A8%AD%E5%82%99%E8%B3%BC%E7%BD%AE-%E8%B3%87%E8%A8%8A%E8%A8%AD%E5%82%99_Final.pdf",
+   "file": "files/n02192e77cde.jpg"
   },
   {
    "school": "021",
@@ -1347,7 +1361,12 @@ window.BOARD={
    "title": "ESP32 物聯網套件",
    "url": "https://www.yuetwah.edu.mo/86/pdf/26-27/26-27%E6%BE%B3%E9%96%80%E7%B2%B5%E8%8F%AF%E4%B8%AD%E5%AD%B8_2026-2027%E4%BA%BA%E5%B7%A5%E6%99%BA%E8%83%BD%E5%AF%A6%E9%A9%97%E6%95%99%E5%AE%A4%E5%8F%8A%E6%A0%A1%E8%88%8D%E8%88%88%E5%BB%BA%E8%88%87%E4%BF%AE%E8%91%BA%E5%8F%8A%E8%A8%AD%E5%82%99%E8%B3%BC%E7%BD%AE-%E8%B3%87%E8%A8%8A%E8%A8%AD%E5%82%99_Final.pdf",
    "note": "公開招標子項目三（共 6 項，可單獨投標或兼投兼中）：ESP32 物聯網套件 280 套。招標期 12 月 19 日 09:00 至 2027 年 1 月 9 日 12:00；1 月 4 日 09:00 起收標，交粵華中學電腦部；1 月 12 日 14:30 開標。",
-   "id": "n0213cc2904b"
+   "id": "n0213cc2904b",
+   "imgs": [
+    "files/n0213cc2904b.jpg"
+   ],
+   "src": "https://www.yuetwah.edu.mo/86/pdf/26-27/26-27%E6%BE%B3%E9%96%80%E7%B2%B5%E8%8F%AF%E4%B8%AD%E5%AD%B8_2026-2027%E4%BA%BA%E5%B7%A5%E6%99%BA%E8%83%BD%E5%AF%A6%E9%A9%97%E6%95%99%E5%AE%A4%E5%8F%8A%E6%A0%A1%E8%88%8D%E8%88%88%E5%BB%BA%E8%88%87%E4%BF%AE%E8%91%BA%E5%8F%8A%E8%A8%AD%E5%82%99%E8%B3%BC%E7%BD%AE-%E8%B3%87%E8%A8%8A%E8%A8%AD%E5%82%99_Final.pdf",
+   "file": "files/n0213cc2904b.jpg"
   },
   {
    "school": "021",
@@ -1358,7 +1377,12 @@ window.BOARD={
    "title": "行空板人工智能套件",
    "url": "https://www.yuetwah.edu.mo/86/pdf/26-27/26-27%E6%BE%B3%E9%96%80%E7%B2%B5%E8%8F%AF%E4%B8%AD%E5%AD%B8_2026-2027%E4%BA%BA%E5%B7%A5%E6%99%BA%E8%83%BD%E5%AF%A6%E9%A9%97%E6%95%99%E5%AE%A4%E5%8F%8A%E6%A0%A1%E8%88%8D%E8%88%88%E5%BB%BA%E8%88%87%E4%BF%AE%E8%91%BA%E5%8F%8A%E8%A8%AD%E5%82%99%E8%B3%BC%E7%BD%AE-%E8%B3%87%E8%A8%8A%E8%A8%AD%E5%82%99_Final.pdf",
    "note": "公開招標子項目四（共 6 項，可單獨投標或兼投兼中）：行空板人工智能套件（DFRobot UNIHIKER M10）5 套。招標期 12 月 19 日 09:00 至 2027 年 1 月 9 日 12:00；1 月 4 日 09:00 起收標，交粵華中學電腦部；1 月 12 日 14:30 開標。",
-   "id": "n021dfaf8e4a"
+   "id": "n021dfaf8e4a",
+   "imgs": [
+    "files/n021dfaf8e4a.jpg"
+   ],
+   "src": "https://www.yuetwah.edu.mo/86/pdf/26-27/26-27%E6%BE%B3%E9%96%80%E7%B2%B5%E8%8F%AF%E4%B8%AD%E5%AD%B8_2026-2027%E4%BA%BA%E5%B7%A5%E6%99%BA%E8%83%BD%E5%AF%A6%E9%A9%97%E6%95%99%E5%AE%A4%E5%8F%8A%E6%A0%A1%E8%88%8D%E8%88%88%E5%BB%BA%E8%88%87%E4%BF%AE%E8%91%BA%E5%8F%8A%E8%A8%AD%E5%82%99%E8%B3%BC%E7%BD%AE-%E8%B3%87%E8%A8%8A%E8%A8%AD%E5%82%99_Final.pdf",
+   "file": "files/n021dfaf8e4a.jpg"
   },
   {
    "school": "021",
@@ -1369,7 +1393,12 @@ window.BOARD={
    "title": "掃瞄器",
    "url": "https://www.yuetwah.edu.mo/86/pdf/26-27/26-27%E6%BE%B3%E9%96%80%E7%B2%B5%E8%8F%AF%E4%B8%AD%E5%AD%B8_2026-2027%E4%BA%BA%E5%B7%A5%E6%99%BA%E8%83%BD%E5%AF%A6%E9%A9%97%E6%95%99%E5%AE%A4%E5%8F%8A%E6%A0%A1%E8%88%8D%E8%88%88%E5%BB%BA%E8%88%87%E4%BF%AE%E8%91%BA%E5%8F%8A%E8%A8%AD%E5%82%99%E8%B3%BC%E7%BD%AE-%E8%B3%87%E8%A8%8A%E8%A8%AD%E5%82%99_Final.pdf",
    "note": "公開招標子項目五（共 6 項，可單獨投標或兼投兼中）：饋紙式掃瞄器 1 台（參考型號 RICOH fi-8800U）。招標期 12 月 19 日 09:00 至 2027 年 1 月 9 日 12:00；1 月 4 日 09:00 起收標，交粵華中學電腦部；1 月 12 日 14:30 開標。",
-   "id": "n02172758cd8"
+   "id": "n02172758cd8",
+   "imgs": [
+    "files/n02172758cd8.jpg"
+   ],
+   "src": "https://www.yuetwah.edu.mo/86/pdf/26-27/26-27%E6%BE%B3%E9%96%80%E7%B2%B5%E8%8F%AF%E4%B8%AD%E5%AD%B8_2026-2027%E4%BA%BA%E5%B7%A5%E6%99%BA%E8%83%BD%E5%AF%A6%E9%A9%97%E6%95%99%E5%AE%A4%E5%8F%8A%E6%A0%A1%E8%88%8D%E8%88%88%E5%BB%BA%E8%88%87%E4%BF%AE%E8%91%BA%E5%8F%8A%E8%A8%AD%E5%82%99%E8%B3%BC%E7%BD%AE-%E8%B3%87%E8%A8%8A%E8%A8%AD%E5%82%99_Final.pdf",
+   "file": "files/n02172758cd8.jpg"
   },
   {
    "school": "021",
@@ -1380,7 +1409,12 @@ window.BOARD={
    "title": "學生電腦",
    "url": "https://www.yuetwah.edu.mo/86/pdf/26-27/26-27%E6%BE%B3%E9%96%80%E7%B2%B5%E8%8F%AF%E4%B8%AD%E5%AD%B8_2026-2027%E4%BA%BA%E5%B7%A5%E6%99%BA%E8%83%BD%E5%AF%A6%E9%A9%97%E6%95%99%E5%AE%A4%E5%8F%8A%E6%A0%A1%E8%88%8D%E8%88%88%E5%BB%BA%E8%88%87%E4%BF%AE%E8%91%BA%E5%8F%8A%E8%A8%AD%E5%82%99%E8%B3%BC%E7%BD%AE-%E8%B3%87%E8%A8%8A%E8%A8%AD%E5%82%99_Final.pdf",
    "note": "公開招標子項目六（共 6 項，可單獨投標或兼投兼中）：學生手提電腦 72 台（6.1、6.2 各 36 台）、辦公室軟件及還原軟件各 72 套；須提供原廠港澳行貨證明。招標期 12 月 19 日 09:00 至 2027 年 1 月 9 日 12:00；1 月 4 日 09:00 起收標，交粵華中學電腦部；1 月 12 日 14:30 開標。",
-   "id": "n0216f5a9158"
+   "id": "n0216f5a9158",
+   "imgs": [
+    "files/n0216f5a9158.jpg"
+   ],
+   "src": "https://www.yuetwah.edu.mo/86/pdf/26-27/26-27%E6%BE%B3%E9%96%80%E7%B2%B5%E8%8F%AF%E4%B8%AD%E5%AD%B8_2026-2027%E4%BA%BA%E5%B7%A5%E6%99%BA%E8%83%BD%E5%AF%A6%E9%A9%97%E6%95%99%E5%AE%A4%E5%8F%8A%E6%A0%A1%E8%88%8D%E8%88%88%E5%BB%BA%E8%88%87%E4%BF%AE%E8%91%BA%E5%8F%8A%E8%A8%AD%E5%82%99%E8%B3%BC%E7%BD%AE-%E8%B3%87%E8%A8%8A%E8%A8%AD%E5%82%99_Final.pdf",
+   "file": "files/n0216f5a9158.jpg"
   },
   {
    "school": "048",
@@ -1391,8 +1425,12 @@ window.BOARD={
    "title": "校舍興建與修葺及設備購置－資訊設備（中學部）",
    "url": "https://www.emm.edu.mo/artileDetailPage/article/mxttyd0p.html",
    "note": "編號 SC26-1191034；公開招標文件取得期 2026-12-19 至 2027-01-07；交標期限 2027-01-08 17:00，地點為澳坊中學（中學部）地下傳達室；開標 2027-01-11 11:00 於地下會議室；期內未見結果。",
-   "file": "https://www.emm.edu.mo/bidding/8C38FC55-00AA-866E-A7BE-4F064B863B45.pdf",
-   "id": "n048da118fd1"
+   "file": "files/n048da118fd1.jpg",
+   "id": "n048da118fd1",
+   "imgs": [
+    "files/n048da118fd1.jpg"
+   ],
+   "src": "https://www.emm.edu.mo/bidding/8C38FC55-00AA-866E-A7BE-4F064B863B45.pdf"
   },
   {
    "school": "002",
@@ -1403,8 +1441,12 @@ window.BOARD={
    "title": "人工智能實驗教室設備（高士德校部）",
    "url": "https://www.puiching.edu.mo/site/2026-2027%e6%be%b3%e9%96%80%e5%9f%b9%e6%ad%a3%e4%b8%ad%e5%ad%b8%e6%8e%a1%e8%b3%bc%e8%a8%ad%e5%82%99%e5%8f%8a%e6%9c%8d%e5%8b%99%e6%8b%9b%e6%a8%992612/",
    "note": "招標編號 2612 的第 1 項（共 4 項）。可部分競投，每個子項目標書放於獨立信封，交至高士德大馬路 7 號培正中學總務處。開標：2027-01-08 15:00。",
-   "file": "https://www.puiching.edu.mo/site/wp-content/uploads/2026/12/1-2026%E5%B9%B4%E5%BA%A6%E5%9F%B9%E6%AD%A3%E4%B8%AD%E5%AD%B8%E6%B7%BB%E7%BD%AE%E4%BA%BA%E5%B7%A5%E6%99%BA%E8%83%BD%E6%95%99%E8%82%B2%E8%A8%AD%E5%82%99%E6%A8%99%E6%9B%B82612_V1219.pdf",
-   "id": "n002217966bb"
+   "file": "files/n002217966bb.jpg",
+   "id": "n002217966bb",
+   "imgs": [
+    "files/n002217966bb.jpg"
+   ],
+   "src": "https://www.puiching.edu.mo/site/wp-content/uploads/2026/12/1-2026%E5%B9%B4%E5%BA%A6%E5%9F%B9%E6%AD%A3%E4%B8%AD%E5%AD%B8%E6%B7%BB%E7%BD%AE%E4%BA%BA%E5%B7%A5%E6%99%BA%E8%83%BD%E6%95%99%E8%82%B2%E8%A8%AD%E5%82%99%E6%A8%99%E6%9B%B82612_V1219.pdf"
   },
   {
    "school": "002",
@@ -1415,8 +1457,12 @@ window.BOARD={
    "title": "參訪、學習交流及校本培訓行程",
    "url": "https://www.puiching.edu.mo/site/2026-2027%e6%be%b3%e9%96%80%e5%9f%b9%e6%ad%a3%e4%b8%ad%e5%ad%b8%e6%8e%a1%e8%b3%bc%e8%a8%ad%e5%82%99%e5%8f%8a%e6%9c%8d%e5%8b%99%e6%8b%9b%e6%a8%992612/",
    "note": "招標編號 2612 的第 2 項（共 4 項）。可部分競投，每個子項目標書放於獨立信封，交至高士德大馬路 7 號培正中學總務處。開標：2027-01-08 15:00。",
-   "file": "https://www.puiching.edu.mo/site/wp-content/uploads/2026/12/2-2026-2027%E7%8D%B2%E8%B3%87%E5%8A%A9%E4%B9%8B%E5%8F%83%E8%A8%AA%E6%88%96%E5%AD%B8%E7%BF%92%E4%BA%A4%E6%B5%81%E3%80%81%E6%A0%A1%E6%9C%AC%E5%9F%B9%E8%A8%93_%E5%A0%B1%E5%83%B9%E6%96%87%E4%BB%B6.pdf",
-   "id": "n0020fca724f"
+   "file": "files/n0020fca724f.jpg",
+   "id": "n0020fca724f",
+   "imgs": [
+    "files/n0020fca724f.jpg"
+   ],
+   "src": "https://www.puiching.edu.mo/site/wp-content/uploads/2026/12/2-2026-2027%E7%8D%B2%E8%B3%87%E5%8A%A9%E4%B9%8B%E5%8F%83%E8%A8%AA%E6%88%96%E5%AD%B8%E7%BF%92%E4%BA%A4%E6%B5%81%E3%80%81%E6%A0%A1%E6%9C%AC%E5%9F%B9%E8%A8%93_%E5%A0%B1%E5%83%B9%E6%96%87%E4%BB%B6.pdf"
   },
   {
    "school": "002",
@@ -1427,8 +1473,12 @@ window.BOARD={
    "title": "初三畢業旅行（路環校部）",
    "url": "https://www.puiching.edu.mo/site/2026-2027%e6%be%b3%e9%96%80%e5%9f%b9%e6%ad%a3%e4%b8%ad%e5%ad%b8%e6%8e%a1%e8%b3%bc%e8%a8%ad%e5%82%99%e5%8f%8a%e6%9c%8d%e5%8b%99%e6%8b%9b%e6%a8%992612/",
    "note": "招標編號 2612 的第 3 項（共 4 項）。可部分競投，每個子項目標書放於獨立信封，交至高士德大馬路 7 號培正中學總務處。開標：2027-01-08 15:00。",
-   "file": "https://www.puiching.edu.mo/site/wp-content/uploads/2026/12/3-2026-2027-%E5%88%9D%E4%B8%89%E7%B4%9A%E7%95%A2%E6%A5%AD%E6%97%85%E8%A1%8C%E6%A8%99%E6%9B%B8%E8%B7%AF%E7%92%B0%E6%A0%A1%E9%83%A8.pdf",
-   "id": "n002150a9f1b"
+   "file": "files/n002150a9f1b.jpg",
+   "id": "n002150a9f1b",
+   "imgs": [
+    "files/n002150a9f1b.jpg"
+   ],
+   "src": "https://www.puiching.edu.mo/site/wp-content/uploads/2026/12/3-2026-2027-%E5%88%9D%E4%B8%89%E7%B4%9A%E7%95%A2%E6%A5%AD%E6%97%85%E8%A1%8C%E6%A8%99%E6%9B%B8%E8%B7%AF%E7%92%B0%E6%A0%A1%E9%83%A8.pdf"
   },
   {
    "school": "002",
@@ -1439,8 +1489,12 @@ window.BOARD={
    "title": "添置禮堂設備（路環校部）",
    "url": "https://www.puiching.edu.mo/site/2026-2027%e6%be%b3%e9%96%80%e5%9f%b9%e6%ad%a3%e4%b8%ad%e5%ad%b8%e6%8e%a1%e8%b3%bc%e8%a8%ad%e5%82%99%e5%8f%8a%e6%9c%8d%e5%8b%99%e6%8b%9b%e6%a8%992612/",
    "note": "招標編號 2612 的第 4 項（共 4 項）。可部分競投，每個子項目標書放於獨立信封，交至高士德大馬路 7 號培正中學總務處。開標：2027-01-08 15:00。",
-   "file": "https://www.puiching.edu.mo/site/wp-content/uploads/2026/12/4-2026-2027%E5%AD%B8%E5%B9%B4%E6%B7%BB%E7%BD%AE%E7%A6%AE%E5%A0%82%E8%A8%AD%E5%82%99%E8%B7%AF%E7%92%B0%E6%A0%A1%E9%83%A8.pdf",
-   "id": "n002b6327ac6"
+   "file": "files/n002b6327ac6.jpg",
+   "id": "n002b6327ac6",
+   "imgs": [
+    "files/n002b6327ac6.jpg"
+   ],
+   "src": "https://www.puiching.edu.mo/site/wp-content/uploads/2026/12/4-2026-2027%E5%AD%B8%E5%B9%B4%E6%B7%BB%E7%BD%AE%E7%A6%AE%E5%A0%82%E8%A8%AD%E5%82%99%E8%B7%AF%E7%92%B0%E6%A0%A1%E9%83%A8.pdf"
   },
   {
    "school": "046",
@@ -1451,8 +1505,12 @@ window.BOARD={
    "title": "閱讀推廣紙本圖書購置",
    "url": "https://www.chongtak.edu.mo/list-64/531",
    "note": "CTLIB26-27-01；詢價期為 12 月 19 至 30 日 17:00。詳見附件第 11 頁第 13 點，須公司蓋章及授權代表簽名，可密封交校或以電郵報價。",
-   "file": "https://www.chongtak.edu.mo/uploads/ueditor/file/20261218/1797581527844610.pdf",
-   "id": "n0467e13ddfd"
+   "file": "files/n0467e13ddfd.jpg",
+   "id": "n0467e13ddfd",
+   "imgs": [
+    "files/n0467e13ddfd.jpg"
+   ],
+   "src": "https://www.chongtak.edu.mo/uploads/ueditor/file/20261218/1797581527844610.pdf"
   },
   {
    "school": "088",
@@ -1464,8 +1522,12 @@ window.BOARD={
    "title": "分校舍更改工程（190 校部）",
    "url": "http://www.santateresa.k12.edu.mo/stinfo.html",
    "note": "ST1902627A01。分校校舍興建與修葺及設備購置，含天面改建運動場、課室、無障礙升降機、機電及消防工程等，可部分競投。12 月 18 至 27 日在校網領標，12 月 28 日上午 10 時現場說明，2027 年 1 月 8 日下午 5 時前交至青洲大馬路 568 號，2027 年 1 月 18 日中午 12 時開標；施工期 2027 年 2 月 16 日至 8 月 18 日。附件為 ZIP，時間表見標書第 2 頁。",
-   "file": "http://www.santateresa.k12.edu.mo/doc/190/2627/ST1902627A01.zip",
-   "id": "n088eb1f8376"
+   "file": "files/n088eb1f8376.jpg",
+   "id": "n088eb1f8376",
+   "imgs": [
+    "files/n088eb1f8376.jpg"
+   ],
+   "src": "http://www.santateresa.k12.edu.mo/doc/190/2627/ST1902627A01.zip"
   },
   {
    "school": "096",
@@ -1475,7 +1537,12 @@ window.BOARD={
    "title": "2026-2027 幼稚園 參訪或學習交流活動",
    "url": "https://drive.google.com/drive/folders/1Wg9WMcFWwcthZEckaBviwLKx-xka1Oxo?usp=sharing",
    "note": "標書存於校方 Google Drive 資料夾，未能讀取，截標時間待核。",
-   "id": "n09616c3b3ed"
+   "id": "n09616c3b3ed",
+   "imgs": [
+    "files/n09616c3b3ed.jpg"
+   ],
+   "src": "",
+   "file": "files/n09616c3b3ed.jpg"
   },
   {
    "school": "063",
@@ -1487,7 +1554,12 @@ window.BOARD={
    "title": "閱讀推廣購書計劃（小學部）",
    "url": "http://www.keangpeng.edu.mo/images/doc/primary/2026_2027/2026-2027%E5%AD%B8%E5%B9%B4%E9%8F%A1%E5%B9%B3%E5%AD%B8%E6%A0%A1%E5%B0%8F%E5%AD%B8%E9%83%A8_%E9%96%B1%E8%AE%80%E6%8E%A8%E5%BB%A3%E8%B3%BC%E6%9B%B8%E8%A8%88%E5%8A%83_%E6%9B%B8%E9%9D%A2%E8%A9%A2%E5%83%B9%E6%96%87%E4%BB%B6.pdf",
    "note": "2026/2027 學年小學部；可選擇競投全部或部分項目；截止 2027-01-10（未列時間）；可親交小學部（澳門俾利喇街 126-128A 號）或電郵至 keangpeng2013@gmail.com；未見判給結果。",
-   "id": "n0638833a9c4"
+   "id": "n0638833a9c4",
+   "imgs": [
+    "files/n0638833a9c4.jpg"
+   ],
+   "src": "http://www.keangpeng.edu.mo/images/doc/primary/2026_2027/2026-2027%E5%AD%B8%E5%B9%B4%E9%8F%A1%E5%B9%B3%E5%AD%B8%E6%A0%A1%E5%B0%8F%E5%AD%B8%E9%83%A8_%E9%96%B1%E8%AE%80%E6%8E%A8%E5%BB%A3%E8%B3%BC%E6%9B%B8%E8%A8%88%E5%8A%83_%E6%9B%B8%E9%9D%A2%E8%A9%A2%E5%83%B9%E6%96%87%E4%BB%B6.pdf",
+   "file": "files/n0638833a9c4.jpg"
   },
   {
    "school": "064",
@@ -1498,7 +1570,12 @@ window.BOARD={
    "title": "閱讀推廣－紙本圖書（中學部）",
    "url": "https://www.sunwah.edu.mo/26-27%E5%AD%B8%E5%B9%B4%20%E6%8B%9B%E6%A8%99%E6%96%87%E4%BB%B6/%E9%96%B1%E8%AE%80%E6%8E%A8%E5%BB%A3.pdf",
    "note": "招標編號 SW2627-016；SC26-1191316／M26-0005919119 紙本圖書。公開招標，可選擇競投全部或部分項目；詢價期 2026-12-17 08:30 至 2027-01-11 16:00；交回祐漢新邨第八街 37A-39 號新華學校（中學部）；聯絡林穎琪小姐 28233996。",
-   "id": "n064d47de45c"
+   "id": "n064d47de45c",
+   "imgs": [
+    "files/n064d47de45c.jpg"
+   ],
+   "src": "https://www.sunwah.edu.mo/26-27%E5%AD%B8%E5%B9%B4%20%E6%8B%9B%E6%A8%99%E6%96%87%E4%BB%B6/%E9%96%B1%E8%AE%80%E6%8E%A8%E5%BB%A3.pdf",
+   "file": "files/n064d47de45c.jpg"
   },
   {
    "school": "087",
@@ -1510,8 +1587,12 @@ window.BOARD={
    "title": "中學江西文化及生活體驗六天團",
    "url": "https://www.esp.edu.mo/Pages/%E6%8B%9B%E6%A8%99%E5%85%AC%E5%91%8A.aspx",
    "note": "M26-0005920997；2027 年 3 月 29 日至 4 月 3 日，師生 42 人（2 位老師、40 位學生）。與杭州團及智慧體育設備同一公告（SP-2026/27004）；交至黑沙環斜路 12–14 號會計部，2027 年 1 月 7 日上午 10 時截止、中午 12 時開標。",
-   "file": "https://www.esp.edu.mo/Documents/2026-2027%e6%8b%9b%e6%a8%99%e5%85%ac%e5%91%8a/%e5%8f%83%e8%a8%aa%e6%88%96%e5%ad%b8%e7%bf%92%e4%ba%a4%e6%b5%81%e6%b4%bb%e5%8b%95%e5%8f%8a%e6%95%b8%e6%99%ba%e9%ab%94%e8%82%b2%e8%a8%ad%e5%82%99%e5%85%ac%e9%96%8b%e6%8b%9b%e6%a8%99%e5%bb%a3%e5%91%8a.pdf",
-   "id": "n0879ff2a74a"
+   "file": "files/n0879ff2a74a.jpg",
+   "id": "n0879ff2a74a",
+   "imgs": [
+    "files/n0879ff2a74a.jpg"
+   ],
+   "src": "https://www.esp.edu.mo/Documents/2026-2027%e6%8b%9b%e6%a8%99%e5%85%ac%e5%91%8a/%e5%8f%83%e8%a8%aa%e6%88%96%e5%ad%b8%e7%bf%92%e4%ba%a4%e6%b5%81%e6%b4%bb%e5%8b%95%e5%8f%8a%e6%95%b8%e6%99%ba%e9%ab%94%e8%82%b2%e8%a8%ad%e5%82%99%e5%85%ac%e9%96%8b%e6%8b%9b%e6%a8%99%e5%bb%a3%e5%91%8a.pdf"
   },
   {
    "school": "087",
@@ -1523,8 +1604,12 @@ window.BOARD={
    "title": "中學杭州 AI 科普生態及高校參訪六天團",
    "url": "https://www.esp.edu.mo/Pages/%E6%8B%9B%E6%A8%99%E5%85%AC%E5%91%8A.aspx",
    "note": "M26-0005924454；2027 年 3 月 29 日至 4 月 3 日，師生 42 人（2 位老師、40 位學生），行程規格見 SP-2026/27004。與江西團及智慧體育設備同一公告；交至黑沙環斜路 12–14 號會計部，2027 年 1 月 7 日上午 10 時截止、中午 12 時開標。",
-   "file": "https://www.esp.edu.mo/Documents/2026-2027%e6%8b%9b%e6%a8%99%e5%85%ac%e5%91%8a/%e5%8f%83%e8%a8%aa%e6%88%96%e5%ad%b8%e7%bf%92%e4%ba%a4%e6%b5%81%e6%b4%bb%e5%8b%95%e5%8f%8a%e6%95%b8%e6%99%ba%e9%ab%94%e8%82%b2%e8%a8%ad%e5%82%99%e5%85%ac%e9%96%8b%e6%8b%9b%e6%a8%99%e5%bb%a3%e5%91%8a.pdf",
-   "id": "n087bdf249fb"
+   "file": "files/n087bdf249fb.jpg",
+   "id": "n087bdf249fb",
+   "imgs": [
+    "files/n087bdf249fb.jpg"
+   ],
+   "src": "https://www.esp.edu.mo/Documents/2026-2027%e6%8b%9b%e6%a8%99%e5%85%ac%e5%91%8a/%e5%8f%83%e8%a8%aa%e6%88%96%e5%ad%b8%e7%bf%92%e4%ba%a4%e6%b5%81%e6%b4%bb%e5%8b%95%e5%8f%8a%e6%95%b8%e6%99%ba%e9%ab%94%e8%82%b2%e8%a8%ad%e5%82%99%e5%85%ac%e9%96%8b%e6%8b%9b%e6%a8%99%e5%bb%a3%e5%91%8a.pdf"
   },
   {
    "school": "087",
@@ -1536,8 +1621,12 @@ window.BOARD={
    "title": "智慧體育設備（重新招標）",
    "url": "https://www.esp.edu.mo/Pages/%E6%8B%9B%E6%A8%99%E5%85%AC%E5%91%8A.aspx",
    "note": "M26-0005934903。12 月 4 日截止的上一輪已流標，本輪重新招標；與江西團、杭州團同一公告，交至黑沙環斜路 12–14 號會計部，2027 年 1 月 7 日上午 10 時截止、中午 12 時開標。",
-   "file": "https://www.esp.edu.mo/Documents/2026-2027%e6%8b%9b%e6%a8%99%e5%85%ac%e5%91%8a/%e5%8f%83%e8%a8%aa%e6%88%96%e5%ad%b8%e7%bf%92%e4%ba%a4%e6%b5%81%e6%b4%bb%e5%8b%95%e5%8f%8a%e6%95%b8%e6%99%ba%e9%ab%94%e8%82%b2%e8%a8%ad%e5%82%99%e5%85%ac%e9%96%8b%e6%8b%9b%e6%a8%99%e5%bb%a3%e5%91%8a.pdf",
-   "id": "n0878c895f7f"
+   "file": "files/n0878c895f7f.jpg",
+   "id": "n0878c895f7f",
+   "imgs": [
+    "files/n0878c895f7f.jpg"
+   ],
+   "src": "https://www.esp.edu.mo/Documents/2026-2027%e6%8b%9b%e6%a8%99%e5%85%ac%e5%91%8a/%e5%8f%83%e8%a8%aa%e6%88%96%e5%ad%b8%e7%bf%92%e4%ba%a4%e6%b5%81%e6%b4%bb%e5%8b%95%e5%8f%8a%e6%95%b8%e6%99%ba%e9%ab%94%e8%82%b2%e8%a8%ad%e5%82%99%e5%85%ac%e9%96%8b%e6%8b%9b%e6%a8%99%e5%bb%a3%e5%91%8a.pdf"
   },
   {
    "school": "008",
@@ -1548,8 +1637,12 @@ window.BOARD={
    "title": "學生德育發展—校外研學活動（153 校部）",
    "url": "https://www.tongnam.edu.mo/tender",
    "note": "編號 SC26-1191973；附件一列 5 項活動（中學部及小學部家國情懷、學生會研學、高小德育、小學研學參觀等，含科學館、海事博物館及世遺景點），須整體承攬全部項目報價，電郵至 lailaihong@tongnam.edu.mo；開標 2026-12-30 10:00，甄選 2027-01-04 09:00；查詢 28573510 賴主任。",
-   "file": "https://www.tongnam.edu.mo/uploads/ueditor/file/20261216/1797411538216705.pdf",
-   "id": "n008d7cb1f20"
+   "file": "files/n008d7cb1f20.jpg",
+   "id": "n008d7cb1f20",
+   "imgs": [
+    "files/n008d7cb1f20.jpg"
+   ],
+   "src": "https://www.tongnam.edu.mo/uploads/ueditor/file/20261216/1797411538216705.pdf"
   },
   {
    "school": "008",
@@ -1560,8 +1653,12 @@ window.BOARD={
    "title": "人工智能實驗教室購置（060 校部）",
    "url": "https://www.tongnam.edu.mo/tender",
    "note": "報價項目 A「AI 人工智能實驗室課程開展購置」（M26-0005946017，見附件 A），須就項目內全部子項目完整報價，電郵至 lailaihong@tongnam.edu.mo；開標 2026-12-30 10:00，甄選 2027-01-04 09:00；查詢 28573510 賴主任。",
-   "file": "https://www.tongnam.edu.mo/uploads/ueditor/file/20261216/1797411437851203.pdf",
-   "id": "n008bca21733"
+   "file": "files/n008bca21733.jpg",
+   "id": "n008bca21733",
+   "imgs": [
+    "files/n008bca21733.jpg"
+   ],
+   "src": "https://www.tongnam.edu.mo/uploads/ueditor/file/20261216/1797411437851203.pdf"
   },
   {
    "school": "008",
@@ -1572,8 +1669,12 @@ window.BOARD={
    "title": "活力校園—體育設施（060 校部）",
    "url": "https://www.tongnam.edu.mo/tender",
    "note": "報價項目 A（附件 A，體育設施）；可選擇競投 A 項或 B 項，但須對所選項內全部項目報價；電郵至 callyleelee@gmail.com；開標 2026-12-30 10:00，甄選 2027-01-04 09:00；查詢 28573510 李主任。",
-   "file": "https://www.tongnam.edu.mo/uploads/ueditor/file/20261216/1797411234815239.pdf",
-   "id": "n008a726fafe"
+   "file": "files/n008a726fafe.jpg",
+   "id": "n008a726fafe",
+   "imgs": [
+    "files/n008a726fafe.jpg"
+   ],
+   "src": "https://www.tongnam.edu.mo/uploads/ueditor/file/20261216/1797411234815239.pdf"
   },
   {
    "school": "008",
@@ -1584,8 +1685,12 @@ window.BOARD={
    "title": "活力校園—智慧體育設備（060 校部）",
    "url": "https://www.tongnam.edu.mo/tender",
    "note": "報價項目 B（附件 B，智慧體育設備）；可選擇競投 A 項或 B 項，但須對所選項內全部項目報價；電郵至 callyleelee@gmail.com；開標 2026-12-30 10:00，甄選 2027-01-04 09:00；查詢 28573510 李主任。",
-   "file": "https://www.tongnam.edu.mo/uploads/ueditor/file/20261216/1797411234815239.pdf",
-   "id": "n00876974e71"
+   "file": "files/n00876974e71.jpg",
+   "id": "n00876974e71",
+   "imgs": [
+    "files/n00876974e71.jpg"
+   ],
+   "src": "https://www.tongnam.edu.mo/uploads/ueditor/file/20261216/1797411234815239.pdf"
   },
   {
    "school": "195",
@@ -1596,7 +1701,12 @@ window.BOARD={
    "title": "人工智能實驗室設備",
    "url": "https://www.pcp.gov.mo/#/infoDetail?id=c45a8e8d-6d86-46f5-b6c6-08672bf43cc2&publishNumber=626%2FEOSPV%2F20267750&cgType=4&parentPath=noticeInfo",
    "note": "公共採購平台程序類型：諮詢（財貨），基礎文件的公開；編號 626/EOSPV/20267750；採購實體教育及青年發展局，聯絡石排灣公立學校陳小姐及吳小姐（+853-85998599）。投標書須於截止前交至澳門約翰四世大馬路7-9號一定好商業中心一樓教青局；開標 2027-01-06 17:00（教青局總部會議室）；判給準則為整體最有利投標書。",
-   "id": "n195358a4fbc"
+   "id": "n195358a4fbc",
+   "imgs": [
+    "files/n195358a4fbc.jpg"
+   ],
+   "src": "",
+   "file": "files/n195358a4fbc.jpg"
   },
   {
    "school": "002",
@@ -1607,8 +1717,12 @@ window.BOARD={
    "title": "購置閱覽室圖書（路環校部）",
    "url": "https://coloane.puiching.edu.mo/2026-2027-%e8%b7%af%e7%92%b0%e6%a0%a1%e9%83%a8%e8%b3%bc%e7%bd%ae%e9%96%b1%e8%a6%bd%e5%ae%a4%e5%9c%96%e6%9b%b8%e6%9b%b8%e9%9d%a2%e8%a9%a2%e5%83%b9/",
    "note": "收到書面詢價邀請者方可報價；填妥附件一（紙本圖書）後於限期內電郵至 coloane@puiching.edu.mo 及 chieong@puiching.edu.mo。須同時提供所有項目，以澳門幣報價；查詢：楊芷萱老師 28211188-501。",
-   "file": "https://coloane.puiching.edu.mo/wp-content/uploads/2026/12/書面詢價方案及報價須知.pdf",
-   "id": "n002afed20c8"
+   "file": "files/n002afed20c8.jpg",
+   "id": "n002afed20c8",
+   "imgs": [
+    "files/n002afed20c8.jpg"
+   ],
+   "src": "https://coloane.puiching.edu.mo/wp-content/uploads/2026/12/書面詢價方案及報價須知.pdf"
   },
   {
    "school": "068",
@@ -1619,8 +1733,12 @@ window.BOARD={
    "title": "閱讀推廣圖書購置",
    "url": "https://www.kljc.edu.mo/wp-content/uploads/2026/12/SC26-1189540-%E6%BE%B3%E9%96%80%E5%B7%A5%E8%81%AF%E8%81%B7%E6%A5%AD%E6%8A%80%E8%A1%93%E4%B8%AD%E5%AD%B8%E6%9B%B8%E9%9D%A2%E8%A9%A2%E5%83%B9%E6%96%87%E4%BB%B6.pdf",
    "note": "SC26-1189540；公告落款 2026 年 12 月 14 日，12 月 15 日 09:00 起至 2027 年 1 月 11 日 16:30 接受報價，須競投全部項目；報價交至台山李寶椿街校舍。",
-   "file": "https://www.kljc.edu.mo/wp-content/uploads/2026/12/SC26-1189540-%E6%BE%B3%E9%96%80%E5%B7%A5%E8%81%AF%E8%81%B7%E6%A5%AD%E6%8A%80%E8%A1%93%E4%B8%AD%E5%AD%B8%E6%9B%B8%E9%9D%A2%E8%A9%A2%E5%83%B9%E6%9B%B8%E5%96%AE-1.pdf",
-   "id": "n06811081ac1"
+   "file": "files/n06811081ac1.jpg",
+   "id": "n06811081ac1",
+   "imgs": [
+    "files/n06811081ac1.jpg"
+   ],
+   "src": "https://www.kljc.edu.mo/wp-content/uploads/2026/12/SC26-1189540-%E6%BE%B3%E9%96%80%E5%B7%A5%E8%81%AF%E8%81%B7%E6%A5%AD%E6%8A%80%E8%A1%93%E4%B8%AD%E5%AD%B8%E6%9B%B8%E9%9D%A2%E8%A9%A2%E5%83%B9%E6%9B%B8%E5%96%AE-1.pdf"
   },
   {
    "school": "092",
@@ -1631,8 +1749,12 @@ window.BOARD={
    "title": "閱讀推廣紙本圖書購置",
    "url": "https://www.santarosasc.edu.mo/news/view/2642",
    "note": "須就全部書目報價；招標期 2026-12-14 09:00 至 2027-01-06 16:00，須親臨忠誠樓接待室交標（週一至五 09:00–12:00、14:00–16:00，週六 09:00–12:00）；12 月 20 日至 1 月 1 日為學校假期。另附圖書購置清單 PDF/Excel。",
-   "file": "https://www.santarosasc.edu.mo/uploads/ueditor/image/20261211/1796952819519860.png",
-   "id": "n092aa9d9e68"
+   "file": "files/n092aa9d9e68.jpg",
+   "id": "n092aa9d9e68",
+   "imgs": [
+    "files/n092aa9d9e68.jpg"
+   ],
+   "src": "https://www.santarosasc.edu.mo/uploads/ueditor/image/20261211/1796952819519860.png"
   },
   {
    "school": "092",
@@ -1643,7 +1765,12 @@ window.BOARD={
    "title": "參訪或學習交流活動行程服務",
    "url": "https://www.santarosasc.edu.mo/uploads/ueditor/file/20261211/1796977283479590.pdf",
    "note": "招標期 2026-12-14 至 2027-01-21 16:00，須親臨忠誠樓接待室交標（週一至五 09:00–12:00、14:00–16:00）；開標 2027-01-26 11:40 於千禧堂。同一招標含「高中畢業旅行」（SC26-1190548）及「認識祖國、愛我中華」（SC26-1190707）兩份報價書。",
-   "id": "n09291f00328"
+   "id": "n09291f00328",
+   "imgs": [
+    "files/n09291f00328.jpg"
+   ],
+   "src": "https://www.santarosasc.edu.mo/uploads/ueditor/file/20261211/1796977283479590.pdf",
+   "file": "files/n09291f00328.jpg"
   },
   {
    "school": "072",
@@ -1654,8 +1781,12 @@ window.BOARD={
    "title": "資訊設備（第二次招標：教師手提電腦及購置學生共用設備）（正校）",
    "url": "https://kwongtai.edu.mo/articles/4667",
    "note": "正校（023 校部）；項目序號 14.4.5（M26-0005947633，教師手提電腦 1 台）及 14.4.6（M26-0005947638，學生電腦 5 台、顯示器 5 台、學生手提電腦 8 台、平板電腦 2 台、觸控筆 2 支、Corel Draw 1 套）；兩個項目判予同一公司；12/10-12/30 12:00 收標，2027/1/5 11:00 開標；未見結果。",
-   "file": "https://kwongtai.edu.mo/uploads/023公開招標_20262027校舍興建與修葺及設備購置_資訊設備（第二次）_招標文件.pdf",
-   "id": "n07297a87553"
+   "file": "files/n07297a87553.jpg",
+   "id": "n07297a87553",
+   "imgs": [
+    "files/n07297a87553.jpg"
+   ],
+   "src": "https://kwongtai.edu.mo/uploads/023公開招標_20262027校舍興建與修葺及設備購置_資訊設備（第二次）_招標文件.pdf"
   },
   {
    "school": "096",
@@ -1665,7 +1796,12 @@ window.BOARD={
    "title": "2026-2027 中小校部 活力校園－體育設備（書面詢價 3）",
    "url": "https://drive.google.com/drive/folders/1MCGFco_n19QCmSvgWBTosX_Xp-a7P0D2?usp=drive_link",
    "note": "標書存於校方 Google Drive 資料夾，未能讀取，截標時間待核。",
-   "id": "n0965c028261"
+   "id": "n0965c028261",
+   "imgs": [
+    "files/n0965c028261.jpg"
+   ],
+   "src": "",
+   "file": "files/n0965c028261.jpg"
   },
   {
    "school": "167",
@@ -1676,7 +1812,12 @@ window.BOARD={
    "title": "學生桌椅及窗簾（035 校部）",
    "url": "https://wp.pooito.edu.mo/inquiry/wp-content/uploads/sites/5/2026/12/%E5%85%AC%E5%91%8A2026-2027%E5%AD%B8%E5%B9%B4-035%E6%A0%A1%E9%83%A8-%E6%A0%A1%E8%88%8D%E8%88%88%E5%BB%BA%E8%88%87%E4%BF%AE%E8%91%BA%E5%8F%8A%E8%A8%AD%E5%82%99%E8%B3%BC%E7%BD%AE-%E5%85%B6%E4%BB%96%E8%A8%AD%E5%82%99%EF%BC%88%E6%95%99%E5%AD%B8%E8%A8%AD%E5%82%99%E5%8F%8A%E5%AE%B6%E5%85%B7%EF%BC%89.pdf",
    "note": "編號 SC26-1189738；限詢價邀請名單上公司報價。學生桌及學生椅各 35 件（M26-0005923787）、窗簾 25 項合計 164 平方米（M26-0005923916），可就部分項目報價；2027-01-04 14:30 開標（不對外開放）。",
-   "id": "n167f9d7f252"
+   "id": "n167f9d7f252",
+   "imgs": [
+    "files/n167f9d7f252.jpg"
+   ],
+   "src": "https://wp.pooito.edu.mo/inquiry/wp-content/uploads/sites/5/2026/12/%E5%85%AC%E5%91%8A2026-2027%E5%AD%B8%E5%B9%B4-035%E6%A0%A1%E9%83%A8-%E6%A0%A1%E8%88%8D%E8%88%88%E5%BB%BA%E8%88%87%E4%BF%AE%E8%91%BA%E5%8F%8A%E8%A8%AD%E5%82%99%E8%B3%BC%E7%BD%AE-%E5%85%B6%E4%BB%96%E8%A8%AD%E5%82%99%EF%BC%88%E6%95%99%E5%AD%B8%E8%A8%AD%E5%82%99%E5%8F%8A%E5%AE%B6%E5%85%B7%EF%BC%89.pdf",
+   "file": "files/n167f9d7f252.jpg"
   },
   {
    "school": "167",
@@ -1687,7 +1828,12 @@ window.BOARD={
    "title": "中高櫃、摺椅及課室桌椅（133 校部）",
    "url": "https://wp.pooito.edu.mo/inquiry/wp-content/uploads/sites/5/2026/12/%E5%85%AC%E5%91%8A2026-2027%E5%AD%B8%E5%B9%B4133%E6%A0%A1%E9%83%A8-%E6%A0%A1%E8%88%8D%E8%88%88%E5%BB%BA%E8%88%87%E4%BF%AE%E8%91%BA%E5%8F%8A%E8%A8%AD%E5%82%99%E8%B3%BC%E7%BD%AE-%E5%85%B6%E4%BB%96%E8%A8%AD%E5%82%99%EF%BC%88%E6%95%99%E5%AD%B8%E8%A8%AD%E5%82%99%E5%8F%8A%E5%AE%B6%E5%85%B7%EF%BC%89.pdf",
    "note": "編號 SC26-1191613；限詢價邀請名單上公司報價。中高櫃 3 件、H 型膠摺椅 180 件、課室學生椅及學生桌各 32 件，可就部分項目報價；2027-01-04 15:30 開標（不對外開放）。",
-   "id": "n1675d5725fa"
+   "id": "n1675d5725fa",
+   "imgs": [
+    "files/n1675d5725fa.jpg"
+   ],
+   "src": "https://wp.pooito.edu.mo/inquiry/wp-content/uploads/sites/5/2026/12/%E5%85%AC%E5%91%8A2026-2027%E5%AD%B8%E5%B9%B4133%E6%A0%A1%E9%83%A8-%E6%A0%A1%E8%88%8D%E8%88%88%E5%BB%BA%E8%88%87%E4%BF%AE%E8%91%BA%E5%8F%8A%E8%A8%AD%E5%82%99%E8%B3%BC%E7%BD%AE-%E5%85%B6%E4%BB%96%E8%A8%AD%E5%82%99%EF%BC%88%E6%95%99%E5%AD%B8%E8%A8%AD%E5%82%99%E5%8F%8A%E5%AE%B6%E5%85%B7%EF%BC%89.pdf",
+   "file": "files/n1675d5725fa.jpg"
   },
   {
    "school": "200",
@@ -1698,8 +1844,12 @@ window.BOARD={
    "title": "人工智能實驗教室",
    "url": "https://www.generations.edu.mo/tender/",
    "note": "編號 PTA002a-GISPR-2627。公告同時列出 PTA003 校舍修葺；可全部或部分競投，須攜公司蓋章親臨行政辦公室交標。收件時間為 09:30–12:30、14:30–17:30；開標 2026-12-29 10:00（學校禮堂）。",
-   "file": "https://generations-edu-mo.ap-south-1.linodeobjects.com/wp-content/uploads/2026/12/c225a9d1_1796700675.pdf",
-   "id": "n200df804f0b"
+   "file": "files/n200df804f0b.jpg",
+   "id": "n200df804f0b",
+   "imgs": [
+    "files/n200df804f0b.jpg"
+   ],
+   "src": "https://generations-edu-mo.ap-south-1.linodeobjects.com/wp-content/uploads/2026/12/c225a9d1_1796700675.pdf"
   },
   {
    "school": "200",
@@ -1710,8 +1860,12 @@ window.BOARD={
    "title": "校舍修葺工程",
    "url": "https://www.generations.edu.mo/tender/",
    "note": "編號 PTA003-GISPR-2627。公告同時列出 PTA002a 人工智能實驗教室；可全部或部分競投，須攜公司蓋章親臨行政辦公室交標。收件時間為 09:30–12:30、14:30–17:30；開標 2026-12-29 11:30（學校禮堂）。",
-   "file": "https://generations-edu-mo.ap-south-1.linodeobjects.com/wp-content/uploads/2026/12/ceed5558_1796718064.pdf",
-   "id": "n200421e8223"
+   "file": "files/n200421e8223.jpg",
+   "id": "n200421e8223",
+   "imgs": [
+    "files/n200421e8223.jpg"
+   ],
+   "src": "https://generations-edu-mo.ap-south-1.linodeobjects.com/wp-content/uploads/2026/12/ceed5558_1796718064.pdf"
   },
   {
    "school": "012",
@@ -1723,7 +1877,12 @@ window.BOARD={
    "title": "人工智能實驗教室（第二次招標）",
    "url": "https://www.louhau.edu.mo/www/bidding/h/2026-2027%E5%AD%B8%E5%B9%B4%E5%8B%9E%E6%A0%A1%E4%B8%AD%E5%AD%B8-%E4%BA%BA%E5%B7%A5%E6%99%BA%E8%83%BD%E5%AF%A6%E9%A9%97%E6%95%99%E5%AE%A4-%E6%8B%9B%E6%A8%99%E5%85%A7%E5%AE%B9%E5%8F%8A%E9%A0%88%E7%9F%A5(%E7%AC%AC2%E6%AC%A1%E6%8B%9B%E6%A8%99).pdf",
    "note": "編號 SC26-1191053；投標公司須競投全部項目；12/7 上午 8:30 起至 12/28 下午 3:30 到勞校中學總務處（張老師）遞交；查詢：孫戈明。",
-   "id": "n0123ca72384"
+   "id": "n0123ca72384",
+   "imgs": [
+    "files/n0123ca72384.jpg"
+   ],
+   "src": "https://www.louhau.edu.mo/www/bidding/h/2026-2027%E5%AD%B8%E5%B9%B4%E5%8B%9E%E6%A0%A1%E4%B8%AD%E5%AD%B8-%E4%BA%BA%E5%B7%A5%E6%99%BA%E8%83%BD%E5%AF%A6%E9%A9%97%E6%95%99%E5%AE%A4-%E6%8B%9B%E6%A8%99%E5%85%A7%E5%AE%B9%E5%8F%8A%E9%A0%88%E7%9F%A5(%E7%AC%AC2%E6%AC%A1%E6%8B%9B%E6%A8%99).pdf",
+   "file": "files/n0123ca72384.jpg"
   },
   {
    "school": "012",
@@ -1735,7 +1894,12 @@ window.BOARD={
    "title": "上海人工智能及高新科技參訪（第二次招標）",
    "url": "https://www.louhau.edu.mo/www/bidding/h/2026-2027%E5%AD%B8%E5%B9%B4%E5%8B%9E%E6%A0%A1%E4%B8%AD%E5%AD%B8-%E5%8F%83%E8%A8%AA%E6%88%96%E5%AD%B8%E7%BF%92%E4%BA%A4%E6%B5%81-%E6%8B%9B%E6%A8%99%E5%85%A7%E5%AE%B9%E5%8F%8A%E9%A0%88%E7%9F%A5(%E7%AC%AC2%E6%AC%A1%E6%8B%9B%E6%A8%99).pdf",
    "note": "編號 SC26-1190647；項目 M26-0005920033「職‧創」人工智能科技上海學習團（6 天，40 名學生及 2 名教師）；須競投全部項目；12/28 15:30 截標。",
-   "id": "n012950ff2e9"
+   "id": "n012950ff2e9",
+   "imgs": [
+    "files/n012950ff2e9.jpg"
+   ],
+   "src": "https://www.louhau.edu.mo/www/bidding/h/2026-2027%E5%AD%B8%E5%B9%B4%E5%8B%9E%E6%A0%A1%E4%B8%AD%E5%AD%B8-%E5%8F%83%E8%A8%AA%E6%88%96%E5%AD%B8%E7%BF%92%E4%BA%A4%E6%B5%81-%E6%8B%9B%E6%A8%99%E5%85%A7%E5%AE%B9%E5%8F%8A%E9%A0%88%E7%9F%A5(%E7%AC%AC2%E6%AC%A1%E6%8B%9B%E6%A8%99).pdf",
+   "file": "files/n012950ff2e9.jpg"
   },
   {
    "school": "068",
@@ -1747,7 +1911,12 @@ window.BOARD={
    "title": "杭州學習團行程服務",
    "url": "https://www.kljc.edu.mo/wp-content/uploads/2026/12/6.2.1%E6%9D%AD%E5%B7%9E%E5%AD%B8%E7%BF%92%E5%9C%98%E6%8B%9B%E6%A8%99%E6%96%87%E4%BB%B6.pdf",
    "note": "M26-0005938528（SC26-1189529）；2027 年 3 月 8 至 12 日，涵蓋交通、住宿、導遊及保險等；招標期 12 月 7 日至 12 月 31 日 16:00；2027 年 1 月 4 日 14:00 開標。",
-   "id": "n068bda3fa90"
+   "id": "n068bda3fa90",
+   "imgs": [
+    "files/n068bda3fa90.jpg"
+   ],
+   "src": "https://www.kljc.edu.mo/wp-content/uploads/2026/12/6.2.1%E6%9D%AD%E5%B7%9E%E5%AD%B8%E7%BF%92%E5%9C%98%E6%8B%9B%E6%A8%99%E6%96%87%E4%BB%B6.pdf",
+   "file": "files/n068bda3fa90.jpg"
   },
   {
    "school": "068",
@@ -1759,7 +1928,12 @@ window.BOARD={
    "title": "小學深圳團行程服務",
    "url": "https://www.kljc.edu.mo/wp-content/uploads/2026/12/6.2.2%E3%80%90M26-0005949018%E3%80%912026-2027%E5%B0%8F%E5%AD%B8%E6%B7%B1%E5%9C%B3%E5%9C%98%E6%A8%99%E6%9B%B8%E6%96%87%E4%BB%B6.pdf",
    "note": "M26-0005949018（SC26-1189529）；2027 年 3 月 3 至 5 日；招標期 12 月 7 日至 12 月 31 日 16:00；2027 年 1 月 4 日 14:20 開標。",
-   "id": "n0681e95c47e"
+   "id": "n0681e95c47e",
+   "imgs": [
+    "files/n0681e95c47e.jpg"
+   ],
+   "src": "https://www.kljc.edu.mo/wp-content/uploads/2026/12/6.2.2%E3%80%90M26-0005949018%E3%80%912026-2027%E5%B0%8F%E5%AD%B8%E6%B7%B1%E5%9C%B3%E5%9C%98%E6%A8%99%E6%9B%B8%E6%96%87%E4%BB%B6.pdf",
+   "file": "files/n0681e95c47e.jpg"
   },
   {
    "school": "068",
@@ -1771,7 +1945,12 @@ window.BOARD={
    "title": "職創學習活動（深圳）行程服務",
    "url": "https://www.kljc.edu.mo/wp-content/uploads/2026/12/2026-2027-%E5%AD%B8%E5%B9%B4-SC26-1189531%E8%81%B7%E5%89%B5%E5%AD%B8%E7%BF%92%E6%B4%BB%E5%8B%95-%E6%B7%B1%E5%9C%B3-%E6%A8%99%E6%9B%B8.pdf",
    "note": "SC26-1189531；2027 年 5 月 11 至 14 日前往深圳市寶安職業技術學校；招標期 12 月 7 日至 12 月 31 日 16:00；2027 年 1 月 4 日 14:30 開標。",
-   "id": "n0681a954555"
+   "id": "n0681a954555",
+   "imgs": [
+    "files/n0681a954555.jpg"
+   ],
+   "src": "https://www.kljc.edu.mo/wp-content/uploads/2026/12/2026-2027-%E5%AD%B8%E5%B9%B4-SC26-1189531%E8%81%B7%E5%89%B5%E5%AD%B8%E7%BF%92%E6%B4%BB%E5%8B%95-%E6%B7%B1%E5%9C%B3-%E6%A8%99%E6%9B%B8.pdf",
+   "file": "files/n0681a954555.jpg"
   },
   {
    "school": "080",
@@ -1782,8 +1961,12 @@ window.BOARD={
    "title": "特別室設備購置（暑期）",
    "url": "https://ism.edu.mo/tendering/view/436",
    "note": "承投標的：校舍興建與修葺及設備購置－其他設備（特別室）（暑期）；標書交至風順堂街 16 號一樓中學校務處，2026-12-29 09:30 於地面層組合式多功能室開標；未見結果公告。",
-   "file": "https://ism.edu.mo/uploads/ueditor/file/20261207/1796605853651790.pdf",
-   "id": "n080b75bf412"
+   "file": "files/n080b75bf412.jpg",
+   "id": "n080b75bf412",
+   "imgs": [
+    "files/n080b75bf412.jpg"
+   ],
+   "src": "https://ism.edu.mo/uploads/ueditor/file/20261207/1796605853651790.pdf"
   },
   {
    "school": "131",
@@ -1794,7 +1977,12 @@ window.BOARD={
    "title": "科普教育設備購置",
    "url": "https://www.asum.edu.mo/uploads/ueditor/file/20261207/1796605250257975.pdf",
    "note": "ASUM/TENDER/005/2627；遞交至氹仔花城大連街 BT-34 地段澳門大學附屬應用學校。",
-   "id": "n131bc4ab25d"
+   "id": "n131bc4ab25d",
+   "imgs": [
+    "files/n131bc4ab25d.jpg"
+   ],
+   "src": "https://www.asum.edu.mo/uploads/ueditor/file/20261207/1796605250257975.pdf",
+   "file": "files/n131bc4ab25d.jpg"
   },
   {
    "school": "131",
@@ -1805,7 +1993,12 @@ window.BOARD={
    "title": "資訊設備購置",
    "url": "https://www.asum.edu.mo/uploads/ueditor/file/20261207/1796605277802372.pdf",
    "note": "ASUM/TENDER/006/2627；遞交至氹仔花城大連街 BT-34 地段澳門大學附屬應用學校。",
-   "id": "n1310bbb9345"
+   "id": "n1310bbb9345",
+   "imgs": [
+    "files/n1310bbb9345.jpg"
+   ],
+   "src": "https://www.asum.edu.mo/uploads/ueditor/file/20261207/1796605277802372.pdf",
+   "file": "files/n1310bbb9345.jpg"
   },
   {
    "school": "042",
@@ -1816,8 +2009,12 @@ window.BOARD={
    "title": "校舍修葺工程",
    "url": "https://www.cdsj5.edu.mo/cht/include/campus/detail/?category=%E6%8E%A1%E8%B3%BC%E6%8B%9B%E6%A8%99&j=2015",
    "note": "CDSJ5/2627/T005；可競投全部或部份項目，須親臨本校遞交。辦公日 09:30–12:00、14:00–16:00 收標，截標日只收到中午 12:00；開標 2027-01-19 10:00，投標公司須派員出席。",
-   "file": "https://www.cdsj5.edu.mo/cht/images/pdf/4014/2/2627%E5%AD%B8%E5%B9%B4_%E6%A0%A1%E8%88%8D%E4%BF%AE%E8%91%BA_%E5%85%AC%E5%91%8A.pdf",
-   "id": "n042c3e708e3"
+   "file": "files/n042c3e708e3.jpg",
+   "id": "n042c3e708e3",
+   "imgs": [
+    "files/n042c3e708e3.jpg"
+   ],
+   "src": "https://www.cdsj5.edu.mo/cht/images/pdf/4014/2/2627%E5%AD%B8%E5%B9%B4_%E6%A0%A1%E8%88%8D%E4%BF%AE%E8%91%BA_%E5%85%AC%E5%91%8A.pdf"
   },
   {
    "school": "108",
@@ -1829,8 +2026,12 @@ window.BOARD={
    "title": "閱讀推廣紙本圖書（正校中學部）",
    "url": "https://houkong.edu.mo/hkhs/announcement/1050",
    "note": "SC26-1191601／M26-0005936834，可就全部或部分書目提交報價（決標按分項處理）；詢價期 12 月 1 日 11:00 至 12 月 11 日 17:00，未見判給結果。",
-   "file": "https://houkong.edu.mo/hkhs/uploads/ueditor/file/20261130/1796036029364620.pdf",
-   "id": "n1080f691089"
+   "file": "files/n1080f691089.jpg",
+   "id": "n1080f691089",
+   "imgs": [
+    "files/n1080f691089.jpg"
+   ],
+   "src": "https://houkong.edu.mo/hkhs/uploads/ueditor/file/20261130/1796036029364620.pdf"
   },
   {
    "school": "081",
@@ -1841,10 +2042,14 @@ window.BOARD={
    "title": "中國歷史文化學習、認識祖國及高中畢業旅行",
    "url": "https://shcces.edu.mo/wp-content/uploads/2026/11/%E6%97%85%E8%A1%8C%E5%9C%91%E5%85%AC%E9%96%8B%E6%8B%9B%E6%A8%99%E7%AB%B6%E6%8A%95.pdf",
    "note": "公開招標競投，涵蓋「教學人員學習及弘揚中國歷史文化」、「認識祖國、愛我中華」（重慶科普及生態學習團 M26-0005937939、合肥文化及科技研學團 M26-0005937940）及「高中畢業旅行」（高三畢業旅行 M26-0005935103）；2026-12-14 15:00 開標；2026-12-15 公佈學生參訪或學習交流活動判給結果，重慶團、合肥團及高三畢業旅行均由環球國際旅遊有限公司獲判給（教學人員中國歷史文化團未見另行公佈判給結果）。",
-   "file": "https://shcces.edu.mo/wp-content/uploads/2026/11/%E6%97%85%E8%A1%8C%E5%9C%98%E6%8B%9B%E6%A8%99%E5%A0%B1%E5%83%B9%E6%9B%B8%E6%96%B9%E6%A1%88%E5%8F%8A%E5%A0%B1%E5%83%B9%E9%A0%88%E7%9F%A5.pdf",
+   "file": "files/n081a2970cce.jpg",
    "label": "已公佈判給結果",
    "closed": true,
-   "id": "n081a2970cce"
+   "id": "n081a2970cce",
+   "imgs": [
+    "files/n081a2970cce.jpg"
+   ],
+   "src": "https://shcces.edu.mo/wp-content/uploads/2026/11/%E6%97%85%E8%A1%8C%E5%9C%98%E6%8B%9B%E6%A8%99%E5%A0%B1%E5%83%B9%E6%9B%B8%E6%96%B9%E6%A1%88%E5%8F%8A%E5%A0%B1%E5%83%B9%E9%A0%88%E7%9F%A5.pdf"
   },
   {
    "school": "081",
@@ -1857,7 +2062,12 @@ window.BOARD={
    "note": "編號 SC26-1192260，添置資訊科技設備：購買學生平板電腦（M26-0005948986）及更新教師手提電腦（M26-0005939191）；2026-12-15 公佈判給結果，兩項均由祺創科技工程有限公司獲判給（平板電腦澳門幣 299,440 元、教師手提電腦 135,000 元）。",
    "label": "已公佈判給結果",
    "closed": true,
-   "id": "n081a48b83c5"
+   "id": "n081a48b83c5",
+   "imgs": [
+    "files/n081a48b83c5.jpg"
+   ],
+   "src": "https://shcces.edu.mo/wp-content/uploads/2026/11/2026-2027-%E8%B3%87%E8%A8%8A%E8%A8%AD%E5%82%99%E5%85%AC%E9%96%8B%E8%A9%A2%E5%83%B9.pdf",
+   "file": "files/n081a48b83c5.jpg"
   },
   {
    "school": "088",
@@ -1869,10 +2079,14 @@ window.BOARD={
    "title": "閱讀推廣紙本圖書購置",
    "url": "http://www.santateresa.k12.edu.mo/stinfo.html",
    "note": "STR/26-27；書面詢價文件及書單，須就清單上全部圖書報價。校網已上載開標結果及判給結果。",
-   "file": "http://www.santateresa.k12.edu.mo/doc/2627/2026-2027%E5%AD%B8%E5%B9%B4%E8%81%96%E5%BE%B7%E8%98%AD%E5%AD%B8%E6%A0%A1_%E9%96%B1%E8%AE%80%E6%8E%A8%E5%BB%A3(%E8%B3%BC%E7%BD%AE%E7%B4%99%E6%9C%AC%E5%9C%96%E6%9B%B8)%E6%9B%B8%E9%9D%A2%E8%A9%A2%E5%83%B9%E6%96%87%E4%BB%B6%E5%8F%8A%E6%9B%B8%E5%96%AESTR26-27.pdf",
+   "file": "files/n08887eda6cf.jpg",
    "label": "已公佈判給結果",
    "closed": true,
-   "id": "n08887eda6cf"
+   "id": "n08887eda6cf",
+   "imgs": [
+    "files/n08887eda6cf.jpg"
+   ],
+   "src": "http://www.santateresa.k12.edu.mo/doc/2627/2026-2027%E5%AD%B8%E5%B9%B4%E8%81%96%E5%BE%B7%E8%98%AD%E5%AD%B8%E6%A0%A1_%E9%96%B1%E8%AE%80%E6%8E%A8%E5%BB%A3(%E8%B3%BC%E7%BD%AE%E7%B4%99%E6%9C%AC%E5%9C%96%E6%9B%B8)%E6%9B%B8%E9%9D%A2%E8%A9%A2%E5%83%B9%E6%96%87%E4%BB%B6%E5%8F%8A%E6%9B%B8%E5%96%AESTR26-27.pdf"
   },
   {
    "school": "167",
@@ -1885,7 +2099,12 @@ window.BOARD={
    "note": "公開招標 2 個項目：項目一 認識祖國、愛我中華（133 及 176 校部：漫遊天文館 A/B，SC26-1191790、M26-0005930191、M26-0005930221）；項目二 認識祖國、愛我中華（036 校部：漫遊天文館、科普及生態學習遊 A/B，SC26-1191784、SC26-1191787、M26-0005931378、M26-0005931334、M26-0005931332）。交標地點為南灣大馬路 779 號；2026-12-15 15:00 開標；2026-12-19 公佈開標結果（8 間公司獲接納，未見判給結果）。",
    "label": "已公佈開標結果",
    "closed": true,
-   "id": "n1677829ee64"
+   "id": "n1677829ee64",
+   "imgs": [
+    "files/n1677829ee64.jpg"
+   ],
+   "src": "https://wp.pooito.edu.mo/inquiry/wp-content/uploads/sites/5/2026/11/2026-2027%E5%AD%B8%E5%B9%B4036%E3%80%81133%E3%80%81176%E6%A0%A1%E9%83%A8%E5%8F%83%E8%A8%AA%E6%88%96%E5%AD%B8%E7%BF%92%E4%BA%A4%E6%B5%81%E5%85%AC%E9%96%8B%E6%8B%9B%E6%A8%99-1.pdf",
+   "file": "files/n1677829ee64.jpg"
   },
   {
    "school": "167",
@@ -1898,7 +2117,12 @@ window.BOARD={
    "note": "公開招標 4 個項目：教學人員學習及弘揚中國歷史文化（035 等校部）、認識祖國愛我中華－四川學習活動、認識祖國愛我中華－河南學習活動、高中畢業旅行；2026-12-14 11:30 開標；2026-12-18 公佈開標會議結果（9 間公司獲接納，未見判給結果）。",
    "label": "已公佈開標結果",
    "closed": true,
-   "id": "n1676a85702a"
+   "id": "n1676a85702a",
+   "imgs": [
+    "files/n1676a85702a.jpg"
+   ],
+   "src": "https://wp.pooito.edu.mo/inquiry/wp-content/uploads/sites/5/2026/11/2026-2027%E5%AD%B8%E5%B9%B4%E5%8F%83%E8%A8%AA%E6%88%96%E5%AD%B8%E7%BF%92%E4%BA%A4%E6%B5%81%E5%85%AC%E9%96%8B%E6%8B%9B%E6%A8%99-final-2026-11-23.pdf",
+   "file": "files/n1676a85702a.jpg"
   },
   {
    "school": "167",
@@ -1911,7 +2135,12 @@ window.BOARD={
    "note": "公開招標 3 個項目（035 校部）：北京八中姊妹學校交流、北京八中回訪、寧波效實中學回訪；2026-12-14 11:30 開標；2026-12-18 公佈開標會議結果（5 間公司獲接納，未見判給結果）。",
    "label": "已公佈開標結果",
    "closed": true,
-   "id": "n16772316be2"
+   "id": "n16772316be2",
+   "imgs": [
+    "files/n16772316be2.jpg"
+   ],
+   "src": "https://wp.pooito.edu.mo/inquiry/wp-content/uploads/sites/5/2026/11/2026-2027%E5%AD%B8%E5%B9%B4%E5%8F%83%E8%A8%AA%E6%88%96%E5%AD%B8%E7%BF%92%E4%BA%A4%E6%B5%81-%E5%A7%90%E5%A6%B9%E5%AD%B8%E6%A0%A1%E4%BA%A4%E6%B5%81%E7%AC%AC%E4%B8%80%E9%A1%9E%E5%88%A5%E5%85%AC%E9%96%8B%E6%8B%9B%E6%A8%99-final-2026-11-23.pdf",
+   "file": "files/n16772316be2.jpg"
   },
   {
    "school": "099",
@@ -1922,8 +2151,12 @@ window.BOARD={
    "title": "參訪或學習交流行程（002 及 175 校部）",
    "url": "https://www.choinong.edu.mo/bidlist.php",
    "note": "002 及 175 校部合併一招標；截標 2026-12-14 17:30 前交正校傳達室（關閘馬路 40 號）；開標會議 2026-12-28 10:00 於正校會議室。12 月 8 日更新兩校部附件（行程日期改為 2027 年 3 月中至 4 月中）。",
-   "file": "https://www.choinong.edu.mo/bids/26-27/2.1%E5%8F%83%E8%A8%AA%E6%88%96%E5%AD%B8%E7%BF%92%E4%BA%A4%E6%B5%81%E5%85%AC%E9%96%8B%E6%8B%9B%E6%A8%99%E5%85%AC%E5%91%8A(002&175).pdf",
-   "id": "n099b6e10fa6"
+   "file": "files/n099b6e10fa6.jpg",
+   "id": "n099b6e10fa6",
+   "imgs": [
+    "files/n099b6e10fa6.jpg"
+   ],
+   "src": "https://www.choinong.edu.mo/bids/26-27/2.1%E5%8F%83%E8%A8%AA%E6%88%96%E5%AD%B8%E7%BF%92%E4%BA%A4%E6%B5%81%E5%85%AC%E9%96%8B%E6%8B%9B%E6%A8%99%E5%85%AC%E5%91%8A(002&175).pdf"
   },
   {
    "school": "018",
@@ -1935,10 +2168,14 @@ window.BOARD={
    "title": "電腦室主機及顯示器",
    "url": "https://www.edlv.edu.mo/index.php?catid=185&pid=129",
    "note": "第 1 項（1.1 電腦主機及 1.2 顯示器各 15 台，電腦室 A-2-08）；12/19 判給思維電腦有限公司（84 分）。",
-   "file": "https://www.edlv.edu.mo/data/upload/image/20261120/1795135965942458.pdf",
+   "file": "files/n018d1a4f283.jpg",
    "label": "已公佈判給結果",
    "closed": true,
-   "id": "n018d1a4f283"
+   "id": "n018d1a4f283",
+   "imgs": [
+    "files/n018d1a4f283.jpg"
+   ],
+   "src": "https://www.edlv.edu.mo/data/upload/image/20261120/1795135965942458.pdf"
   },
   {
    "school": "018",
@@ -1950,10 +2187,14 @@ window.BOARD={
    "title": "伺服器及 A3 饋紙式掃描器",
    "url": "https://www.edlv.edu.mo/index.php?catid=185&pid=129",
    "note": "第 2 項（2.1 伺服器、2.2 A3 饋紙式掃描器）；伺服器判給 HKBN JOS(澳門)有限公司，掃描器判給展澳科技有限公司。",
-   "file": "https://www.edlv.edu.mo/data/upload/image/20261120/1795135965942458.pdf",
+   "file": "files/n018ad3367d6.jpg",
    "label": "已公佈判給結果",
    "closed": true,
-   "id": "n018ad3367d6"
+   "id": "n018ad3367d6",
+   "imgs": [
+    "files/n018ad3367d6.jpg"
+   ],
+   "src": "https://www.edlv.edu.mo/data/upload/image/20261120/1795135965942458.pdf"
   },
   {
    "school": "018",
@@ -1965,10 +2206,14 @@ window.BOARD={
    "title": "學籍、出勤、評鑑、餘暇活動及排課整合系統",
    "url": "https://www.edlv.edu.mo/index.php?catid=185&pid=129",
    "note": "第 3 項（3.1-3.4 四套整合式系統）；因招標文件需求與條款說明未夠清晰、投標方案差異顯著，校方取消判給。",
-   "file": "https://www.edlv.edu.mo/data/upload/image/20261120/1795135965942458.pdf",
+   "file": "files/n0180092bf34.jpg",
    "label": "判給結果：取消判給",
    "closed": true,
-   "id": "n0180092bf34"
+   "id": "n0180092bf34",
+   "imgs": [
+    "files/n0180092bf34.jpg"
+   ],
+   "src": "https://www.edlv.edu.mo/data/upload/image/20261120/1795135965942458.pdf"
   },
   {
    "school": "018",
@@ -1980,10 +2225,14 @@ window.BOARD={
    "title": "辦公室及多媒體編輯設計軟件",
    "url": "https://www.edlv.edu.mo/index.php?catid=185&pid=129",
    "note": "第 4 項（4.1 辦公室軟件 15 套、4.2 多媒體編輯／設計／處理軟件年費 2 套）；判給 HKBN JOS(澳門)有限公司。",
-   "file": "https://www.edlv.edu.mo/data/upload/image/20261120/1795135965942458.pdf",
+   "file": "files/n0189c2d256b.jpg",
    "label": "已公佈判給結果",
    "closed": true,
-   "id": "n0189c2d256b"
+   "id": "n0189c2d256b",
+   "imgs": [
+    "files/n0189c2d256b.jpg"
+   ],
+   "src": "https://www.edlv.edu.mo/data/upload/image/20261120/1795135965942458.pdf"
   },
   {
    "school": "018",
@@ -1995,10 +2244,14 @@ window.BOARD={
    "title": "3D 打印機、鐳射雕刻機及 CNC 工具機",
    "url": "https://www.edlv.edu.mo/index.php?catid=185&pid=129",
    "note": "第 5 項（5.1 3D 列印機、5.2 鐳射雕刻機、5.3 CNC 工具機各 1 台）；判給匯盈科技有限公司。",
-   "file": "https://www.edlv.edu.mo/data/upload/image/20261120/1795135965942458.pdf",
+   "file": "files/n01851711a45.jpg",
    "label": "已公佈判給結果",
    "closed": true,
-   "id": "n01851711a45"
+   "id": "n01851711a45",
+   "imgs": [
+    "files/n01851711a45.jpg"
+   ],
+   "src": "https://www.edlv.edu.mo/data/upload/image/20261120/1795135965942458.pdf"
   },
   {
    "school": "018",
@@ -2010,10 +2263,14 @@ window.BOARD={
    "title": "電視機",
    "url": "https://www.edlv.edu.mo/index.php?catid=185&pid=129",
    "note": "第 6 項（75 吋電視機 1 台）；校方取消購置。",
-   "file": "https://www.edlv.edu.mo/data/upload/image/20261120/1795135965942458.pdf",
+   "file": "files/n0189776b60e.jpg",
    "label": "判給結果：取消購置",
    "closed": true,
-   "id": "n0189776b60e"
+   "id": "n0189776b60e",
+   "imgs": [
+    "files/n0189776b60e.jpg"
+   ],
+   "src": "https://www.edlv.edu.mo/data/upload/image/20261120/1795135965942458.pdf"
   },
   {
    "school": "018",
@@ -2025,10 +2282,14 @@ window.BOARD={
    "title": "AIGC 算力實踐平台及人工智能教學資源",
    "url": "https://www.edlv.edu.mo/index.php?catid=185&pid=129",
    "note": "第 7 項（AIGC 算力實踐平台 5 套、平台使用授權 5 套、初一至高二課程教學資源 5 套、初中 AI 教學套件 10 套）；判給匯盈科技有限公司。",
-   "file": "https://www.edlv.edu.mo/data/upload/image/20261120/1795135965942458.pdf",
+   "file": "files/n01881b43823.jpg",
    "label": "已公佈判給結果",
    "closed": true,
-   "id": "n01881b43823"
+   "id": "n01881b43823",
+   "imgs": [
+    "files/n01881b43823.jpg"
+   ],
+   "src": "https://www.edlv.edu.mo/data/upload/image/20261120/1795135965942458.pdf"
   },
   {
    "school": "018",
@@ -2040,10 +2301,14 @@ window.BOARD={
    "title": "帶算力手提電腦",
    "url": "https://www.edlv.edu.mo/index.php?catid=185&pid=129",
    "note": "第 8 項（帶算力手提電腦 20 台）；判給光大數碼科技有限公司。",
-   "file": "https://www.edlv.edu.mo/data/upload/image/20261120/1795135965942458.pdf",
+   "file": "files/n01842d96d63.jpg",
    "label": "已公佈判給結果",
    "closed": true,
-   "id": "n01842d96d63"
+   "id": "n01842d96d63",
+   "imgs": [
+    "files/n01842d96d63.jpg"
+   ],
+   "src": "https://www.edlv.edu.mo/data/upload/image/20261120/1795135965942458.pdf"
   },
   {
    "school": "018",
@@ -2055,10 +2320,14 @@ window.BOARD={
    "title": "AI 進階教學機械人套裝、教學軟體及現場套裝",
    "url": "https://www.edlv.edu.mo/index.php?catid=185&pid=129",
    "note": "第 9 項（AI 進階教學機械人套裝 5 套、教學軟體 1 套、現場套裝 1 套）；沒有公司投標，流標。",
-   "file": "https://www.edlv.edu.mo/data/upload/image/20261120/1795135965942458.pdf",
+   "file": "files/n018680ec7d1.jpg",
    "label": "流標結果",
    "closed": true,
-   "id": "n018680ec7d1"
+   "id": "n018680ec7d1",
+   "imgs": [
+    "files/n018680ec7d1.jpg"
+   ],
+   "src": "https://www.edlv.edu.mo/data/upload/image/20261120/1795135965942458.pdf"
   },
   {
    "school": "099",
@@ -2069,10 +2338,14 @@ window.BOARD={
    "title": "閱讀推廣圖書購置（002 校部）",
    "url": "https://www.choinong.edu.mo/bidlist.php",
    "note": "SC26-1191220，按招標文件第一條列作書面詢價；須於 2026-12-06 13:00 前交正校傳達室，12 月 7 日 17:00 不公開開標。分紙本圖書（R26-0005918114）及電子閱讀資源（R26-0005918115）兩子項，12 月 9 日公佈判給結果（一書齋、天窗出版社）。",
-   "file": "https://www.choinong.edu.mo/bids/26-27/2026-2027%E8%8F%9C%E8%BE%B2%E5%AD%90%E5%BC%9F%E5%AD%B8%E6%A0%A1(002%E6%A0%A1%E9%83%A8)%E5%AD%B8%E5%B9%B4%E5%AD%B8%E6%A0%A1%E7%99%BC%E5%B1%95%E8%A8%88%E5%8A%83%E9%96%B1%E8%AE%80%E6%8E%A8%E5%BB%A3%E5%9C%96%E6%9B%B8%E8%B3%BC%E7%BD%AE%E6%8B%9B%E6%A8%99%E6%96%87%E4%BB%B6.pdf",
+   "file": "files/n0994e788572.jpg",
    "label": "已公佈判給結果",
    "closed": true,
-   "id": "n0994e788572"
+   "id": "n0994e788572",
+   "imgs": [
+    "files/n0994e788572.jpg"
+   ],
+   "src": "https://www.choinong.edu.mo/bids/26-27/2026-2027%E8%8F%9C%E8%BE%B2%E5%AD%90%E5%BC%9F%E5%AD%B8%E6%A0%A1(002%E6%A0%A1%E9%83%A8)%E5%AD%B8%E5%B9%B4%E5%AD%B8%E6%A0%A1%E7%99%BC%E5%B1%95%E8%A8%88%E5%8A%83%E9%96%B1%E8%AE%80%E6%8E%A8%E5%BB%A3%E5%9C%96%E6%9B%B8%E8%B3%BC%E7%BD%AE%E6%8B%9B%E6%A8%99%E6%96%87%E4%BB%B6.pdf"
   },
   {
    "school": "022",
@@ -2083,10 +2356,14 @@ window.BOARD={
    "title": "活力校園智慧體育一體機及管理系統",
    "url": "https://lfpc.edu.mo/news202611191.html",
    "note": "報價書編號 M26-0005916098；報價期 2026-11-19 至 12 月 3 日 16:00；只接受紙本，須密封並蓋公司印章，交至蓮峰廟側校址（週一至五 09:00–17:00）。12 月 14 日簽發判給通知，判予展澳科技有限公司（智慧一體機 50,000、智慧體育管理平台 30,000 澳門元）。",
-   "file": "https://lfpc.edu.mo/files/2627BB/%E4%B8%80%E9%AB%94%E6%A9%9F%E6%9B%B8%E9%9D%A2%E5%A0%B1%E5%83%B9%E5%8F%8A%E9%9C%80%E7%9F%A5.pdf",
+   "file": "files/n022a2964cfd.jpg",
    "label": "已公佈判給結果",
    "closed": true,
-   "id": "n022a2964cfd"
+   "id": "n022a2964cfd",
+   "imgs": [
+    "files/n022a2964cfd.jpg"
+   ],
+   "src": "https://lfpc.edu.mo/files/2627BB/%E4%B8%80%E9%AB%94%E6%A9%9F%E6%9B%B8%E9%9D%A2%E5%A0%B1%E5%83%B9%E5%8F%8A%E9%9C%80%E7%9F%A5.pdf"
   },
   {
    "school": "012",
@@ -2098,7 +2375,12 @@ window.BOARD={
    "title": "教學設備、家具及音響監控設備（附屬小學）",
    "url": "https://www.louhau.edu.mo/www/bidding/p/2026-2027%E5%AD%B8%E5%B9%B4%E5%8B%9E%E6%A0%A1%E4%B8%AD%E5%AD%B8%E9%99%84%E5%B1%AC%E5%B0%8F%E5%AD%B8-%E6%A0%A1%E8%88%8D%E8%88%88%E5%BB%BA%E8%88%87%E4%BF%AE%E8%91%BA%E5%8F%8A%E8%A8%AD%E5%82%99%E8%B3%BC%E7%BD%AE-%E5%85%B6%E4%BB%96%E8%A8%AD%E5%82%99%E6%8B%9B%E6%A8%99(%E6%9B%B8%E9%9D%A2%E8%A9%A2%E5%83%B9).pdf",
    "note": "同一招標文件包含 SC26-1191525（三丁、三戊、三己班學生檯椅更換）及 SC26-1191743（北教學樓課室更換喇叭）；截止 2026-12-17 17:00；開標 2026-12-28。",
-   "id": "n0124b1b25c6"
+   "id": "n0124b1b25c6",
+   "imgs": [
+    "files/n0124b1b25c6.jpg"
+   ],
+   "src": "https://www.louhau.edu.mo/www/bidding/p/2026-2027%E5%AD%B8%E5%B9%B4%E5%8B%9E%E6%A0%A1%E4%B8%AD%E5%AD%B8%E9%99%84%E5%B1%AC%E5%B0%8F%E5%AD%B8-%E6%A0%A1%E8%88%8D%E8%88%88%E5%BB%BA%E8%88%87%E4%BF%AE%E8%91%BA%E5%8F%8A%E8%A8%AD%E5%82%99%E8%B3%BC%E7%BD%AE-%E5%85%B6%E4%BB%96%E8%A8%AD%E5%82%99%E6%8B%9B%E6%A8%99(%E6%9B%B8%E9%9D%A2%E8%A9%A2%E5%83%B9).pdf",
+   "file": "files/n0124b1b25c6.jpg"
   },
   {
    "school": "042",
@@ -2109,10 +2391,14 @@ window.BOARD={
    "title": "閱讀推廣紙本圖書（中文部）",
    "url": "https://www.cdsj5.edu.mo/cht/include/campus/detail/?category=%E6%8E%A1%E8%B3%BC%E6%8B%9B%E6%A8%99&j=1992",
    "note": "中文部 652 項圖書；書面詢價期 2026-11-18 10:00 至 12-02 10:00，可供應圖書須達總數 50% 或以上方納入評審；12 月 2 日公佈開標結果、12 月 14 日更新詢價結果。",
-   "file": "https://www.cdsj5.edu.mo/cht/images/pdf/3991/2/2026_2027%E5%AD%B8%E5%B9%B4%E9%96%B1%E8%AE%80%E6%8E%A8%E5%BB%A3-%20%E7%B4%99%E6%9C%AC%E5%9C%96%E6%9B%B8%E8%B3%BC%E7%BD%AE%E6%9B%B8%E9%9D%A2%E8%A9%A2%E5%83%B9%E5%85%AC%E5%91%8A_%E4%B8%AD%E6%96%87%E9%83%A8.pdf",
+   "file": "files/n0422b80d127.jpg",
    "label": "已公佈詢價結果",
    "closed": true,
-   "id": "n0422b80d127"
+   "id": "n0422b80d127",
+   "imgs": [
+    "files/n0422b80d127.jpg"
+   ],
+   "src": "https://www.cdsj5.edu.mo/cht/images/pdf/3991/2/2026_2027%E5%AD%B8%E5%B9%B4%E9%96%B1%E8%AE%80%E6%8E%A8%E5%BB%A3-%20%E7%B4%99%E6%9C%AC%E5%9C%96%E6%9B%B8%E8%B3%BC%E7%BD%AE%E6%9B%B8%E9%9D%A2%E8%A9%A2%E5%83%B9%E5%85%AC%E5%91%8A_%E4%B8%AD%E6%96%87%E9%83%A8.pdf"
   },
   {
    "school": "042",
@@ -2123,10 +2409,14 @@ window.BOARD={
    "title": "閱讀推廣紙本圖書（英文部）",
    "url": "https://www.cdsj5.edu.mo/cht/include/campus/detail/?category=%E6%8E%A1%E8%B3%BC%E6%8B%9B%E6%A8%99&j=1991",
    "note": "英文部 333 項圖書；書面詢價期 2026-11-18 10:00 至 12-02 10:00，可供應圖書須達總數 50% 或以上方納入評審；中、英文部須分別裝訂及密封遞交；12 月 2 日公佈開標結果、12 月 14 日更新詢價結果。",
-   "file": "https://www.cdsj5.edu.mo/cht/images/pdf/3990/2/2026_2027%E5%AD%B8%E5%B9%B4%E9%96%B1%E8%AE%80%E6%8E%A8%E5%BB%A3-%20%E7%B4%99%E6%9C%AC%E5%9C%96%E6%9B%B8%E8%B3%BC%E7%BD%AE%E6%9B%B8%E9%9D%A2%E8%A9%A2%E5%83%B9%E5%85%AC%E5%91%8A_%E8%8B%B1%E6%96%87%E9%83%A8.pdf",
+   "file": "files/n04277ab062a.jpg",
    "label": "已公佈詢價結果",
    "closed": true,
-   "id": "n04277ab062a"
+   "id": "n04277ab062a",
+   "imgs": [
+    "files/n04277ab062a.jpg"
+   ],
+   "src": "https://www.cdsj5.edu.mo/cht/images/pdf/3990/2/2026_2027%E5%AD%B8%E5%B9%B4%E9%96%B1%E8%AE%80%E6%8E%A8%E5%BB%A3-%20%E7%B4%99%E6%9C%AC%E5%9C%96%E6%9B%B8%E8%B3%BC%E7%BD%AE%E6%9B%B8%E9%9D%A2%E8%A9%A2%E5%83%B9%E5%85%AC%E5%91%8A_%E8%8B%B1%E6%96%87%E9%83%A8.pdf"
   },
   {
    "school": "014",
@@ -2138,10 +2428,14 @@ window.BOARD={
    "title": "第二校 認識祖國、愛我中華—粵西海洋科技研學團",
    "url": "https://www.cdsj.edu.mo/zhao-biao-wen-jian/20262027%E5%AD%B8%E5%B9%B4%E8%81%96%E8%8B%A5%E7%91%9F%E6%95%99%E5%8D%80%E4%B8%AD%E5%AD%B8%E7%AC%AC%E4%BA%8C%E6%A0%A1-%E5%8F%83%E8%A8%AA%E6%88%96%E5%AD%B8%E7%BF%92%E4%BA%A4%E6%B5%81-%E8%AA%8D%E8%AD%98%E7%A5%96%E5%9C%8B%E3%80%81%E6%84%9B%E6%88%91%E4%B8%AD%E8%8F%AF%E5%85%AC%E9%96%8B%E6%8B%9B%E6%A8%99%E6%96%87%E4%BB%B6",
    "note": "報價書編號 1792627060102（SC26-1191748；M26-0005939900），3 日、約 24 人；與四川省自然與科普研學團同一公告，分項報價。交至第三校（天神巷 43 號）；12/1 中午 12:00 截標，12/2 下午 2:30 開標；12/17 判給環球國際旅行社有限公司 $57,600。",
-   "file": "https://www.cdsj.edu.mo/_files/ugd/564bd8_8bf7d0434a1146f4ba495310fdaae89c.pdf",
+   "file": "files/n0148b36b91e.jpg",
    "label": "已公佈判給結果",
    "closed": true,
-   "id": "n0148b36b91e"
+   "id": "n0148b36b91e",
+   "imgs": [
+    "files/n0148b36b91e.jpg"
+   ],
+   "src": "https://www.cdsj.edu.mo/_files/ugd/564bd8_8bf7d0434a1146f4ba495310fdaae89c.pdf"
   },
   {
    "school": "014",
@@ -2153,10 +2447,14 @@ window.BOARD={
    "title": "第二校 認識祖國、愛我中華—四川省自然與科普研學團",
    "url": "https://www.cdsj.edu.mo/zhao-biao-wen-jian/20262027%E5%AD%B8%E5%B9%B4%E8%81%96%E8%8B%A5%E7%91%9F%E6%95%99%E5%8D%80%E4%B8%AD%E5%AD%B8%E7%AC%AC%E4%BA%8C%E6%A0%A1-%E5%8F%83%E8%A8%AA%E6%88%96%E5%AD%B8%E7%BF%92%E4%BA%A4%E6%B5%81-%E8%AA%8D%E8%AD%98%E7%A5%96%E5%9C%8B%E3%80%81%E6%84%9B%E6%88%91%E4%B8%AD%E8%8F%AF%E5%85%AC%E9%96%8B%E6%8B%9B%E6%A8%99%E6%96%87%E4%BB%B6",
    "note": "報價書編號 1792627060101（SC26-1191748；M26-0005936578），6 日、約 30 人；與粵西海洋科技研學團同一公告，分項報價。交至第三校（天神巷 43 號）；12/1 中午 12:00 截標，12/2 下午 2:30 開標；12/17 判給華盛國際旅行社有限公司 $201,600。",
-   "file": "https://www.cdsj.edu.mo/_files/ugd/564bd8_8bf7d0434a1146f4ba495310fdaae89c.pdf",
+   "file": "files/n014503e6eb6.jpg",
    "label": "已公佈判給結果",
    "closed": true,
-   "id": "n014503e6eb6"
+   "id": "n014503e6eb6",
+   "imgs": [
+    "files/n014503e6eb6.jpg"
+   ],
+   "src": "https://www.cdsj.edu.mo/_files/ugd/564bd8_8bf7d0434a1146f4ba495310fdaae89c.pdf"
   },
   {
    "school": "014",
@@ -2168,8 +2466,12 @@ window.BOARD={
    "title": "第三校 認識祖國、愛我中華—韶關歷史與生態考察",
    "url": "https://www.cdsj.edu.mo/zhao-biao-wen-jian/20262027%E5%AD%B8%E5%B9%B4%E8%81%96%E8%8B%A5%E7%91%9F%E6%95%99%E5%8D%80%E4%B8%AD%E5%AD%B8%E7%AC%AC%E4%B8%89%E6%A0%A1-%E5%8F%83%E8%A8%AA%E6%88%96%E5%AD%B8%E7%BF%92%E4%BA%A4%E6%B5%81-%E8%AA%8D%E8%AD%98%E7%A5%96%E5%9C%8B%E3%80%81%E6%84%9B%E6%88%91%E4%B8%AD%E8%8F%AF%E5%85%AC%E9%96%8B%E6%8B%9B%E6%A8%99%E6%96%87%E4%BB%B6",
    "note": "招標編號 04926270603（SC26-1191704；M26-0005944965，049 校部）；2027/7/5–8，約 32 人。交至第三校（天神巷 43 號）；12/1 中午 12:00 截標，12/2 下午 2:30 開標；未見判給結果公告。",
-   "file": "https://www.cdsj.edu.mo/_files/ugd/564bd8_8efdd2951ea54ee2a6df6aefe74ee18c.pdf",
-   "id": "n0146ca8e5e9"
+   "file": "files/n0146ca8e5e9.jpg",
+   "id": "n0146ca8e5e9",
+   "imgs": [
+    "files/n0146ca8e5e9.jpg"
+   ],
+   "src": "https://www.cdsj.edu.mo/_files/ugd/564bd8_8efdd2951ea54ee2a6df6aefe74ee18c.pdf"
   },
   {
    "school": "111",
@@ -2180,7 +2482,12 @@ window.BOARD={
    "title": "體育設備供應",
    "url": "https://csse.k12.edu.mo/wp-content/uploads/2026/11/20261116.pdf",
    "note": "編號 CSSE_2627_001；親身遞交至澳門青洲收容所街35號；報價公司須在本地有營業點及提供售後保養；查詢：梁小姐 28378582。",
-   "id": "n111fd692557"
+   "id": "n111fd692557",
+   "imgs": [
+    "files/n111fd692557.jpg"
+   ],
+   "src": "https://csse.k12.edu.mo/wp-content/uploads/2026/11/20261116.pdf",
+   "file": "files/n111fd692557.jpg"
   },
   {
    "school": "096",
@@ -2190,7 +2497,12 @@ window.BOARD={
    "title": "2026-2027 中小校部 閱讀推廣（圖書購置）（書面詢價）",
    "url": "https://drive.google.com/drive/folders/1RBG5Rg6MRlJIQotlgsWkDlMt84XaTMFT?usp=sharing",
    "note": "校方標題寫「2025-2026學年」；標書存於 Google Drive 資料夾，未能讀取，截標時間待核。",
-   "id": "n0962187b1b6"
+   "id": "n0962187b1b6",
+   "imgs": [
+    "files/n0962187b1b6.jpg"
+   ],
+   "src": "",
+   "file": "files/n0962187b1b6.jpg"
   },
   {
    "school": "046",
@@ -2201,10 +2513,14 @@ window.BOARD={
    "title": "活力校園體育設備",
    "url": "https://www.chongtak.edu.mo/list-64/510",
    "note": "SC26-1191528；限獲邀公司報價，可報全部或部分項目；電郵至 manleong98@gmail.com；12 月 3 日公佈判給結果。",
-   "file": "https://www.chongtak.edu.mo/uploads/ueditor/file/20261112/1794446519956245.pdf",
+   "file": "files/n046adb11135.jpg",
    "label": "已公佈判給結果",
    "closed": true,
-   "id": "n046adb11135"
+   "id": "n046adb11135",
+   "imgs": [
+    "files/n046adb11135.jpg"
+   ],
+   "src": "https://www.chongtak.edu.mo/uploads/ueditor/file/20261112/1794446519956245.pdf"
   },
   {
    "school": "080",
@@ -2217,7 +2533,12 @@ window.BOARD={
    "note": "邀請 4 間公司報價（美心攝影器材、麗斯攝影器材行、天元專業攝錄器材、數碼暴龍）；項目 14.9.1 攝影學會購置攝影器材及 14.9.2 校園電視台小組購置設備；2026-11-24 開標結果公告、2026-12-17 判給結果：兩項均由麗斯攝影器材行獲判給。",
    "label": "已公佈判給結果",
    "closed": true,
-   "id": "n0801e241b97"
+   "id": "n0801e241b97",
+   "imgs": [
+    "files/n0801e241b97.jpg"
+   ],
+   "src": "",
+   "file": "files/n0801e241b97.jpg"
   },
   {
    "school": "087",
@@ -2229,10 +2550,14 @@ window.BOARD={
    "title": "數智體育管理系統、AI 運動驛站及體測平台",
    "url": "https://www.esp.edu.mo/Pages/%E6%8B%9B%E6%A8%99%E5%85%AC%E5%91%8A.aspx",
    "note": "大溈智慧體育管理系統一年使用權、AI 運動驛站一套、AI 體測平台兩套及配套工程；12 月 4 日上午 10 時截止、中午 12 時開標。校方其後宣佈流標，12 月重新招標；日期取自校方檔案更新時間，未列正式發佈日。",
-   "file": "https://www.esp.edu.mo/Documents/2026-2027%e6%8b%9b%e6%a8%99%e5%85%ac%e5%91%8a/2026-2027%e6%95%b8%e6%99%ba%e9%ab%94%e8%82%b2%e8%a8%ad%e5%82%99%e6%8b%9b%e6%a8%99.pdf",
+   "file": "files/n087eb81cd09.jpg",
    "label": "流標結果",
    "closed": true,
-   "id": "n087eb81cd09"
+   "id": "n087eb81cd09",
+   "imgs": [
+    "files/n087eb81cd09.jpg"
+   ],
+   "src": "https://www.esp.edu.mo/Documents/2026-2027%e6%8b%9b%e6%a8%99%e5%85%ac%e5%91%8a/2026-2027%e6%95%b8%e6%99%ba%e9%ab%94%e8%82%b2%e8%a8%ad%e5%82%99%e6%8b%9b%e6%a8%99.pdf"
   },
   {
    "school": "073",
@@ -2246,7 +2571,12 @@ window.BOARD={
    "note": "SC26-1189575；公開招標，可選擇競投全部或部分項目（決標時分項處理）；交至青洲大馬路 355 號新華夜中學總務處；開標 2026-12-01 15:30；判給日期 2026-12-08，AI+視覺學習課程及設備購置（M26-0005913826）判給藍點科普教育有限公司。",
    "label": "已公佈判給結果",
    "closed": true,
-   "id": "n073a95f8c23"
+   "id": "n073a95f8c23",
+   "imgs": [
+    "files/n073a95f8c23.jpg"
+   ],
+   "src": "https://www.xin-hua-evening.com/wordpress/wp-content/uploads/2026/11/26-27%E5%AD%B8%E5%B9%B4%E6%96%B0%E8%8F%AF%E5%A4%9C%E4%B8%AD%E5%AD%B8-%E4%BA%BA%E5%B7%A5%E6%99%BA%E8%83%BD%E5%AF%A6%E9%A9%97%E6%95%99%E5%AE%A4-%E6%8B%9B%E6%A8%99%E5%85%A7%E5%AE%B9%E5%8F%8A%E9%A0%88%E7%9F%A5.pdf",
+   "file": "files/n073a95f8c23.jpg"
   },
   {
    "school": "073",
@@ -2260,7 +2590,12 @@ window.BOARD={
    "note": "同一招標公告（SC26-1189564、SC26-1189565、SC26-1191543）4 個外訪團之一；可選擇競投全部或部分項目（決標時分項處理）；交至青洲大馬路 355 號總務處；開標 2026-12-01 15:30；判給日期 2026-12-08，本團（M26-0005926133）判給澧順（澳門）國際旅行社有限公司（90.64 分）。",
    "label": "已公佈判給結果",
    "closed": true,
-   "id": "n073e12b924d"
+   "id": "n073e12b924d",
+   "imgs": [
+    "files/n073e12b924d.jpg"
+   ],
+   "src": "https://www.xin-hua-evening.com/wordpress/wp-content/uploads/2026/11/26-27%E5%AD%B8%E5%B9%B4%E6%96%B0%E8%8F%AF%E5%A4%9C%E4%B8%AD%E5%AD%B8-%E5%8F%83%E8%A8%AA%E6%88%96%E5%AD%B8%E7%BF%92%E4%BA%A4%E6%B5%81-%E6%8B%9B%E6%A8%99%E5%85%A7%E5%AE%B9%E5%8F%8A%E9%A0%88%E7%9F%A5.pdf",
+   "file": "files/n073e12b924d.jpg"
   },
   {
    "school": "073",
@@ -2274,7 +2609,12 @@ window.BOARD={
    "note": "同一招標公告（SC26-1189564、SC26-1189565、SC26-1191543）4 個外訪團之一；可選擇競投全部或部分項目（決標時分項處理）；交至青洲大馬路 355 號總務處；開標 2026-12-01 15:30；判給日期 2026-12-08，本團（M26-0005926148）判給環球國際旅遊有限公司（91.0 分）。",
    "label": "已公佈判給結果",
    "closed": true,
-   "id": "n0738051cab8"
+   "id": "n0738051cab8",
+   "imgs": [
+    "files/n0738051cab8.jpg"
+   ],
+   "src": "https://www.xin-hua-evening.com/wordpress/wp-content/uploads/2026/11/26-27%E5%AD%B8%E5%B9%B4%E6%96%B0%E8%8F%AF%E5%A4%9C%E4%B8%AD%E5%AD%B8-%E5%8F%83%E8%A8%AA%E6%88%96%E5%AD%B8%E7%BF%92%E4%BA%A4%E6%B5%81-%E6%8B%9B%E6%A8%99%E5%85%A7%E5%AE%B9%E5%8F%8A%E9%A0%88%E7%9F%A5.pdf",
+   "file": "files/n0738051cab8.jpg"
   },
   {
    "school": "073",
@@ -2288,7 +2628,12 @@ window.BOARD={
    "note": "同一招標公告（SC26-1189564、SC26-1189565、SC26-1191543）4 個外訪團之一；可選擇競投全部或部分項目（決標時分項處理）；交至青洲大馬路 355 號總務處；開標 2026-12-01 15:30；判給日期 2026-12-08，本團（SC26-1191543／M26-0005942122）判給喜悅國際旅遊有限公司（86.25 分）。",
    "label": "已公佈判給結果",
    "closed": true,
-   "id": "n07353cf193a"
+   "id": "n07353cf193a",
+   "imgs": [
+    "files/n07353cf193a.jpg"
+   ],
+   "src": "https://www.xin-hua-evening.com/wordpress/wp-content/uploads/2026/11/26-27%E5%AD%B8%E5%B9%B4%E6%96%B0%E8%8F%AF%E5%A4%9C%E4%B8%AD%E5%AD%B8-%E5%8F%83%E8%A8%AA%E6%88%96%E5%AD%B8%E7%BF%92%E4%BA%A4%E6%B5%81-%E6%8B%9B%E6%A8%99%E5%85%A7%E5%AE%B9%E5%8F%8A%E9%A0%88%E7%9F%A5.pdf",
+   "file": "files/n07353cf193a.jpg"
   },
   {
    "school": "073",
@@ -2302,7 +2647,12 @@ window.BOARD={
    "note": "同一招標公告（SC26-1189564、SC26-1189565、SC26-1191543）4 個外訪團之一；可選擇競投全部或部分項目（決標時分項處理）；交至青洲大馬路 355 號總務處；開標 2026-12-01 15:30；判給日期 2026-12-08，本團（SC26-1191543／M26-0005942150）判給澳門葡京旅行社有限公司（89.0 分）。",
    "label": "已公佈判給結果",
    "closed": true,
-   "id": "n073414039c4"
+   "id": "n073414039c4",
+   "imgs": [
+    "files/n073414039c4.jpg"
+   ],
+   "src": "https://www.xin-hua-evening.com/wordpress/wp-content/uploads/2026/11/26-27%E5%AD%B8%E5%B9%B4%E6%96%B0%E8%8F%AF%E5%A4%9C%E4%B8%AD%E5%AD%B8-%E5%8F%83%E8%A8%AA%E6%88%96%E5%AD%B8%E7%BF%92%E4%BA%A4%E6%B5%81-%E6%8B%9B%E6%A8%99%E5%85%A7%E5%AE%B9%E5%8F%8A%E9%A0%88%E7%9F%A5.pdf",
+   "file": "files/n073414039c4.jpg"
   },
   {
    "school": "012",
@@ -2316,7 +2666,12 @@ window.BOARD={
    "note": "編號 LHP-2026-B01；須競投全部項目；可交本校圖書館或電郵 louhaup@louhau.edu.mo；判給結果 12/2 公佈（活力文化書店）。",
    "label": "已公佈判給結果",
    "closed": true,
-   "id": "n012fbb84a16"
+   "id": "n012fbb84a16",
+   "imgs": [
+    "files/n012fbb84a16.jpg"
+   ],
+   "src": "https://www.louhau.edu.mo/www/bidding/p/2026-2027%E5%AD%B8%E5%B9%B4%E5%8B%9E%E6%A0%A1%E4%B8%AD%E5%AD%B8%E9%99%84%E5%B1%AC%E5%B0%8F%E5%AD%B8-%E5%9C%96%E6%9B%B8%E8%B3%BC%E7%BD%AE%E6%9B%B8%E9%9D%A2%E8%A9%A2%E5%83%B9.pdf",
+   "file": "files/n012fbb84a16.jpg"
   },
   {
    "school": "012",
@@ -2328,7 +2683,12 @@ window.BOARD={
    "title": "活力校園體育設備（附屬小學）",
    "url": "https://www.louhau.edu.mo/www/bidding/p/2026-2027%E6%B4%BB%E5%8A%9B%E6%A0%A1%E5%9C%92--%E9%AB%94%E8%82%B2%E8%A8%AD%E5%82%99%E6%8B%9B%E6%A8%99.pdf",
    "note": "編號 SC26-1190629；招標文件列明以書面詢價方式；開標 2026-12-01 14:00。",
-   "id": "n012a28a9ddd"
+   "id": "n012a28a9ddd",
+   "imgs": [
+    "files/n012a28a9ddd.jpg"
+   ],
+   "src": "https://www.louhau.edu.mo/www/bidding/p/2026-2027%E6%B4%BB%E5%8A%9B%E6%A0%A1%E5%9C%92--%E9%AB%94%E8%82%B2%E8%A8%AD%E5%82%99%E6%8B%9B%E6%A8%99.pdf",
+   "file": "files/n012a28a9ddd.jpg"
   },
   {
    "school": "075",
@@ -2340,7 +2700,12 @@ window.BOARD={
    "note": "書面詢價文件連「26-27 書單」擬購置書單；掃描 PDF，截標時間待核。判給結果於 2026-12-03 上載。",
    "label": "已公佈判給結果",
    "closed": true,
-   "id": "n0750152fe8a"
+   "id": "n0750152fe8a",
+   "imgs": [
+    "files/n0750152fe8a.jpg"
+   ],
+   "src": "https://cdn.fuluen.edu.mo/wp-content/uploads/2026/11/20261106100259296.pdf",
+   "file": "files/n0750152fe8a.jpg"
   },
   {
    "school": "080",
@@ -2353,7 +2718,12 @@ window.BOARD={
    "note": "共 6 個行程項目（6.1.1 江西參訪團、6.1.2 貴州參訪團、6.2.1 內蒙古歷史文化自然生態學習之旅、6.2.2 大灣區珠海橫琴生態科普學習之旅、6.2.3 甘肅科普學習暨文化體驗之旅、6.4.1 山東青島五天文化學習之旅）；2026-11-26 09:30 開標；2026-12-14 及 2026-12-18 判給結果：環球國際旅遊有限公司獲判給 5 團，金時代旅遊有限公司獲判給大灣區珠海橫琴團。",
    "label": "已公佈判給結果",
    "closed": true,
-   "id": "n0801631b95b"
+   "id": "n0801631b95b",
+   "imgs": [
+    "files/n0801631b95b.jpg"
+   ],
+   "src": "",
+   "file": "files/n0801631b95b.jpg"
   },
   {
    "school": "046",
@@ -2364,10 +2734,14 @@ window.BOARD={
    "title": "教學人員學習及弘揚中國歷史文化",
    "url": "https://www.chongtak.edu.mo/list-64/507",
    "note": "2026/2027學年參訪或學習交流公開招標項目一；編號 SC26-1190164；11 月 25 日 16:30 開標；12 月 3 日公佈判給結果（page-68）。",
-   "file": "https://www.chongtak.edu.mo/uploads/ueditor/file/20261104/1793773932513809.pdf",
+   "file": "files/n04679e350d8.jpg",
    "label": "已公佈判給結果",
    "closed": true,
-   "id": "n04679e350d8"
+   "id": "n04679e350d8",
+   "imgs": [
+    "files/n04679e350d8.jpg"
+   ],
+   "src": "https://www.chongtak.edu.mo/uploads/ueditor/file/20261104/1793773932513809.pdf"
   },
   {
    "school": "046",
@@ -2378,10 +2752,14 @@ window.BOARD={
    "title": "認識祖國、愛我中華",
    "url": "https://www.chongtak.edu.mo/list-64/507",
    "note": "2026/2027學年參訪或學習交流公開招標項目二；編號 SC26-1190165；11 月 25 日 16:30 開標；12 月 3 日公佈判給結果（page-72）。",
-   "file": "https://www.chongtak.edu.mo/uploads/ueditor/file/20261104/1793773932513809.pdf",
+   "file": "files/n046069542db.jpg",
    "label": "已公佈判給結果",
    "closed": true,
-   "id": "n046069542db"
+   "id": "n046069542db",
+   "imgs": [
+    "files/n046069542db.jpg"
+   ],
+   "src": "https://www.chongtak.edu.mo/uploads/ueditor/file/20261104/1793773932513809.pdf"
   },
   {
    "school": "046",
@@ -2392,10 +2770,14 @@ window.BOARD={
    "title": "姐妹學校交流——第一類別（姐妹學校締結與交流活動）",
    "url": "https://www.chongtak.edu.mo/list-64/507",
    "note": "2026/2027學年參訪或學習交流公開招標項目三；編號 SC26-1190177；11 月 25 日 16:30 開標；12 月 3 日公佈判給結果（page-73）。",
-   "file": "https://www.chongtak.edu.mo/uploads/ueditor/file/20261104/1793773932513809.pdf",
+   "file": "files/n04653a2fdb8.jpg",
    "label": "已公佈判給結果",
    "closed": true,
-   "id": "n04653a2fdb8"
+   "id": "n04653a2fdb8",
+   "imgs": [
+    "files/n04653a2fdb8.jpg"
+   ],
+   "src": "https://www.chongtak.edu.mo/uploads/ueditor/file/20261104/1793773932513809.pdf"
   },
   {
    "school": "046",
@@ -2406,10 +2788,14 @@ window.BOARD={
    "title": "學生德育發展——校外研學活動",
    "url": "https://www.chongtak.edu.mo/list-64/508",
    "note": "編號 SC26-1190168；11 月 25 日 16:30 開標；11 月 28 日公佈判給結果。",
-   "file": "https://www.chongtak.edu.mo/uploads/ueditor/file/20261104/1793774303101331.pdf",
+   "file": "files/n0464cbef18c.jpg",
    "label": "已公佈判給結果",
    "closed": true,
-   "id": "n0464cbef18c"
+   "id": "n0464cbef18c",
+   "imgs": [
+    "files/n0464cbef18c.jpg"
+   ],
+   "src": "https://www.chongtak.edu.mo/uploads/ueditor/file/20261104/1793774303101331.pdf"
   },
   {
    "school": "168",
@@ -2420,8 +2806,12 @@ window.BOARD={
    "title": "人工智能實驗教室",
    "url": "https://www.mss.edu.mo/schoolinf/info/1473-tender2627",
    "note": "報價書編號 MSS/QUOTE/2026103001；親臨交標至中土大廈9樓；開標 2026-11-26 13:30；截至 12/24 未見結果。",
-   "file": "https://www.mss.edu.mo/images/tender/MSSQUOTE2026103001/2026-2027_SC26-11900242_%E4%BA%BA%E5%B7%A5%E6%99%BA%E8%83%BD%E5%AF%A6%E9%A9%97%E6%95%99%E5%AE%A4_%E5%85%AC%E9%96%8B%E6%8B%9B%E6%A8%99%E5%85%AC%E5%91%8A%EF%BC%88%E5%A0%B1%E5%83%B9%E6%9B%B8%E7%B7%A8%E8%99%9F%EF%BC%9AMSSQUOTE2026103001).pdf",
-   "id": "n168b781ea44"
+   "file": "files/n168b781ea44.jpg",
+   "id": "n168b781ea44",
+   "imgs": [
+    "files/n168b781ea44.jpg"
+   ],
+   "src": "https://www.mss.edu.mo/images/tender/MSSQUOTE2026103001/2026-2027_SC26-11900242_%E4%BA%BA%E5%B7%A5%E6%99%BA%E8%83%BD%E5%AF%A6%E9%A9%97%E6%95%99%E5%AE%A4_%E5%85%AC%E9%96%8B%E6%8B%9B%E6%A8%99%E5%85%AC%E5%91%8A%EF%BC%88%E5%A0%B1%E5%83%B9%E6%9B%B8%E7%B7%A8%E8%99%9F%EF%BC%9AMSSQUOTE2026103001).pdf"
   },
   {
    "school": "002",
@@ -2432,10 +2822,14 @@ window.BOARD={
    "title": "添置設備",
    "url": "https://www.puiching.edu.mo/site/2026-2027%e6%8e%a1%e8%b3%bc%e8%a8%ad%e5%82%99%e5%8f%8a%e6%9c%8d%e5%8b%99%e6%8b%9b%e6%a8%99_2611/",
    "note": "招標編號 2611 的第 1 項（共 2 項）。可部分競投，每個子項目標書放於獨立信封，交至高士德大馬路 7 號培正中學總務處。",
-   "file": "https://www.puiching.edu.mo/site/wp-content/uploads/2026/11/2026%E5%B9%B4%E5%BA%A6%E5%9F%B9%E6%AD%A3%E4%B8%AD%E5%AD%B8%E6%B7%BB%E7%BD%AE%E8%A8%AD%E5%82%99%E6%A8%99%E6%9B%B8_.pdf",
+   "file": "files/n00248ab950b.jpg",
    "label": "已公佈判給結果",
    "closed": true,
-   "id": "n00248ab950b"
+   "id": "n00248ab950b",
+   "imgs": [
+    "files/n00248ab950b.jpg"
+   ],
+   "src": "https://www.puiching.edu.mo/site/wp-content/uploads/2026/11/2026%E5%B9%B4%E5%BA%A6%E5%9F%B9%E6%AD%A3%E4%B8%AD%E5%AD%B8%E6%B7%BB%E7%BD%AE%E8%A8%AD%E5%82%99%E6%A8%99%E6%9B%B8_.pdf"
   },
   {
    "school": "002",
@@ -2446,10 +2840,14 @@ window.BOARD={
    "title": "小五級旅行",
    "url": "https://www.puiching.edu.mo/site/2026-2027%e6%8e%a1%e8%b3%bc%e8%a8%ad%e5%82%99%e5%8f%8a%e6%9c%8d%e5%8b%99%e6%8b%9b%e6%a8%99_2611/",
    "note": "招標編號 2611 的第 2 項（共 2 項）。可部分競投，每個子項目標書放於獨立信封，交至高士德大馬路 7 號培正中學總務處。",
-   "file": "https://www.puiching.edu.mo/site/wp-content/uploads/2026/11/2026-2027-%E5%B0%8F%E4%BA%94%E7%B4%9A%E6%97%85%E8%A1%8C%E6%A8%99%E6%9B%B8.pdf",
+   "file": "files/n002892d736f.jpg",
    "label": "已公佈判給結果",
    "closed": true,
-   "id": "n002892d736f"
+   "id": "n002892d736f",
+   "imgs": [
+    "files/n002892d736f.jpg"
+   ],
+   "src": "https://www.puiching.edu.mo/site/wp-content/uploads/2026/11/2026-2027-%E5%B0%8F%E4%BA%94%E7%B4%9A%E6%97%85%E8%A1%8C%E6%A8%99%E6%9B%B8.pdf"
   },
   {
    "school": "072",
@@ -2460,10 +2858,14 @@ window.BOARD={
    "title": "活力校園－購買幼稚園及小學體育用品（分校）",
    "url": "https://kwongtai.edu.mo/articles/4618",
    "note": "分校（112 校部）；編號 SC26-1191654／M26-0005925752；11/2-11/13 12:00 收標；11/10 補充參考圖片；12/9 判給結果：多數子項判給塞安古體育用品，另有子項判給新世澳體育用品及工程有限公司、龍獅運動匯。",
-   "file": "https://kwongtai.edu.mo/uploads/20262027%E5%AD%B8%E5%B9%B4_%E6%B4%BB%E5%8A%9B%E6%A0%A1%E5%9C%92%E8%B3%BC%E8%B2%B7%E5%B9%BC%E7%A8%9A%E5%9C%92%E5%8F%8A%E5%B0%8F%E5%AD%B8%E9%AB%94%E8%82%B2%E7%94%A8%E5%93%81_(112).pdf",
+   "file": "files/n0721554e187.jpg",
    "label": "已公佈判給結果",
    "closed": true,
-   "id": "n0721554e187"
+   "id": "n0721554e187",
+   "imgs": [
+    "files/n0721554e187.jpg"
+   ],
+   "src": "https://kwongtai.edu.mo/uploads/20262027%E5%AD%B8%E5%B9%B4_%E6%B4%BB%E5%8A%9B%E6%A0%A1%E5%9C%92%E8%B3%BC%E8%B2%B7%E5%B9%BC%E7%A8%9A%E5%9C%92%E5%8F%8A%E5%B0%8F%E5%AD%B8%E9%AB%94%E8%82%B2%E7%94%A8%E5%93%81_(112).pdf"
   },
   {
    "school": "072",
@@ -2474,10 +2876,14 @@ window.BOARD={
    "title": "活力校園－購買體育用品（正校）",
    "url": "https://kwongtai.edu.mo/articles/4619",
    "note": "正校（023 校部）；編號 SC26-1191025／M26-0005916940；11/2-11/13 12:00 收標；11/10 補充參考圖片；11/23 判給結果：多數子項判給塞安古體育用品，另有子項判給新世澳體育用品及工程有限公司、龍獅運動匯。",
-   "file": "https://kwongtai.edu.mo/uploads/20262027%E5%AD%B8%E5%B9%B4_%E6%B4%BB%E5%8A%9B%E6%A0%A1%E5%9C%92%E8%B3%BC%E8%B2%B7%E5%B9%BC%E7%A8%9A%E5%9C%92%E5%8F%8A%E5%B0%8F%E5%AD%B8%E9%AB%94%E8%82%B2%E7%94%A8%E5%93%81_(023).pdf",
+   "file": "files/n072d237474f.jpg",
    "label": "已公佈判給結果",
    "closed": true,
-   "id": "n072d237474f"
+   "id": "n072d237474f",
+   "imgs": [
+    "files/n072d237474f.jpg"
+   ],
+   "src": "https://kwongtai.edu.mo/uploads/20262027%E5%AD%B8%E5%B9%B4_%E6%B4%BB%E5%8A%9B%E6%A0%A1%E5%9C%92%E8%B3%BC%E8%B2%B7%E5%B9%BC%E7%A8%9A%E5%9C%92%E5%8F%8A%E5%B0%8F%E5%AD%B8%E9%AB%94%E8%82%B2%E7%94%A8%E5%93%81_(023).pdf"
   },
   {
    "school": "072",
@@ -2488,10 +2894,14 @@ window.BOARD={
    "title": "續用雲服務（正校）",
    "url": "https://kwongtai.edu.mo/articles/4613",
    "note": "正校（023 校部）；項目序號 14.4.2／M26-0005919315；續用校務系統主機雲服務 1 項/年；11/23 09:00 開標；12/7 判給澳門電訊股份有限公司 MOP 42,048（76 分）。",
-   "file": "https://kwongtai.edu.mo/uploads/023公開招標_2627校舍興建與修葺及設備購置資訊設備_招標文件及附件一.pdf",
+   "file": "files/n0725b49fb79.jpg",
    "label": "已公佈判給結果",
    "closed": true,
-   "id": "n0725b49fb79"
+   "id": "n0725b49fb79",
+   "imgs": [
+    "files/n0725b49fb79.jpg"
+   ],
+   "src": "https://kwongtai.edu.mo/uploads/023公開招標_2627校舍興建與修葺及設備購置資訊設備_招標文件及附件一.pdf"
   },
   {
    "school": "072",
@@ -2502,10 +2912,14 @@ window.BOARD={
    "title": "教師手提電腦（正校）",
    "url": "https://kwongtai.edu.mo/articles/4613",
    "note": "正校（023 校部）；項目序號 14.4.5／M26-0005947633；教師手提電腦 1 台；11/23 09:00 開標；12/7 判給結果：沒有公司投標（流標），12/10 重新公開招標。",
-   "file": "https://kwongtai.edu.mo/uploads/023公開招標_2627校舍興建與修葺及設備購置資訊設備_招標文件及附件一.pdf",
+   "file": "files/n072f88421f7.jpg",
    "label": "流標結果",
    "closed": true,
-   "id": "n072f88421f7"
+   "id": "n072f88421f7",
+   "imgs": [
+    "files/n072f88421f7.jpg"
+   ],
+   "src": "https://kwongtai.edu.mo/uploads/023公開招標_2627校舍興建與修葺及設備購置資訊設備_招標文件及附件一.pdf"
   },
   {
    "school": "072",
@@ -2516,10 +2930,14 @@ window.BOARD={
    "title": "購置學生共用設備（正校）",
    "url": "https://kwongtai.edu.mo/articles/4613",
    "note": "正校（023 校部）；項目序號 14.4.6／M26-0005947638；學生電腦 5 台、顯示器 5 台、學生手提電腦 8 台、平板電腦 2 台、觸控筆 2 支、Corel Draw 1 套；11/23 09:00 開標；12/7 判給結果：沒有公司投標（流標），12/10 重新公開招標。",
-   "file": "https://kwongtai.edu.mo/uploads/023公開招標_2627校舍興建與修葺及設備購置資訊設備_招標文件及附件一.pdf",
+   "file": "files/n072be901a8e.jpg",
    "label": "流標結果",
    "closed": true,
-   "id": "n072be901a8e"
+   "id": "n072be901a8e",
+   "imgs": [
+    "files/n072be901a8e.jpg"
+   ],
+   "src": "https://kwongtai.edu.mo/uploads/023公開招標_2627校舍興建與修葺及設備購置資訊設備_招標文件及附件一.pdf"
   },
   {
    "school": "072",
@@ -2530,10 +2948,14 @@ window.BOARD={
    "title": "教學人員手提電腦－更新（分校）",
    "url": "https://kwongtai.edu.mo/articles/4614",
    "note": "分校（112 校部）；項目序號 14.6.1／M26-0005928511；教學人員手提電腦 7 台等；11/23 15:00 分校開標；12/8 判給卓越科技有限公司（92.33 分）。",
-   "file": "https://kwongtai.edu.mo/uploads/112公開招標_2627校舍興建與修葺及設備購置資訊設備_招標文件及附件一.pdf",
+   "file": "files/n072263d76aa.jpg",
    "label": "已公佈判給結果",
    "closed": true,
-   "id": "n072263d76aa"
+   "id": "n072263d76aa",
+   "imgs": [
+    "files/n072263d76aa.jpg"
+   ],
+   "src": "https://kwongtai.edu.mo/uploads/112公開招標_2627校舍興建與修葺及設備購置資訊設備_招標文件及附件一.pdf"
   },
   {
    "school": "072",
@@ -2544,10 +2966,14 @@ window.BOARD={
    "title": "儲存設備－硬碟（分校）",
    "url": "https://kwongtai.edu.mo/articles/4614",
    "note": "分校（112 校部）；項目序號 14.6.3／M26-0005928629；6TB 硬碟 3 個及 1.8TB 硬碟 2 個等；11/23 15:00 分校開標；12/8 判給國豐網絡工程有限公司（94 分）。",
-   "file": "https://kwongtai.edu.mo/uploads/112公開招標_2627校舍興建與修葺及設備購置資訊設備_招標文件及附件一.pdf",
+   "file": "files/n072d43e35d8.jpg",
    "label": "已公佈判給結果",
    "closed": true,
-   "id": "n072d43e35d8"
+   "id": "n072d43e35d8",
+   "imgs": [
+    "files/n072d43e35d8.jpg"
+   ],
+   "src": "https://kwongtai.edu.mo/uploads/112公開招標_2627校舍興建與修葺及設備購置資訊設備_招標文件及附件一.pdf"
   },
   {
    "school": "072",
@@ -2558,10 +2984,14 @@ window.BOARD={
    "title": "更換互動顯示屏（分校）",
    "url": "https://kwongtai.edu.mo/articles/4614",
    "note": "分校（112 校部）；項目序號 14.6.4／M26-0005928641；75 吋互動顯示屏／電子白板；11/23 15:00 分校開標；12/8 判給振豐工程有限公司（92 分）。",
-   "file": "https://kwongtai.edu.mo/uploads/112公開招標_2627校舍興建與修葺及設備購置資訊設備_招標文件及附件一.pdf",
+   "file": "files/n072c181676b.jpg",
    "label": "已公佈判給結果",
    "closed": true,
-   "id": "n072c181676b"
+   "id": "n072c181676b",
+   "imgs": [
+    "files/n072c181676b.jpg"
+   ],
+   "src": "https://kwongtai.edu.mo/uploads/112公開招標_2627校舍興建與修葺及設備購置資訊設備_招標文件及附件一.pdf"
   },
   {
    "school": "072",
@@ -2572,10 +3002,14 @@ window.BOARD={
    "title": "UPS 更換（分校）",
    "url": "https://kwongtai.edu.mo/articles/4614",
    "note": "分校（112 校部）；項目序號 14.6.5／M26-0005928654；UPS 更換（B 座電腦室、A 座行政）；11/23 15:00 分校開標；12/8 判給振豐工程有限公司（92.66 分）。",
-   "file": "https://kwongtai.edu.mo/uploads/112公開招標_2627校舍興建與修葺及設備購置資訊設備_招標文件及附件一.pdf",
+   "file": "files/n07249cbfb7d.jpg",
    "label": "已公佈判給結果",
    "closed": true,
-   "id": "n07249cbfb7d"
+   "id": "n07249cbfb7d",
+   "imgs": [
+    "files/n07249cbfb7d.jpg"
+   ],
+   "src": "https://kwongtai.edu.mo/uploads/112公開招標_2627校舍興建與修葺及設備購置資訊設備_招標文件及附件一.pdf"
   },
   {
    "school": "072",
@@ -2586,10 +3020,14 @@ window.BOARD={
    "title": "無線網絡優化（分校）",
    "url": "https://kwongtai.edu.mo/articles/4614",
    "note": "分校（112 校部）；項目序號 14.6.7／M26-0005928712；須出席 11/3 16:40 場地考察；11/23 15:00 分校開標；12/8 判給通訊科技網絡有限公司（88.43 分）。",
-   "file": "https://kwongtai.edu.mo/uploads/112公開招標_2627校舍興建與修葺及設備購置資訊設備_招標文件及附件一.pdf",
+   "file": "files/n072e460f1f5.jpg",
    "label": "已公佈判給結果",
    "closed": true,
-   "id": "n072e460f1f5"
+   "id": "n072e460f1f5",
+   "imgs": [
+    "files/n072e460f1f5.jpg"
+   ],
+   "src": "https://kwongtai.edu.mo/uploads/112公開招標_2627校舍興建與修葺及設備購置資訊設備_招標文件及附件一.pdf"
   },
   {
    "school": "072",
@@ -2600,10 +3038,14 @@ window.BOARD={
    "title": "更換 MDM 管理設備（分校）",
    "url": "https://kwongtai.edu.mo/articles/4614",
    "note": "分校（112 校部）；項目序號 14.6.8／M26-0005928960；更換 MDM 管理設備；11/23 15:00 分校開標；12/8 判給卓越科技有限公司（79.66 分）。",
-   "file": "https://kwongtai.edu.mo/uploads/112公開招標_2627校舍興建與修葺及設備購置資訊設備_招標文件及附件一.pdf",
+   "file": "files/n072307c26d6.jpg",
    "label": "已公佈判給結果",
    "closed": true,
-   "id": "n072307c26d6"
+   "id": "n072307c26d6",
+   "imgs": [
+    "files/n072307c26d6.jpg"
+   ],
+   "src": "https://kwongtai.edu.mo/uploads/112公開招標_2627校舍興建與修葺及設備購置資訊設備_招標文件及附件一.pdf"
   },
   {
    "school": "072",
@@ -2614,10 +3056,14 @@ window.BOARD={
    "title": "多功能影印機（分校）",
    "url": "https://kwongtai.edu.mo/articles/4614",
    "note": "分校（112 校部）；項目序號 14.6.9／M26-0005929609；多功能影印機；11/23 15:00 分校開標；12/8 判給佳盛建築工程有限公司（92 分）。",
-   "file": "https://kwongtai.edu.mo/uploads/112公開招標_2627校舍興建與修葺及設備購置資訊設備_招標文件及附件一.pdf",
+   "file": "files/n072beb70c50.jpg",
    "label": "已公佈判給結果",
    "closed": true,
-   "id": "n072beb70c50"
+   "id": "n072beb70c50",
+   "imgs": [
+    "files/n072beb70c50.jpg"
+   ],
+   "src": "https://kwongtai.edu.mo/uploads/112公開招標_2627校舍興建與修葺及設備購置資訊設備_招標文件及附件一.pdf"
   },
   {
    "school": "072",
@@ -2628,10 +3074,14 @@ window.BOARD={
    "title": "更換廣播系統（分校）",
    "url": "https://kwongtai.edu.mo/articles/4614",
    "note": "分校（112 校部）；項目序號 14.8.1／M26-0005928869；須出席 11/3 16:40 場地考察；11/23 15:00 分校開標；12/8 判給振豐工程有限公司（92.33 分）。",
-   "file": "https://kwongtai.edu.mo/uploads/112公開招標_2627校舍興建與修葺及設備購置資訊設備_招標文件及附件一.pdf",
+   "file": "files/n072ad552d40.jpg",
    "label": "已公佈判給結果",
    "closed": true,
-   "id": "n072ad552d40"
+   "id": "n072ad552d40",
+   "imgs": [
+    "files/n072ad552d40.jpg"
+   ],
+   "src": "https://kwongtai.edu.mo/uploads/112公開招標_2627校舍興建與修葺及設備購置資訊設備_招標文件及附件一.pdf"
   },
   {
    "school": "108",
@@ -2642,10 +3092,14 @@ window.BOARD={
    "title": "閱讀推廣圖書購置（附屬英才學校，第一期）",
    "url": "https://houkong.edu.mo/psa/announcement/1226",
    "note": "可選全部或部分項目；原文寫「上午 12 時」，僅列日期。11 月 20 日公佈判給結果，三份書單分別判給星光書店、珠新圖書及一書齋。",
-   "file": "https://houkong.edu.mo/psa/uploads/ueditor/file/20261030/1793329467541763.pdf",
+   "file": "files/n108838b773a.jpg",
    "label": "已公佈判給結果",
    "closed": true,
-   "id": "n108838b773a"
+   "id": "n108838b773a",
+   "imgs": [
+    "files/n108838b773a.jpg"
+   ],
+   "src": "https://houkong.edu.mo/psa/uploads/ueditor/file/20261030/1793329467541763.pdf"
   },
   {
    "school": "066",
@@ -2656,10 +3110,14 @@ window.BOARD={
    "title": "參訪或學習交流行程規劃及組織服務",
    "url": "https://www.ricci.edu.mo/037%e6%a0%a1%e9%83%a8-004-2627-037171ricci-%e5%88%a9%e7%91%aa%e7%ab%87%e4%b8%ad%e5%ad%b8%e5%8f%8a%e5%88%a9%e7%91%aa%e7%ab%87%e4%b8%ad%e5%ad%b8%e9%99%84%e5%b1%ac%e5%b0%8f%e5%ad%b8%e6%9a%a8%e5%b9%bc/",
    "note": "編號 004-2627-037171RICCI；037 及 171 校部；限具旅遊局旅行社准照公司；開標 2026-11-25 10:30；11/30 公佈開標結果。",
-   "file": "https://www.ricci.edu.mo/wp-content/uploads/2026/10/004-2627-037171RICCI-%E5%88%A9%E7%91%AA%E7%AB%87%E4%B8%AD%E5%AD%B8%E5%8F%8A%E5%88%A9%E7%91%AA%E7%AB%87%E4%B8%AD%E5%AD%B8%E9%99%84%E5%B1%AC%E5%B0%8F%E5%AD%B8%E6%9A%A8%E5%B9%BC%E7%A8%9A%E5%9C%92-%E5%8F%83%E8%A8%AA%E5%8F%8A%E5%AD%B8%E7%BF%92%E4%BA%A4%E6%B5%81_%E5%85%AC%E9%96%8B%E6%8B%9B%E6%A8%99_%E5%85%AC%E5%91%8A.pdf",
+   "file": "files/n0668a994d27.jpg",
    "label": "已公佈開標結果",
    "closed": true,
-   "id": "n0668a994d27"
+   "id": "n0668a994d27",
+   "imgs": [
+    "files/n0668a994d27.jpg"
+   ],
+   "src": "https://www.ricci.edu.mo/wp-content/uploads/2026/10/004-2627-037171RICCI-%E5%88%A9%E7%91%AA%E7%AB%87%E4%B8%AD%E5%AD%B8%E5%8F%8A%E5%88%A9%E7%91%AA%E7%AB%87%E4%B8%AD%E5%AD%B8%E9%99%84%E5%B1%AC%E5%B0%8F%E5%AD%B8%E6%9A%A8%E5%B9%BC%E7%A8%9A%E5%9C%92-%E5%8F%83%E8%A8%AA%E5%8F%8A%E5%AD%B8%E7%BF%92%E4%BA%A4%E6%B5%81_%E5%85%AC%E9%96%8B%E6%8B%9B%E6%A8%99_%E5%85%AC%E5%91%8A.pdf"
   },
   {
    "school": "066",
@@ -2670,10 +3128,14 @@ window.BOARD={
    "title": "校舍修葺工程（037 校部）",
    "url": "https://www.ricci.edu.mo/037%e6%a0%a1%e9%83%a8-001-2627-037ricci-%e5%88%a9%e7%91%aa%e7%ab%87%e4%b8%ad%e5%ad%b8_%e6%a0%a1%e8%88%8d%e4%bf%ae%e8%91%ba%e5%8f%8a%e8%a8%ad%e5%82%99%e8%b3%bc%e7%bd%ae-%e6%a0%a1%e8%88%8d%e4%bf%ae/",
    "note": "編號 001-2627-037RICCI；限已開業及商業登記公司；現場視察 11/3 17:00；開標 2026-11-25 09:30；12/10 公佈判給結果（廣裕建築工程有限公司）。11/4 曾補充修改招標文件。",
-   "file": "https://www.ricci.edu.mo/wp-content/uploads/2026/10/001-2627-037RICCI-%E5%88%A9%E7%91%AA%E7%AB%87%E4%B8%AD%E5%AD%B8_%E6%A0%A1%E8%88%8D%E4%BF%AE%E8%91%BA%E5%8F%8A%E8%A8%AD%E5%82%99%E8%B3%BC%E7%BD%AE-%E6%A0%A1%E8%88%8D%E4%BF%AE%E8%91%BA___%E5%85%AC%E5%91%8A.pdf",
+   "file": "files/n066eb3788b0.jpg",
    "label": "已公佈判給結果",
    "closed": true,
-   "id": "n066eb3788b0"
+   "id": "n066eb3788b0",
+   "imgs": [
+    "files/n066eb3788b0.jpg"
+   ],
+   "src": "https://www.ricci.edu.mo/wp-content/uploads/2026/10/001-2627-037RICCI-%E5%88%A9%E7%91%AA%E7%AB%87%E4%B8%AD%E5%AD%B8_%E6%A0%A1%E8%88%8D%E4%BF%AE%E8%91%BA%E5%8F%8A%E8%A8%AD%E5%82%99%E8%B3%BC%E7%BD%AE-%E6%A0%A1%E8%88%8D%E4%BF%AE%E8%91%BA___%E5%85%AC%E5%91%8A.pdf"
   },
   {
    "school": "090",
@@ -2684,10 +3146,14 @@ window.BOARD={
    "title": "香港故宮文化博物館及生態露營兩日一夜行程",
    "url": "https://www.edjp.edu.mo/%e6%a0%a1%e5%9c%92%e8%b3%87%e8%a8%8a/%e8%a9%a2%e5%83%b9%e5%8f%8a%e6%8b%9b%e6%a8%99/",
    "note": "EDJP2627Q001「認識祖國、愛我中華」——「愛我中華．親近自然」博物館與生態露營體驗計劃；2026 年 12 月 11 至 12 日，學生 36 人及教師 4 人，須到香港故宮文化博物館、大灘郊遊徑健行並於大灘營地露營。交至氹仔嘉路士米耶馬路聖善學校；招標文件所載開標日為 12 月 17 日，校網 11 月 17 日公佈開標結果（3 份標書）、11 月 18 日判給 VT 旅行社 MOP44,800。",
-   "file": "https://www.edjp.edu.mo/wp-content/uploads/2026/10/26-27%E5%85%AC%E9%96%8B%E6%8B%9B%E6%A8%99%E6%96%87%E4%BB%B6_%E8%AA%8D%E8%AD%98%E7%A5%96%E5%9C%8B%E3%80%81%E6%84%9B%E6%88%91%E4%B8%AD%E8%8F%AF.pdf",
+   "file": "files/n09066c3cf96.jpg",
    "label": "已公佈判給結果",
    "closed": true,
-   "id": "n09066c3cf96"
+   "id": "n09066c3cf96",
+   "imgs": [
+    "files/n09066c3cf96.jpg"
+   ],
+   "src": "https://www.edjp.edu.mo/wp-content/uploads/2026/10/26-27%E5%85%AC%E9%96%8B%E6%8B%9B%E6%A8%99%E6%96%87%E4%BB%B6_%E8%AA%8D%E8%AD%98%E7%A5%96%E5%9C%8B%E3%80%81%E6%84%9B%E6%88%91%E4%B8%AD%E8%8F%AF.pdf"
   },
   {
    "school": "061",
@@ -2698,10 +3164,14 @@ window.BOARD={
    "title": "閱讀推廣圖書購置（中小校部 120）",
    "url": "https://fctweb.org/2024/index.php/tenderinfo/2026-2027xue-nian-zhao-biao/26-07-32",
    "note": "120 校部（中小學）435 項圖書，可作部分或全部報價；可親臨氹仔布拉干薩街 463 號或電郵至 fct@fct.edu.mo；開標 2026-11-17，甄選 2026-11-24；2026-12-04 公佈判給結果：活力文化書店 394 項、星光書店 22 項、珠新圖書 1 項。",
-   "file": "https://fctweb.org/2024/index.php/component/attachments?task=download&id=125",
+   "file": "files/n0618686ecd3.jpg",
    "label": "已公佈判給結果",
    "closed": true,
-   "id": "n0618686ecd3"
+   "id": "n0618686ecd3",
+   "imgs": [
+    "files/n0618686ecd3.jpg"
+   ],
+   "src": "https://fctweb.org/2024/index.php/component/attachments?task=download&id=125"
   },
   {
    "school": "061",
@@ -2712,10 +3182,14 @@ window.BOARD={
    "title": "閱讀推廣圖書購置（分校 011）",
    "url": "https://fctweb.org/2024/index.php/tenderinfo/2026-2027xue-nian-zhao-biao/26-07-32",
    "note": "011 校部（幼稚園）101 項圖書，可作部分或全部報價；可親臨氹仔布拉干薩街 463 號或電郵至 fct@fct.edu.mo；開標 2026-11-17，甄選 2026-11-24；2026-12-04 公佈判給結果：活力文化書店 2 項、星光書店 96 項。",
-   "file": "https://fctweb.org/2024/index.php/component/attachments?task=download&id=123",
+   "file": "files/n061fdafad19.jpg",
    "label": "已公佈判給結果",
    "closed": true,
-   "id": "n061fdafad19"
+   "id": "n061fdafad19",
+   "imgs": [
+    "files/n061fdafad19.jpg"
+   ],
+   "src": "https://fctweb.org/2024/index.php/component/attachments?task=download&id=123"
   },
   {
    "school": "110",
@@ -2727,10 +3201,14 @@ window.BOARD={
    "title": "閱讀推廣圖書購置",
    "url": "https://www.dbyw.edu.mo/?page_id=40112&lang=zh",
    "note": "標書未列公告日，日期取自校方文件更新時間；須帶公司印章交至校務處（圖書館古小姐）；11/20 判給星光書店有限公司。",
-   "file": "https://www.dbyw.edu.mo/wp-content/uploads/2026/10/2026-2027%E5%AD%B8%E5%B9%B4-%E9%96%B1%E8%AE%80%E6%8E%A8%E5%BB%A3%E5%9C%96%E6%9B%B8%E8%B3%BC%E7%BD%AE%E6%9B%B8%E9%9D%A2%E8%A9%A2%E5%83%B9%E6%96%87%E4%BB%B6.pdf",
+   "file": "files/n1101063e034.jpg",
    "label": "已公佈判給結果",
    "closed": true,
-   "id": "n1101063e034"
+   "id": "n1101063e034",
+   "imgs": [
+    "files/n1101063e034.jpg"
+   ],
+   "src": "https://www.dbyw.edu.mo/wp-content/uploads/2026/10/2026-2027%E5%AD%B8%E5%B9%B4-%E9%96%B1%E8%AE%80%E6%8E%A8%E5%BB%A3%E5%9C%96%E6%9B%B8%E8%B3%BC%E7%BD%AE%E6%9B%B8%E9%9D%A2%E8%A9%A2%E5%83%B9%E6%96%87%E4%BB%B6.pdf"
   },
   {
    "school": "005",
@@ -2744,7 +3222,12 @@ window.BOARD={
    "note": "限受邀旅行社報價；共 3 團（廣州嶺南學院學習交流團 M26-0005984814、走訪長征路線學習交流團 M26-0005984817、中華文化學習交流團（開平）M26-0005984820），每團須獨立填寫報價表；2026-11-06 16:30 開標；2026-11-09 公佈書面詢價判給結果。",
    "label": "已公佈判給結果",
    "closed": true,
-   "id": "n00545b9bea5"
+   "id": "n00545b9bea5",
+   "imgs": [
+    "files/n00545b9bea5.jpg"
+   ],
+   "src": "http://www.lingnan.edu.mo/2026-2027%20%E5%B6%BA%E5%8D%97%E4%B8%AD%E5%AD%B8%20-%20%E6%95%99%E5%B8%AB%E6%A0%A1%E6%9C%AC%E5%9F%B9%E8%A8%93%20-%20%E6%9B%B8%E9%9D%A2%E8%A9%A2%E5%83%B9.pdf",
+   "file": "files/n00545b9bea5.jpg"
   },
   {
    "school": "083",
@@ -2755,10 +3238,14 @@ window.BOARD={
    "title": "中文圖書購置",
    "url": "https://www.edsf.edu.mo/index.php?id=4251",
    "note": "2026/2027 學年學校發展計劃圖書購置項目（中文圖書）；書單見附件《中文圖書訂購書單_BKC2601.xlsx》，11 月 13 日下午 5 時截止；11 月 26 日已公佈甄選結果。",
-   "file": "https://www.edsf.edu.mo/data/upload/image/20261104/1793764243466225.xlsx",
+   "file": "files/n0838630024f.jpg",
    "label": "已公佈甄選結果",
    "closed": true,
-   "id": "n0838630024f"
+   "id": "n0838630024f",
+   "imgs": [
+    "files/n0838630024f.jpg"
+   ],
+   "src": "https://www.edsf.edu.mo/data/upload/image/20261104/1793764243466225.xlsx"
   },
   {
    "school": "168",
@@ -2769,8 +3256,12 @@ window.BOARD={
    "title": "其他設備（特別室）（第一次書面詢價）",
    "url": "https://www.mss.edu.mo/schoolinf/info/1473-tender2627",
    "note": "報價書編號 MSS/QUOTE/2026102001；以書面報價邀請書邀請公司報價，電郵 mssedu88@gmail.com；可整批或分批考慮；截至 12/24 未見結果。",
-   "file": "https://www.mss.edu.mo/images/tender/2026102001/2026-2027_%E6%A0%A1%E8%88%8D%E8%88%88%E5%BB%BA%E8%88%87%E4%BF%AE%E8%91%BA%E5%8F%8A%E8%A8%AD%E5%82%99%E8%B3%BC%E7%BD%AE%20-%20[SC26-1189330]%E5%85%B6%E4%BB%96%E8%A8%AD%E5%82%99(%E7%89%B9%E5%88%A5%E5%AE%A4)_%E6%9B%B8%E9%9D%A2%E8%A9%A2%E5%83%B9%E9%82%80%E8%AB%8B%E6%9B%B8.pdf",
-   "id": "n1689c17db08"
+   "file": "files/n1689c17db08.jpg",
+   "id": "n1689c17db08",
+   "imgs": [
+    "files/n1689c17db08.jpg"
+   ],
+   "src": "https://www.mss.edu.mo/images/tender/2026102001/2026-2027_%E6%A0%A1%E8%88%8D%E8%88%88%E5%BB%BA%E8%88%87%E4%BF%AE%E8%91%BA%E5%8F%8A%E8%A8%AD%E5%82%99%E8%B3%BC%E7%BD%AE%20-%20[SC26-1189330]%E5%85%B6%E4%BB%96%E8%A8%AD%E5%82%99(%E7%89%B9%E5%88%A5%E5%AE%A4)_%E6%9B%B8%E9%9D%A2%E8%A9%A2%E5%83%B9%E9%82%80%E8%AB%8B%E6%9B%B8.pdf"
   },
   {
    "school": "087",
@@ -2782,10 +3273,14 @@ window.BOARD={
    "title": "小學生順德歷史文化及科普學習一天團",
    "url": "https://www.esp.edu.mo/Pages/%E6%8B%9B%E6%A8%99%E5%85%AC%E5%91%8A.aspx",
    "note": "M26-0005925578；2027 年 3 月 13 日，小學生 40 人及老師 4 人（西海抗日烈士陵園、順德自然科學館、嶺南和園）。與順德、中山、雲南、重慶四團同一公告（SP-2026/27003），交至黑沙環斜路 12–14 號會計部，11 月 12 日上午 10 時截止、中午 12 時開標，已公佈中標結果。",
-   "file": "https://www.esp.edu.mo/Documents/2026-2027%e6%8b%9b%e6%a8%99%e5%85%ac%e5%91%8a/%e5%8f%83%e8%a8%aa%e6%88%96%e5%ad%b8%e7%bf%92%e4%ba%a4%e6%b5%81%e6%b4%bb%e5%8b%95%e6%8b%9b%e6%a8%99%e5%bb%a3%e5%91%8a.pdf",
+   "file": "files/n087defac74d.jpg",
    "label": "已公佈中標結果",
    "closed": true,
-   "id": "n087defac74d"
+   "id": "n087defac74d",
+   "imgs": [
+    "files/n087defac74d.jpg"
+   ],
+   "src": "https://www.esp.edu.mo/Documents/2026-2027%e6%8b%9b%e6%a8%99%e5%85%ac%e5%91%8a/%e5%8f%83%e8%a8%aa%e6%88%96%e5%ad%b8%e7%bf%92%e4%ba%a4%e6%b5%81%e6%b4%bb%e5%8b%95%e6%8b%9b%e6%a8%99%e5%bb%a3%e5%91%8a.pdf"
   },
   {
    "school": "087",
@@ -2797,10 +3292,14 @@ window.BOARD={
    "title": "小學生中山歷史文化及農耕體驗一天團",
    "url": "https://www.esp.edu.mo/Pages/%E6%8B%9B%E6%A8%99%E5%85%AC%E5%91%8A.aspx",
    "note": "M26-0005925650；2027 年 1 月 23 日，小學生 40 人及老師 4 人（孫中山故居紀念館、左步村泉記生態農莊）。與順德、中山、雲南、重慶四團同一公告（SP-2026/27003），交至黑沙環斜路 12–14 號會計部，11 月 12 日上午 10 時截止、中午 12 時開標，已公佈中標結果。",
-   "file": "https://www.esp.edu.mo/Documents/2026-2027%e6%8b%9b%e6%a8%99%e5%85%ac%e5%91%8a/%e5%8f%83%e8%a8%aa%e6%88%96%e5%ad%b8%e7%bf%92%e4%ba%a4%e6%b5%81%e6%b4%bb%e5%8b%95%e6%8b%9b%e6%a8%99%e5%bb%a3%e5%91%8a.pdf",
+   "file": "files/n08791e18aeb.jpg",
    "label": "已公佈中標結果",
    "closed": true,
-   "id": "n08791e18aeb"
+   "id": "n08791e18aeb",
+   "imgs": [
+    "files/n08791e18aeb.jpg"
+   ],
+   "src": "https://www.esp.edu.mo/Documents/2026-2027%e6%8b%9b%e6%a8%99%e5%85%ac%e5%91%8a/%e5%8f%83%e8%a8%aa%e6%88%96%e5%ad%b8%e7%bf%92%e4%ba%a4%e6%b5%81%e6%b4%bb%e5%8b%95%e6%8b%9b%e6%a8%99%e5%bb%a3%e5%91%8a.pdf"
   },
   {
    "school": "087",
@@ -2812,10 +3311,14 @@ window.BOARD={
    "title": "教學人員雲南考察之旅",
    "url": "https://www.esp.edu.mo/Pages/%E6%8B%9B%E6%A8%99%E5%85%AC%E5%91%8A.aspx",
    "note": "M26-0005929887；2026 年 12 月 3 至 7 日（五天），教學人員 20–25 人，行程西雙版納。與順德、中山、雲南、重慶四團同一公告（SP-2026/27003），交至黑沙環斜路 12–14 號會計部，11 月 12 日上午 10 時截止、中午 12 時開標，已公佈中標結果。",
-   "file": "https://www.esp.edu.mo/Documents/2026-2027%e6%8b%9b%e6%a8%99%e5%85%ac%e5%91%8a/%e5%8f%83%e8%a8%aa%e6%88%96%e5%ad%b8%e7%bf%92%e4%ba%a4%e6%b5%81%e6%b4%bb%e5%8b%95%e6%8b%9b%e6%a8%99%e5%bb%a3%e5%91%8a.pdf",
+   "file": "files/n087868575fd.jpg",
    "label": "已公佈中標結果",
    "closed": true,
-   "id": "n087868575fd"
+   "id": "n087868575fd",
+   "imgs": [
+    "files/n087868575fd.jpg"
+   ],
+   "src": "https://www.esp.edu.mo/Documents/2026-2027%e6%8b%9b%e6%a8%99%e5%85%ac%e5%91%8a/%e5%8f%83%e8%a8%aa%e6%88%96%e5%ad%b8%e7%bf%92%e4%ba%a4%e6%b5%81%e6%b4%bb%e5%8b%95%e6%8b%9b%e6%a8%99%e5%bb%a3%e5%91%8a.pdf"
   },
   {
    "school": "087",
@@ -2827,10 +3330,14 @@ window.BOARD={
    "title": "重慶文化考察",
    "url": "https://www.esp.edu.mo/Pages/%E6%8B%9B%E6%A8%99%E5%85%AC%E5%91%8A.aspx",
    "note": "M26-0005917741；2027 年 1 月 14 至 18 日，25 名教學人員，行程重慶。與順德、中山、雲南、重慶四團同一公告（SP-2026/27003），交至黑沙環斜路 12–14 號會計部，11 月 12 日上午 10 時截止、中午 12 時開標，已公佈中標結果。",
-   "file": "https://www.esp.edu.mo/Documents/2026-2027%e6%8b%9b%e6%a8%99%e5%85%ac%e5%91%8a/%e5%8f%83%e8%a8%aa%e6%88%96%e5%ad%b8%e7%bf%92%e4%ba%a4%e6%b5%81%e6%b4%bb%e5%8b%95%e6%8b%9b%e6%a8%99%e5%bb%a3%e5%91%8a.pdf",
+   "file": "files/n0870b1a43b9.jpg",
    "label": "已公佈中標結果",
    "closed": true,
-   "id": "n0870b1a43b9"
+   "id": "n0870b1a43b9",
+   "imgs": [
+    "files/n0870b1a43b9.jpg"
+   ],
+   "src": "https://www.esp.edu.mo/Documents/2026-2027%e6%8b%9b%e6%a8%99%e5%85%ac%e5%91%8a/%e5%8f%83%e8%a8%aa%e6%88%96%e5%ad%b8%e7%bf%92%e4%ba%a4%e6%b5%81%e6%b4%bb%e5%8b%95%e6%8b%9b%e6%a8%99%e5%bb%a3%e5%91%8a.pdf"
   },
   {
    "school": "046",
@@ -2841,10 +3348,14 @@ window.BOARD={
    "title": "資訊設備購置",
    "url": "https://www.chongtak.edu.mo/list-64/502",
    "note": "SC26-1190225；須帶同公章親臨漁翁街 90 號遞交；11 月 7 日 11:30 開標；11 月 17 日公佈判給結果。",
-   "file": "https://www.chongtak.edu.mo/uploads/ueditor/file/20261015/1792045086812213.pdf",
+   "file": "files/n0467d800365.jpg",
    "label": "已公佈判給結果",
    "closed": true,
-   "id": "n0467d800365"
+   "id": "n0467d800365",
+   "imgs": [
+    "files/n0467d800365.jpg"
+   ],
+   "src": "https://www.chongtak.edu.mo/uploads/ueditor/file/20261015/1792045086812213.pdf"
   },
   {
    "school": "046",
@@ -2855,10 +3366,14 @@ window.BOARD={
    "title": "人工智能實驗教室",
    "url": "https://www.chongtak.edu.mo/list-64/501",
    "note": "SC26-1190175；須帶同公章親臨漁翁街 90 號遞交；11 月 7 日 11:30 開標；11 月 17 日公佈判給結果。",
-   "file": "https://www.chongtak.edu.mo/uploads/ueditor/file/20261015/1792045027948555.pdf",
+   "file": "files/n04622db22d7.jpg",
    "label": "已公佈判給結果",
    "closed": true,
-   "id": "n04622db22d7"
+   "id": "n04622db22d7",
+   "imgs": [
+    "files/n04622db22d7.jpg"
+   ],
+   "src": "https://www.chongtak.edu.mo/uploads/ueditor/file/20261015/1792045027948555.pdf"
   },
   {
    "school": "102",
@@ -2869,10 +3384,14 @@ window.BOARD={
    "title": "人工智能實驗教室（第二次招標）",
    "url": "https://www.iv.edu.mo/list-52/955",
    "note": "編號 SC26-1190419；第一次招標其中 6 個項目流標後重新招標；11 月 18 日 10:00 開標；11 月 23 日公佈判給結果。",
-   "file": "https://www.iv.edu.mo/uploads/ueditor/file/20261016/1792116439434005.pdf",
+   "file": "files/n102e592b9cc.jpg",
    "label": "已公佈判給結果",
    "closed": true,
-   "id": "n102e592b9cc"
+   "id": "n102e592b9cc",
+   "imgs": [
+    "files/n102e592b9cc.jpg"
+   ],
+   "src": "https://www.iv.edu.mo/uploads/ueditor/file/20261016/1792116439434005.pdf"
   },
   {
    "school": "102",
@@ -2883,8 +3402,12 @@ window.BOARD={
    "title": "資訊設備（第二次招標）",
    "url": "https://www.iv.edu.mo/list-52/956",
    "note": "編號 SC26-1190348；11 月 18 日 10:30 開標；11 月 19 日校方另刊內容更新（同一招標）。",
-   "file": "https://www.iv.edu.mo/uploads/ueditor/file/20261111/1794378154777931.pdf",
-   "id": "n10215afc7b5"
+   "file": "files/n10215afc7b5.jpg",
+   "id": "n10215afc7b5",
+   "imgs": [
+    "files/n10215afc7b5.jpg"
+   ],
+   "src": "https://www.iv.edu.mo/uploads/ueditor/file/20261111/1794378154777931.pdf"
   },
   {
    "school": "108",
@@ -2895,10 +3418,14 @@ window.BOARD={
    "title": "閱讀推廣紙本圖書（附屬小學）",
    "url": "https://houkong.edu.mo/hkps/announcement/963",
    "note": "文件註明 2026 年 10 月 16 日 10:00 開始，截止年份寫成 2025 年，未採用有矛盾的截止日期。12 月 17 日公佈判給結果：HKPSLIB-26-27 判給星光書店，HKKDK23_26-27 判給一書齋。",
-   "file": "https://houkong.edu.mo/hkps/uploads/ueditor/file/20261016/1792112567470355.pdf",
+   "file": "files/n1089f012ae9.jpg",
    "label": "已公佈判給結果",
    "closed": true,
-   "id": "n1089f012ae9"
+   "id": "n1089f012ae9",
+   "imgs": [
+    "files/n1089f012ae9.jpg"
+   ],
+   "src": "https://houkong.edu.mo/hkps/uploads/ueditor/file/20261016/1792112567470355.pdf"
   },
   {
    "school": "108",
@@ -2910,10 +3437,14 @@ window.BOARD={
    "title": "圖書館系統更新（附屬小學）",
    "url": "https://houkong.edu.mo/hkps/announcement/962",
    "note": "更換圖書館系統；12 月 17 日公佈判給結果，由書傳文博管理有限公司獲判給。",
-   "file": "https://houkong.edu.mo/hkps/uploads/ueditor/file/20261016/1792112335471835.pdf",
+   "file": "files/n10886f297c3.jpg",
    "label": "已公佈判給結果",
    "closed": true,
-   "id": "n10886f297c3"
+   "id": "n10886f297c3",
+   "imgs": [
+    "files/n10886f297c3.jpg"
+   ],
+   "src": "https://houkong.edu.mo/hkps/uploads/ueditor/file/20261016/1792112335471835.pdf"
   },
   {
    "school": "131",
@@ -2926,7 +3457,12 @@ window.BOARD={
    "note": "ASUM/TENDER/004/2627；12 月 18 日公佈判給結果。",
    "label": "已公佈判給結果",
    "closed": true,
-   "id": "n13115d9a8bc"
+   "id": "n13115d9a8bc",
+   "imgs": [
+    "files/n13115d9a8bc.jpg"
+   ],
+   "src": "https://www.asum.edu.mo/uploads/ueditor/file/20261014/1791949437710234.pdf",
+   "file": "files/n13115d9a8bc.jpg"
   },
   {
    "school": "108",
@@ -2937,10 +3473,14 @@ window.BOARD={
    "title": "化學科普設備、教學人員電腦、3D 打印機及運動場廣播系統（第三次招標）",
    "url": "https://houkong.edu.mo/hkhs/announcement/1016",
    "note": "015 校部設備購置；招標期 10 月 15 日 11:00 至 10 月 29 日 12:00，10 月 30 日 10:00 開標；11 月 4 日公佈判給：化學科普設備、3D 打印機及耗材、運動場廣播系統判給光大數碼科技，教學人員電腦判給卓越科技。",
-   "file": "https://houkong.edu.mo/hkhs/uploads/ueditor/file/20261015/1792025786634824.pdf",
+   "file": "files/n108d1cde834.jpg",
    "label": "已公佈判給結果",
    "closed": true,
-   "id": "n108d1cde834"
+   "id": "n108d1cde834",
+   "imgs": [
+    "files/n108d1cde834.jpg"
+   ],
+   "src": "https://houkong.edu.mo/hkhs/uploads/ueditor/file/20261015/1792025786634824.pdf"
   },
   {
    "school": "063",
@@ -2954,7 +3494,12 @@ window.BOARD={
    "note": "4 份書單（繁體書、簡體書 1、簡體書 2、英文書）；可競投全部或部分項目；11/25 公佈判給結果（珠新圖書、澳門文化廣場、文采書店）。",
    "label": "已公佈判給結果",
    "closed": true,
-   "id": "n063a5bd58a4"
+   "id": "n063a5bd58a4",
+   "imgs": [
+    "files/n063a5bd58a4.jpg"
+   ],
+   "src": "http://www.keangpeng.edu.mo/images/doc/2026_2027/20261014/2026-2027ReadingPlanDoc.pdf",
+   "file": "files/n063a5bd58a4.jpg"
   },
   {
    "school": "064",
@@ -2967,7 +3512,12 @@ window.BOARD={
    "note": "招標編號 SW2627-015；公開招標，須競投全部項目；詢價期 2026-10-14 08:30 至 2026-11-03 16:00；交回祐漢新邨第八街 37A-39 號新華學校（中學部）；2026-11-12 公佈判給結果；聯絡林穎琪小姐 28233996。",
    "label": "已公佈判給結果",
    "closed": true,
-   "id": "n0641cf93437"
+   "id": "n0641cf93437",
+   "imgs": [
+    "files/n0641cf93437.jpg"
+   ],
+   "src": "https://www.sunwah.edu.mo/26-27%E5%AD%B8%E5%B9%B4%20%E6%8B%9B%E6%A8%99%E6%96%87%E4%BB%B6/%E7%A7%91%E6%99%AE%E6%95%99%E8%82%B2%E8%A8%AD%E5%82%99(%E8%88%AA%E6%B5%B7%E6%A8%A1%E5%9E%8B%E6%95%99%E8%82%B2%E5%8F%8A%E5%BB%BA%E7%AF%89%E6%A8%A1%E5%9E%8B%E6%95%99%E8%82%B2)%E5%85%AC%E9%96%8B%E6%8B%9B%E6%A8%99%E6%96%87%E4%BB%B6.pdf",
+   "file": "files/n0641cf93437.jpg"
   },
   {
    "school": "064",
@@ -2980,7 +3530,12 @@ window.BOARD={
    "note": "招標編號 SW2627-014；行程 2027-04-03 至 2027-04-06；報價期 2026-10-14 至 2026-11-03 16:00；交回祐漢新邨第八街 37A-39 號新華學校（中學部）；2026-11-12 公佈判給結果。",
    "label": "已公佈判給結果",
    "closed": true,
-   "id": "n06479d073ac"
+   "id": "n06479d073ac",
+   "imgs": [
+    "files/n06479d073ac.jpg"
+   ],
+   "src": "https://www.sunwah.edu.mo/26-27%E5%AD%B8%E5%B9%B4%20%E6%8B%9B%E6%A8%99%E6%96%87%E4%BB%B6/%E6%95%99%E5%AD%B8%E4%BA%BA%E5%93%A1%E5%AD%B8%E7%BF%92%E5%8F%8A%E5%BC%98%E6%8F%9A%E4%B8%AD%E5%9C%8B%E6%AD%B7%E5%8F%B2%E6%96%87%E5%8C%96%E8%A1%8C%E7%A8%8B%E6%9C%8D%E5%8B%99%E5%85%AC%E9%96%8B%E6%8B%9B%E6%A8%99%E6%96%87%E4%BB%B6.pdf",
+   "file": "files/n06479d073ac.jpg"
   },
   {
    "school": "064",
@@ -2993,7 +3548,12 @@ window.BOARD={
    "note": "招標編號 SW2627-013；行程 2027-03-06 至 2027-03-08；報價期 2026-10-14 至 2026-11-03 16:00；交回祐漢新邨第八街 37A-39 號新華學校（中學部）；2026-11-12 公佈判給結果。",
    "label": "已公佈判給結果",
    "closed": true,
-   "id": "n064190b3cd8"
+   "id": "n064190b3cd8",
+   "imgs": [
+    "files/n064190b3cd8.jpg"
+   ],
+   "src": "https://www.sunwah.edu.mo/26-27%E5%AD%B8%E5%B9%B4%20%E6%8B%9B%E6%A8%99%E6%96%87%E4%BB%B6/%E8%AA%8D%E8%AD%98%E7%A5%96%E5%9C%8B%E3%80%81%E6%84%9B%E6%88%91%E4%B8%AD%E8%8F%AF%E2%80%94%E7%A7%91%E6%99%AE%E5%8F%8A%E7%94%9F%E6%85%8B%E5%AD%B8%E7%BF%92%E8%A1%8C%E7%A8%8B%E6%9C%8D%E5%8B%99%E5%85%AC%E9%96%8B%E6%8B%9B%E6%A8%99%E6%96%87%E4%BB%B6.pdf",
+   "file": "files/n064190b3cd8.jpg"
   },
   {
    "school": "080",
@@ -3006,7 +3566,12 @@ window.BOARD={
    "note": "項目 13.1.1 閱讀推廣；2026-11-04 15:00 開標；2026-11-17 判給結果：一書齋獲判給。",
    "label": "已公佈判給結果",
    "closed": true,
-   "id": "n080df2261f5"
+   "id": "n080df2261f5",
+   "imgs": [
+    "files/n080df2261f5.jpg"
+   ],
+   "src": "",
+   "file": "files/n080df2261f5.jpg"
   },
   {
    "school": "096",
@@ -3018,7 +3583,12 @@ window.BOARD={
    "note": "標書存於校方 Google Drive 資料夾，未能讀取，截標時間待核；詢價結果於 2026-12-03 公佈。",
    "label": "已公佈詢價結果",
    "closed": true,
-   "id": "n0965b2801d1"
+   "id": "n0965b2801d1",
+   "imgs": [
+    "files/n0965b2801d1.jpg"
+   ],
+   "src": "",
+   "file": "files/n0965b2801d1.jpg"
   },
   {
    "school": "096",
@@ -3030,7 +3600,12 @@ window.BOARD={
    "note": "標書存於校方 Google Drive 資料夾，未能讀取，截標時間待核；詢價結果於 2026-12-03 公佈。",
    "label": "已公佈詢價結果",
    "closed": true,
-   "id": "n0962c1197a7"
+   "id": "n0962c1197a7",
+   "imgs": [
+    "files/n0962c1197a7.jpg"
+   ],
+   "src": "",
+   "file": "files/n0962c1197a7.jpg"
   },
   {
    "school": "012",
@@ -3044,7 +3619,12 @@ window.BOARD={
    "note": "編號 SC26-1190584；項目一（更新北教學大樓網絡設備）及項目二（更換課室智慧黑板及資訊設備）可分別投標，同一招標文件合併收錄；每個項目須全投；開標 11/5 14:00；結果由光大數碼科技有限公司獲判給。",
    "label": "已公佈招標結果",
    "closed": true,
-   "id": "n0126636d312"
+   "id": "n0126636d312",
+   "imgs": [
+    "files/n0126636d312.jpg"
+   ],
+   "src": "https://www.louhau.edu.mo/www/bidding/p/2026-2027%E5%8B%9E%E6%A0%A1%E4%B8%AD%E5%AD%B8%E9%99%84%E5%B1%AC%E5%B0%8F%E5%AD%B8%E8%B3%87%E8%A8%8A%E8%A8%AD%E5%82%99%E6%8B%9B%E6%A8%99(%E6%9B%B4%E6%96%B0%E7%89%88).pdf",
+   "file": "files/n0126636d312.jpg"
   },
   {
    "school": "054",
@@ -3055,10 +3635,14 @@ window.BOARD={
    "title": "閱讀推廣圖書（小幼部）",
    "url": "https://www.puiva.edu.mo/index.php/2024-02-26-03-42-09/2024-02-26-03-25-28/1861-2026-2029",
    "note": "小幼部 13.1【SC26-1190252】閱讀推廣；詢價期 2026-10-12 09:00 至 11-12 12:00，圖書須全部報價；2026-11-23 公佈判給結果：一書齋（99.5 分）。",
-   "file": "https://www.puiva.edu.mo/attachments/article/1861/2026-2027%E5%AD%B8%E5%B9%B4%E5%B0%8F%E5%B9%BC%E9%83%A8%E9%96%B1%E8%AE%80%E6%8E%A8%E5%BB%A3-%E6%9B%B8%E9%9D%A2%E8%A9%A2%E5%83%B9.pdf",
+   "file": "files/n05444e11d2d.jpg",
    "label": "已公佈判給結果",
    "closed": true,
-   "id": "n05444e11d2d"
+   "id": "n05444e11d2d",
+   "imgs": [
+    "files/n05444e11d2d.jpg"
+   ],
+   "src": "https://www.puiva.edu.mo/attachments/article/1861/2026-2027%E5%AD%B8%E5%B9%B4%E5%B0%8F%E5%B9%BC%E9%83%A8%E9%96%B1%E8%AE%80%E6%8E%A8%E5%BB%A3-%E6%9B%B8%E9%9D%A2%E8%A9%A2%E5%83%B9.pdf"
   },
   {
    "school": "096",
@@ -3070,7 +3654,12 @@ window.BOARD={
    "note": "標書存於校方 Google Drive 資料夾，未能讀取，截標時間待核；招標結果於 2026-12-01 公佈。",
    "label": "已公佈招標結果",
    "closed": true,
-   "id": "n096a637caca"
+   "id": "n096a637caca",
+   "imgs": [
+    "files/n096a637caca.jpg"
+   ],
+   "src": "",
+   "file": "files/n096a637caca.jpg"
   },
   {
    "school": "096",
@@ -3082,7 +3671,12 @@ window.BOARD={
    "note": "標書存於校方 Google Drive 資料夾，未能讀取，截標時間待核；招標結果於 2026-12-03 公佈。",
    "label": "已公佈招標結果",
    "closed": true,
-   "id": "n09657e2a041"
+   "id": "n09657e2a041",
+   "imgs": [
+    "files/n09657e2a041.jpg"
+   ],
+   "src": "",
+   "file": "files/n09657e2a041.jpg"
   },
   {
    "school": "002",
@@ -3093,10 +3687,14 @@ window.BOARD={
    "title": "校外活動接載服務（先導計劃）— 橫琴地區採購服務（高士德校部）",
    "url": "https://coloane.puiching.edu.mo/2026-2027%e6%8e%a1%e8%b3%bc%e8%a8%ad%e5%82%99%e5%8f%8a%e6%9c%8d%e5%8b%99%e6%8b%9b%e6%a8%99_2610/",
    "note": "招標編號 2610 的第 1 項（共 5 項）。可部分競投，每個子項目標書放於獨立信封，交至高士德大馬路 7 號培正中學總務處。開標：2026-10-29 14:30。",
-   "file": "https://coloane.puiching.edu.mo/wp-content/uploads/2026/10/1_2026-2027_橫琴地區接載採購服務_高士德校部.pdf",
+   "file": "files/n0022a074f27.jpg",
    "label": "已公佈判給結果",
    "closed": true,
-   "id": "n0022a074f27"
+   "id": "n0022a074f27",
+   "imgs": [
+    "files/n0022a074f27.jpg"
+   ],
+   "src": "https://coloane.puiching.edu.mo/wp-content/uploads/2026/10/1_2026-2027_橫琴地區接載採購服務_高士德校部.pdf"
   },
   {
    "school": "002",
@@ -3107,10 +3705,14 @@ window.BOARD={
    "title": "校本培訓 — STEAM×AI 教師赴新參訪學習（高士德校部）",
    "url": "https://coloane.puiching.edu.mo/2026-2027%e6%8e%a1%e8%b3%bc%e8%a8%ad%e5%82%99%e5%8f%8a%e6%9c%8d%e5%8b%99%e6%8b%9b%e6%a8%99_2610/",
    "note": "招標編號 2610 的第 2 項（共 5 項）。可部分競投，每個子項目標書放於獨立信封，交至高士德大馬路 7 號培正中學總務處。開標：2026-10-29 14:30。",
-   "file": "https://coloane.puiching.edu.mo/wp-content/uploads/2026/10/2_2026-2027_校本培訓_STEAM×AI教師赴新參訪學習_高士德校部.pdf",
+   "file": "files/n002fa4cae7c.jpg",
    "label": "已公佈判給結果",
    "closed": true,
-   "id": "n002fa4cae7c"
+   "id": "n002fa4cae7c",
+   "imgs": [
+    "files/n002fa4cae7c.jpg"
+   ],
+   "src": "https://coloane.puiching.edu.mo/wp-content/uploads/2026/10/2_2026-2027_校本培訓_STEAM×AI教師赴新參訪學習_高士德校部.pdf"
   },
   {
    "school": "002",
@@ -3121,10 +3723,14 @@ window.BOARD={
    "title": "參訪或學習交流（路環校部）",
    "url": "https://coloane.puiching.edu.mo/2026-2027%e6%8e%a1%e8%b3%bc%e8%a8%ad%e5%82%99%e5%8f%8a%e6%9c%8d%e5%8b%99%e6%8b%9b%e6%a8%99_2610/",
    "note": "招標編號 2610 的第 3 項（共 5 項）。可部分競投，每個子項目標書放於獨立信封，交至高士德大馬路 7 號培正中學總務處。開標：2026-10-29 14:30。",
-   "file": "https://coloane.puiching.edu.mo/wp-content/uploads/2026/10/3_2026-2027-學校發展資助計劃之參訪或學習交流2_路環校部.pdf",
+   "file": "files/n002f8d7fe45.jpg",
    "label": "已公佈判給結果",
    "closed": true,
-   "id": "n002f8d7fe45"
+   "id": "n002f8d7fe45",
+   "imgs": [
+    "files/n002f8d7fe45.jpg"
+   ],
+   "src": "https://coloane.puiching.edu.mo/wp-content/uploads/2026/10/3_2026-2027-學校發展資助計劃之參訪或學習交流2_路環校部.pdf"
   },
   {
    "school": "002",
@@ -3135,10 +3741,14 @@ window.BOARD={
    "title": "添置人工智能及科普設備（路環校部）",
    "url": "https://coloane.puiching.edu.mo/2026-2027%e6%8e%a1%e8%b3%bc%e8%a8%ad%e5%82%99%e5%8f%8a%e6%9c%8d%e5%8b%99%e6%8b%9b%e6%a8%99_2610/",
    "note": "招標編號 2610 的第 4 項（共 5 項）。可部分競投，每個子項目標書放於獨立信封，交至高士德大馬路 7 號培正中學總務處。開標：2026-10-29 14:30。",
-   "file": "https://coloane.puiching.edu.mo/wp-content/uploads/2026/10/4_2026年度培正中學路環校部-添置人工智能實驗教室設備.pdf",
+   "file": "files/n002bf25686f.jpg",
    "label": "已公佈判給結果",
    "closed": true,
-   "id": "n002bf25686f"
+   "id": "n002bf25686f",
+   "imgs": [
+    "files/n002bf25686f.jpg"
+   ],
+   "src": "https://coloane.puiching.edu.mo/wp-content/uploads/2026/10/4_2026年度培正中學路環校部-添置人工智能實驗教室設備.pdf"
   },
   {
    "school": "002",
@@ -3149,10 +3759,14 @@ window.BOARD={
    "title": "小六研學旅行（路環校部）",
    "url": "https://coloane.puiching.edu.mo/2026-2027%e6%8e%a1%e8%b3%bc%e8%a8%ad%e5%82%99%e5%8f%8a%e6%9c%8d%e5%8b%99%e6%8b%9b%e6%a8%99_2610/",
    "note": "招標編號 2610 的第 5 項（共 5 項）。可部分競投，每個子項目標書放於獨立信封，交至高士德大馬路 7 號培正中學總務處。開標：2026-10-29 14:30。",
-   "file": "https://coloane.puiching.edu.mo/wp-content/uploads/2026/10/5_2026-2027-小六研學旅行_路環校部.pdf",
+   "file": "files/n0024601c9d8.jpg",
    "label": "已公佈判給結果",
    "closed": true,
-   "id": "n0024601c9d8"
+   "id": "n0024601c9d8",
+   "imgs": [
+    "files/n0024601c9d8.jpg"
+   ],
+   "src": "https://coloane.puiching.edu.mo/wp-content/uploads/2026/10/5_2026-2027-小六研學旅行_路環校部.pdf"
   },
   {
    "school": "072",
@@ -3164,10 +3778,14 @@ window.BOARD={
    "title": "閱讀推廣圖書購置（正校）",
    "url": "https://kwongtai.edu.mo/articles/4620",
    "note": "正校（023 校部）；項目編號 M26-0005917820；分兩個子項目（第一部份繁體版、第二部份簡體版），可競投全部或部份；10/23 開啟詢價文件；10/28 判給：第一部份一書齋 MOP 62,783、第二部份澳門文化廣場有限公司 MOP 10,136。邀請函及詢價文件日期為 10/9，校網帖文 10/28 刊出。",
-   "file": "https://kwongtai.edu.mo/uploads/20262027學年_閱讀推廣_圖書購置_詢價文件.pdf",
+   "file": "files/n072656e61a6.jpg",
    "label": "已公佈判給結果",
    "closed": true,
-   "id": "n072656e61a6"
+   "id": "n072656e61a6",
+   "imgs": [
+    "files/n072656e61a6.jpg"
+   ],
+   "src": "https://kwongtai.edu.mo/uploads/20262027學年_閱讀推廣_圖書購置_詢價文件.pdf"
   },
   {
    "school": "083",
@@ -3178,10 +3796,14 @@ window.BOARD={
    "title": "科普學習體驗營",
    "url": "https://www.edsf.edu.mo/index.php?id=4220",
    "note": "項目一（6.1.1 M26-0005928206）；2027 年 1 月 30 日，學生 104 人及老師 10 人，行程珠海太空中心、湯臣倍健透明工廠。招標文件分項目一至三，須於附件三「投標項目登記表」勾選競投項目；11 月 13 日下午 5 時截止，11 月 18 日下午 3:45 開標；12 月 5 日已公佈甄選結果（SC26-1190611）。",
-   "file": "https://www.edsf.edu.mo/data/upload/image/20261008/1791425673944885.pdf",
+   "file": "files/n083cab7b948.jpg",
    "label": "已公佈甄選結果",
    "closed": true,
-   "id": "n083cab7b948"
+   "id": "n083cab7b948",
+   "imgs": [
+    "files/n083cab7b948.jpg"
+   ],
+   "src": "https://www.edsf.edu.mo/data/upload/image/20261008/1791425673944885.pdf"
   },
   {
    "school": "083",
@@ -3192,10 +3814,14 @@ window.BOARD={
    "title": "中華文化歷史學習之旅",
    "url": "https://www.edsf.edu.mo/index.php?id=4220",
    "note": "項目二（6.1.2 M26-0005928208）；2027 年 1 月 30 日，學生 100 人及老師 10 人，行程孫中山故居紀念館、紫馬嶺動物園。與項目一同屬 SC26-1190611，11 月 13 日下午 5 時截止；12 月 4 日公佈開標結果、12 月 5 日公佈甄選結果。",
-   "file": "https://www.edsf.edu.mo/data/upload/image/20261008/1791425673944885.pdf",
+   "file": "files/n083aabfb7f5.jpg",
    "label": "已公佈甄選結果",
    "closed": true,
-   "id": "n083aabfb7f5"
+   "id": "n083aabfb7f5",
+   "imgs": [
+    "files/n083aabfb7f5.jpg"
+   ],
+   "src": "https://www.edsf.edu.mo/data/upload/image/20261008/1791425673944885.pdf"
   },
   {
    "school": "083",
@@ -3206,10 +3832,14 @@ window.BOARD={
    "title": "弘揚中國歷史文化—教學人員學習之旅",
    "url": "https://www.edsf.edu.mo/index.php?id=4220",
    "note": "項目三（6.2.1 M26-0005919405）；2027 年 7 月 9 至 13 日，教學人員 25 人，行程上海（中共一大會址、四行倉庫、上海博物館等）。SC26-1190612，11 月 13 日下午 5 時截止；12 月 4 日公佈開標結果、12 月 9 日公佈甄選結果。",
-   "file": "https://www.edsf.edu.mo/data/upload/image/20261008/1791425673944885.pdf",
+   "file": "files/n083d2896bbf.jpg",
    "label": "已公佈甄選結果",
    "closed": true,
-   "id": "n083d2896bbf"
+   "id": "n083d2896bbf",
+   "imgs": [
+    "files/n083d2896bbf.jpg"
+   ],
+   "src": "https://www.edsf.edu.mo/data/upload/image/20261008/1791425673944885.pdf"
   },
   {
    "school": "087",
@@ -3221,8 +3851,12 @@ window.BOARD={
    "title": "活力校園體育用品及設備",
    "url": "https://www.esp.edu.mo/Pages/%E6%8B%9B%E6%A8%99%E5%85%AC%E5%91%8A.aspx",
    "note": "SC26-1191310／M26-0005919047。可選擇全部或部分項目報價，報價有效期不少於 180 日；詢價期 10 月 9 日至 19 日中午 12 時，交至會計部。",
-   "file": "https://www.esp.edu.mo/Documents/2026-2027%e6%8b%9b%e6%a8%99%e5%85%ac%e5%91%8a/26-27%e8%b3%bc%e7%bd%ae%e9%ab%94%e8%82%b2%e7%94%a8%e5%93%81%e8%a8%ad%e5%82%99%e6%9b%b8%e9%9d%a2%e8%a9%a2%e5%83%b9%e6%a8%99%e6%9b%b8.pdf",
-   "id": "n0872e63a82d"
+   "file": "files/n0872e63a82d.jpg",
+   "id": "n0872e63a82d",
+   "imgs": [
+    "files/n0872e63a82d.jpg"
+   ],
+   "src": "https://www.esp.edu.mo/Documents/2026-2027%e6%8b%9b%e6%a8%99%e5%85%ac%e5%91%8a/26-27%e8%b3%bc%e7%bd%ae%e9%ab%94%e8%82%b2%e7%94%a8%e5%93%81%e8%a8%ad%e5%82%99%e6%9b%b8%e9%9d%a2%e8%a9%a2%e5%83%b9%e6%a8%99%e6%9b%b8.pdf"
   },
   {
    "school": "093",
@@ -3233,8 +3867,12 @@ window.BOARD={
    "title": "校舍修葺（004 校部）",
    "url": "https://edm.edu.mo/2026/10/09/%e3%80%942026-10-09%e3%80%95%e5%85%ac%e5%91%8a%ef%bc%9a26-27%e5%ad%b8%e6%a0%a1%e5%b9%b4%e5%ba%a6%e6%a0%a1%e8%88%8d%e8%88%88%e5%bb%ba%e8%88%87%e4%bf%ae%e8%91%ba%e5%8f%8a%e8%a8%ad%e5%82%99%e8%b3%bc/",
    "note": "招標項目 SC26-1190148；同一公告 6 個招標項目之一（可全部或部分競投）；含「新建天面多功能運動場地」（M26-0005913529，竣工期 2027-02-28）及「新建中學部人工智能實驗教室」（M26-0005914269，竣工期 2027-03-31）；須於 2026-10-16 17:30 實地視察；交至高樓街 36 號總務部；開標 2026-10-30 10:00。",
-   "file": "https://edm.edu.mo/wp-content/uploads/2026/10/%E6%B5%B7%E6%98%9F%E4%B8%AD%E5%AD%B8004%E5%8F%8A16520262027%E5%AD%B8%E6%A0%A1%E5%B9%B4%E5%BA%A6%E6%A0%A1%E8%88%8D%E8%88%88%E5%BB%BA%E8%88%87%E4%BF%AE%E8%91%BA%E5%8F%8A%E8%A8%AD%E5%82%99%E8%B3%BC%E7%BD%AE%E3%80%81%E4%BA%BA%E5%B7%A5%E6%99%BA%E8%83%BD%E5%AF%A6%E9%A9%97%E6%95%99%E5%AE%A4_%E6%8B%9B%E6%A8%99%E5%85%AC%E5%91%8A.pdf",
-   "id": "n09309a27423"
+   "file": "files/n09309a27423.jpg",
+   "id": "n09309a27423",
+   "imgs": [
+    "files/n09309a27423.jpg"
+   ],
+   "src": "https://edm.edu.mo/wp-content/uploads/2026/10/%E6%B5%B7%E6%98%9F%E4%B8%AD%E5%AD%B8004%E5%8F%8A16520262027%E5%AD%B8%E6%A0%A1%E5%B9%B4%E5%BA%A6%E6%A0%A1%E8%88%8D%E8%88%88%E5%BB%BA%E8%88%87%E4%BF%AE%E8%91%BA%E5%8F%8A%E8%A8%AD%E5%82%99%E8%B3%BC%E7%BD%AE%E3%80%81%E4%BA%BA%E5%B7%A5%E6%99%BA%E8%83%BD%E5%AF%A6%E9%A9%97%E6%95%99%E5%AE%A4_%E6%8B%9B%E6%A8%99%E5%85%AC%E5%91%8A.pdf"
   },
   {
    "school": "093",
@@ -3245,8 +3883,12 @@ window.BOARD={
    "title": "人工智能實驗教室資訊設備（004 校部）",
    "url": "https://edm.edu.mo/2026/10/09/%e3%80%942026-10-09%e3%80%95%e5%85%ac%e5%91%8a%ef%bc%9a26-27%e5%ad%b8%e6%a0%a1%e5%b9%b4%e5%ba%a6%e6%a0%a1%e8%88%8d%e8%88%88%e5%bb%ba%e8%88%87%e4%bf%ae%e8%91%ba%e5%8f%8a%e8%a8%ad%e5%82%99%e8%b3%bc/",
    "note": "招標項目 SC26-1190150；同一公告 6 個招標項目之一（可全部或部分競投）；含中學部人工智能實驗教室資訊設備（M26-0005925922：無線接入點、樓層交換機、課室多媒體中控、3D 打印機、鐳射雕刻機）及系統虛擬實驗室教學平臺（M26-0005954354）；交至高樓街 36 號總務部；開標 2026-10-30 10:00。",
-   "file": "https://edm.edu.mo/wp-content/uploads/2026/10/%E6%B5%B7%E6%98%9F%E4%B8%AD%E5%AD%B8004%E5%8F%8A16520262027%E5%AD%B8%E6%A0%A1%E5%B9%B4%E5%BA%A6%E6%A0%A1%E8%88%8D%E8%88%88%E5%BB%BA%E8%88%87%E4%BF%AE%E8%91%BA%E5%8F%8A%E8%A8%AD%E5%82%99%E8%B3%BC%E7%BD%AE%E3%80%81%E4%BA%BA%E5%B7%A5%E6%99%BA%E8%83%BD%E5%AF%A6%E9%A9%97%E6%95%99%E5%AE%A4_%E6%8B%9B%E6%A8%99%E5%85%AC%E5%91%8A.pdf",
-   "id": "n09330ab6a8f"
+   "file": "files/n09330ab6a8f.jpg",
+   "id": "n09330ab6a8f",
+   "imgs": [
+    "files/n09330ab6a8f.jpg"
+   ],
+   "src": "https://edm.edu.mo/wp-content/uploads/2026/10/%E6%B5%B7%E6%98%9F%E4%B8%AD%E5%AD%B8004%E5%8F%8A16520262027%E5%AD%B8%E6%A0%A1%E5%B9%B4%E5%BA%A6%E6%A0%A1%E8%88%8D%E8%88%88%E5%BB%BA%E8%88%87%E4%BF%AE%E8%91%BA%E5%8F%8A%E8%A8%AD%E5%82%99%E8%B3%BC%E7%BD%AE%E3%80%81%E4%BA%BA%E5%B7%A5%E6%99%BA%E8%83%BD%E5%AF%A6%E9%A9%97%E6%95%99%E5%AE%A4_%E6%8B%9B%E6%A8%99%E5%85%AC%E5%91%8A.pdf"
   },
   {
    "school": "093",
@@ -3257,8 +3899,12 @@ window.BOARD={
    "title": "其他設備（教學設備及家具，004 校部）",
    "url": "https://edm.edu.mo/2026/10/09/%e3%80%942026-10-09%e3%80%95%e5%85%ac%e5%91%8a%ef%bc%9a26-27%e5%ad%b8%e6%a0%a1%e5%b9%b4%e5%ba%a6%e6%a0%a1%e8%88%8d%e8%88%88%e5%bb%ba%e8%88%87%e4%bf%ae%e8%91%ba%e5%8f%8a%e8%a8%ad%e5%82%99%e8%b3%bc/",
    "note": "招標項目 SC26-1190437；同一公告 6 個招標項目之一（可全部或部分競投）；購置中學部人工智能實驗教室的辦公桌、辦公椅、學生桌 35 張及學生椅 35 張（M26-0005942795）；交至高樓街 36 號總務部；開標 2026-10-30 10:00。",
-   "file": "https://edm.edu.mo/wp-content/uploads/2026/10/%E6%B5%B7%E6%98%9F%E4%B8%AD%E5%AD%B8004%E5%8F%8A16520262027%E5%AD%B8%E6%A0%A1%E5%B9%B4%E5%BA%A6%E6%A0%A1%E8%88%8D%E8%88%88%E5%BB%BA%E8%88%87%E4%BF%AE%E8%91%BA%E5%8F%8A%E8%A8%AD%E5%82%99%E8%B3%BC%E7%BD%AE%E3%80%81%E4%BA%BA%E5%B7%A5%E6%99%BA%E8%83%BD%E5%AF%A6%E9%A9%97%E6%95%99%E5%AE%A4_%E6%8B%9B%E6%A8%99%E5%85%AC%E5%91%8A.pdf",
-   "id": "n09355e2bcb3"
+   "file": "files/n09355e2bcb3.jpg",
+   "id": "n09355e2bcb3",
+   "imgs": [
+    "files/n09355e2bcb3.jpg"
+   ],
+   "src": "https://edm.edu.mo/wp-content/uploads/2026/10/%E6%B5%B7%E6%98%9F%E4%B8%AD%E5%AD%B8004%E5%8F%8A16520262027%E5%AD%B8%E6%A0%A1%E5%B9%B4%E5%BA%A6%E6%A0%A1%E8%88%8D%E8%88%88%E5%BB%BA%E8%88%87%E4%BF%AE%E8%91%BA%E5%8F%8A%E8%A8%AD%E5%82%99%E8%B3%BC%E7%BD%AE%E3%80%81%E4%BA%BA%E5%B7%A5%E6%99%BA%E8%83%BD%E5%AF%A6%E9%A9%97%E6%95%99%E5%AE%A4_%E6%8B%9B%E6%A8%99%E5%85%AC%E5%91%8A.pdf"
   },
   {
    "school": "093",
@@ -3269,8 +3915,12 @@ window.BOARD={
    "title": "人工智能實驗教室（004 校部）",
    "url": "https://edm.edu.mo/2026/10/09/%e3%80%942026-10-09%e3%80%95%e5%85%ac%e5%91%8a%ef%bc%9a26-27%e5%ad%b8%e6%a0%a1%e5%b9%b4%e5%ba%a6%e6%a0%a1%e8%88%8d%e8%88%88%e5%bb%ba%e8%88%87%e4%bf%ae%e8%91%ba%e5%8f%8a%e8%a8%ad%e5%82%99%e8%b3%bc/",
    "note": "招標項目 SC26-1189454；同一公告 6 個招標項目之一（可全部或部分競投）；含中學部（M26-0005913745：AI 教學平台、課程資源、實踐套件、無人機、AI 虛擬人、帶算力手提電腦等）及小學部（M26-0005920352）人工智能實驗教室設備或服務；補充說明更新帶算力手提電腦規格；交至高樓街 36 號總務部；開標 2026-10-30 10:00。",
-   "file": "https://edm.edu.mo/wp-content/uploads/2026/10/%E6%B5%B7%E6%98%9F%E4%B8%AD%E5%AD%B8004%E5%8F%8A16520262027%E5%AD%B8%E6%A0%A1%E5%B9%B4%E5%BA%A6%E6%A0%A1%E8%88%8D%E8%88%88%E5%BB%BA%E8%88%87%E4%BF%AE%E8%91%BA%E5%8F%8A%E8%A8%AD%E5%82%99%E8%B3%BC%E7%BD%AE%E3%80%81%E4%BA%BA%E5%B7%A5%E6%99%BA%E8%83%BD%E5%AF%A6%E9%A9%97%E6%95%99%E5%AE%A4_%E6%8B%9B%E6%A8%99%E5%85%AC%E5%91%8A.pdf",
-   "id": "n09305049bb6"
+   "file": "files/n09305049bb6.jpg",
+   "id": "n09305049bb6",
+   "imgs": [
+    "files/n09305049bb6.jpg"
+   ],
+   "src": "https://edm.edu.mo/wp-content/uploads/2026/10/%E6%B5%B7%E6%98%9F%E4%B8%AD%E5%AD%B8004%E5%8F%8A16520262027%E5%AD%B8%E6%A0%A1%E5%B9%B4%E5%BA%A6%E6%A0%A1%E8%88%8D%E8%88%88%E5%BB%BA%E8%88%87%E4%BF%AE%E8%91%BA%E5%8F%8A%E8%A8%AD%E5%82%99%E8%B3%BC%E7%BD%AE%E3%80%81%E4%BA%BA%E5%B7%A5%E6%99%BA%E8%83%BD%E5%AF%A6%E9%A9%97%E6%95%99%E5%AE%A4_%E6%8B%9B%E6%A8%99%E5%85%AC%E5%91%8A.pdf"
   },
   {
    "school": "093",
@@ -3281,8 +3931,12 @@ window.BOARD={
    "title": "資訊設備（暑期，165 校部）",
    "url": "https://edm.edu.mo/2026/10/09/%e3%80%942026-10-09%e3%80%95%e5%85%ac%e5%91%8a%ef%bc%9a26-27%e5%ad%b8%e6%a0%a1%e5%b9%b4%e5%ba%a6%e6%a0%a1%e8%88%8d%e8%88%88%e5%bb%ba%e8%88%87%e4%bf%ae%e8%91%ba%e5%8f%8a%e8%a8%ad%e5%82%99%e8%b3%bc/",
    "note": "招標項目 SC26-1192189；同一公告 6 個招標項目之一（可全部或部分競投）；購置 165 校部系統虛擬實驗室教學平臺（M26-0005954374，NoBook 35 套 x 1 年）；交至高樓街 36 號總務部；開標 2026-10-30 10:00。",
-   "file": "https://edm.edu.mo/wp-content/uploads/2026/10/%E6%B5%B7%E6%98%9F%E4%B8%AD%E5%AD%B8004%E5%8F%8A16520262027%E5%AD%B8%E6%A0%A1%E5%B9%B4%E5%BA%A6%E6%A0%A1%E8%88%8D%E8%88%88%E5%BB%BA%E8%88%87%E4%BF%AE%E8%91%BA%E5%8F%8A%E8%A8%AD%E5%82%99%E8%B3%BC%E7%BD%AE%E3%80%81%E4%BA%BA%E5%B7%A5%E6%99%BA%E8%83%BD%E5%AF%A6%E9%A9%97%E6%95%99%E5%AE%A4_%E6%8B%9B%E6%A8%99%E5%85%AC%E5%91%8A.pdf",
-   "id": "n0932cdbf390"
+   "file": "files/n0932cdbf390.jpg",
+   "id": "n0932cdbf390",
+   "imgs": [
+    "files/n0932cdbf390.jpg"
+   ],
+   "src": "https://edm.edu.mo/wp-content/uploads/2026/10/%E6%B5%B7%E6%98%9F%E4%B8%AD%E5%AD%B8004%E5%8F%8A16520262027%E5%AD%B8%E6%A0%A1%E5%B9%B4%E5%BA%A6%E6%A0%A1%E8%88%8D%E8%88%88%E5%BB%BA%E8%88%87%E4%BF%AE%E8%91%BA%E5%8F%8A%E8%A8%AD%E5%82%99%E8%B3%BC%E7%BD%AE%E3%80%81%E4%BA%BA%E5%B7%A5%E6%99%BA%E8%83%BD%E5%AF%A6%E9%A9%97%E6%95%99%E5%AE%A4_%E6%8B%9B%E6%A8%99%E5%85%AC%E5%91%8A.pdf"
   },
   {
    "school": "093",
@@ -3293,8 +3947,12 @@ window.BOARD={
    "title": "人工智能實驗教室（165 校部）",
    "url": "https://edm.edu.mo/2026/10/09/%e3%80%942026-10-09%e3%80%95%e5%85%ac%e5%91%8a%ef%bc%9a26-27%e5%ad%b8%e6%a0%a1%e5%b9%b4%e5%ba%a6%e6%a0%a1%e8%88%8d%e8%88%88%e5%bb%ba%e8%88%87%e4%bf%ae%e8%91%ba%e5%8f%8a%e8%a8%ad%e5%82%99%e8%b3%bc/",
    "note": "招標項目 SC26-1192241；同一公告 6 個招標項目之一（可全部或部分競投）；購置 165 校部小學部人工智能實驗教室設備（M26-0005938092，樂高 SPIKE 科創基礎套裝 17 套）；交至高樓街 36 號總務部；開標 2026-10-30 10:00。",
-   "file": "https://edm.edu.mo/wp-content/uploads/2026/10/%E6%B5%B7%E6%98%9F%E4%B8%AD%E5%AD%B8004%E5%8F%8A16520262027%E5%AD%B8%E6%A0%A1%E5%B9%B4%E5%BA%A6%E6%A0%A1%E8%88%8D%E8%88%88%E5%BB%BA%E8%88%87%E4%BF%AE%E8%91%BA%E5%8F%8A%E8%A8%AD%E5%82%99%E8%B3%BC%E7%BD%AE%E3%80%81%E4%BA%BA%E5%B7%A5%E6%99%BA%E8%83%BD%E5%AF%A6%E9%A9%97%E6%95%99%E5%AE%A4_%E6%8B%9B%E6%A8%99%E5%85%AC%E5%91%8A.pdf",
-   "id": "n093b07db771"
+   "file": "files/n093b07db771.jpg",
+   "id": "n093b07db771",
+   "imgs": [
+    "files/n093b07db771.jpg"
+   ],
+   "src": "https://edm.edu.mo/wp-content/uploads/2026/10/%E6%B5%B7%E6%98%9F%E4%B8%AD%E5%AD%B8004%E5%8F%8A16520262027%E5%AD%B8%E6%A0%A1%E5%B9%B4%E5%BA%A6%E6%A0%A1%E8%88%8D%E8%88%88%E5%BB%BA%E8%88%87%E4%BF%AE%E8%91%BA%E5%8F%8A%E8%A8%AD%E5%82%99%E8%B3%BC%E7%BD%AE%E3%80%81%E4%BA%BA%E5%B7%A5%E6%99%BA%E8%83%BD%E5%AF%A6%E9%A9%97%E6%95%99%E5%AE%A4_%E6%8B%9B%E6%A8%99%E5%85%AC%E5%91%8A.pdf"
   },
   {
    "school": "021",
@@ -3307,7 +3965,12 @@ window.BOARD={
    "note": "SC26-1190653／M26-0005949567；智慧體育一體機（含所需配件）及智慧體育管理系統（含本地伺服器服務）；10 月 21 日 16:00 前交明我樓 6 樓總務處，10 月 22 日不公開開標；11 月 19 日判給展澳科技有限公司（一體機 50,000 元、管理系統 60,000 元）。",
    "label": "已公佈判給結果",
    "closed": true,
-   "id": "n021b77a11dc"
+   "id": "n021b77a11dc",
+   "imgs": [
+    "files/n021b77a11dc.jpg"
+   ],
+   "src": "https://www.yuetwah.edu.mo/86/pdf/26-27/%E7%B2%B5%E8%8F%AF%E4%B8%AD%E5%AD%B8%E9%AB%94%E8%82%B2%E8%A8%AD%E5%82%99_%E6%AD%A3%E8%AA%B2_%E8%A9%A2%E5%83%B9%E6%96%87%E4%BB%B6A_%E5%85%A8%E5%A5%9701.pdf",
+   "file": "files/n021b77a11dc.jpg"
   },
   {
    "school": "064",
@@ -3320,7 +3983,12 @@ window.BOARD={
    "note": "招標編號 SW2627-012；行程 2026-11-20 至 2026-11-24；報價期 2026-10-07 至 2026-10-27 14:00；全程需提供專業教練指導服務；2026-10-30 公佈判給結果。",
    "label": "已公佈判給結果",
    "closed": true,
-   "id": "n06497fab87a"
+   "id": "n06497fab87a",
+   "imgs": [
+    "files/n06497fab87a.jpg"
+   ],
+   "src": "https://www.sunwah.edu.mo/26-27%E5%AD%B8%E5%B9%B4%20%E6%8B%9B%E6%A8%99%E6%96%87%E4%BB%B6/SW2627-012%E5%85%B1%E7%AF%89%E5%AE%B6%E5%9C%92%E5%85%A8%E5%9C%8B%E9%9D%92%E5%B0%91%E5%B9%B4%E5%BB%BA%E7%AF%89%E6%A8%A1%E5%9E%8B%E6%95%99%E8%82%B2%E7%AB%B6%E8%B3%BD%E7%B8%BD%E6%B1%BA%E8%B3%BD%E5%85%AC%E9%96%8B%E6%8B%9B%E6%A8%99.pdf",
+   "file": "files/n06497fab87a.jpg"
   },
   {
    "school": "093",
@@ -3331,10 +3999,14 @@ window.BOARD={
    "title": "參訪或學習交流活動—行程服務（004 及 165 校部）",
    "url": "https://edm.edu.mo/2026/10/07/%e3%80%942026-10-07%e3%80%95%e5%85%ac%e5%91%8a%ef%bc%9a26-27%e5%ad%b8%e5%b9%b4%e5%8f%83%e8%a8%aa%e6%88%96%e5%ad%b8%e7%bf%92%e4%ba%a4%e6%b5%81%e6%b4%bb%e5%8b%95-%e8%a1%8c%e7%a8%8b%e6%9c%8d%e5%8b%99/",
    "note": "標書編號 EM20260930001；公開招標，涵蓋江西、海南（004）、山東、四川、高中畢業旅行（北京）及海南（165）共 6 團，須按每團提交行程建議；交至高樓街 36 號；開標 2026-11-03 10:00；判給日期 2026-11-16，6 團全部判給澳門中國國際旅行社有限公司。",
-   "file": "https://edm.edu.mo/wp-content/uploads/2026/10/2627%E5%8F%83%E8%A8%AA%E6%88%96%E5%AD%B8%E7%BF%92%E4%BA%A4%E6%B5%81%E6%B4%BB%E5%8B%951.%E5%85%AC%E5%91%8A.pdf",
+   "file": "files/n0938b3e9e6e.jpg",
    "label": "已公佈判給結果",
    "closed": true,
-   "id": "n0938b3e9e6e"
+   "id": "n0938b3e9e6e",
+   "imgs": [
+    "files/n0938b3e9e6e.jpg"
+   ],
+   "src": "https://edm.edu.mo/wp-content/uploads/2026/10/2627%E5%8F%83%E8%A8%AA%E6%88%96%E5%AD%B8%E7%BF%92%E4%BA%A4%E6%B5%81%E6%B4%BB%E5%8B%951.%E5%85%AC%E5%91%8A.pdf"
   },
   {
    "school": "093",
@@ -3345,10 +4017,14 @@ window.BOARD={
    "title": "資訊設備購置（004 及 165 校部）",
    "url": "https://edm.edu.mo/2026/10/07/%e3%80%942026-10-07%e3%80%95%e5%85%ac%e5%91%8a%ef%bc%9a26-27%e5%ad%b8%e5%b9%b4%e6%a0%a1%e8%88%8d%e8%88%88%e5%bb%ba%e8%88%87%e4%bf%ae%e8%91%ba%e5%8f%8a%e8%a8%ad%e5%82%99%e8%b3%bc%e7%bd%ae-%e8%b3%87/",
    "note": "招標編號 SC26-1190150、SC26-1192327；可競投全部或部分項目；交至高樓街 36 號總務部；開標 2026-11-03（公告列 10:00、方案列 10:30）；判給日期 2026-11-16：網絡設備更新（004、165）判給天網資訊科技有限公司；教學人員手提電腦、學生電腦及軟件、165 手提電腦及 UPS 等判給 DCL 數碼電腦有限公司。",
-   "file": "https://edm.edu.mo/wp-content/uploads/2026/10/2627%E5%AD%B8%E5%B9%B4%E8%B3%87%E8%A8%8A%E8%A8%AD%E5%82%99%E9%9D%9E%E6%9A%91%E6%9C%9F%E5%85%AC%E9%96%8B%E6%8B%9B%E6%A8%99004%E5%8F%8A165-1.%E5%85%AC%E5%91%8A.pdf",
+   "file": "files/n093214b4527.jpg",
    "label": "已公佈判給結果",
    "closed": true,
-   "id": "n093214b4527"
+   "id": "n093214b4527",
+   "imgs": [
+    "files/n093214b4527.jpg"
+   ],
+   "src": "https://edm.edu.mo/wp-content/uploads/2026/10/2627%E5%AD%B8%E5%B9%B4%E8%B3%87%E8%A8%8A%E8%A8%AD%E5%82%99%E9%9D%9E%E6%9A%91%E6%9C%9F%E5%85%AC%E9%96%8B%E6%8B%9B%E6%A8%99004%E5%8F%8A165-1.%E5%85%AC%E5%91%8A.pdf"
   },
   {
    "school": "054",
@@ -3359,10 +4035,14 @@ window.BOARD={
    "title": "閱讀推廣圖書（中學部）",
    "url": "https://www.puiva.edu.mo/index.php/2024-02-26-03-42-09/2024-02-26-03-20-33/1849-2026-2034",
    "note": "中學部 13.1【SC26-1189580】閱讀推廣；詢價期 2026-10-05 09:00 至 11-06 12:00，圖書須全部報價；2026-11-23 公佈判給結果：正能量書房（95 分）。",
-   "file": "https://www.puiva.edu.mo/attachments/article/1849/2026-2027%E5%AD%B8%E5%B9%B4%E4%B8%AD%E5%AD%B8%E9%83%A8%E9%96%B1%E8%AE%80%E6%8E%A8%E5%BB%A3-%E6%9B%B8%E9%9D%A2%E8%A9%A2%E5%83%B9.pdf",
+   "file": "files/n05484c6a1f1.jpg",
    "label": "已公佈判給結果",
    "closed": true,
-   "id": "n05484c6a1f1"
+   "id": "n05484c6a1f1",
+   "imgs": [
+    "files/n05484c6a1f1.jpg"
+   ],
+   "src": "https://www.puiva.edu.mo/attachments/article/1849/2026-2027%E5%AD%B8%E5%B9%B4%E4%B8%AD%E5%AD%B8%E9%83%A8%E9%96%B1%E8%AE%80%E6%8E%A8%E5%BB%A3-%E6%9B%B8%E9%9D%A2%E8%A9%A2%E5%83%B9.pdf"
   },
   {
    "school": "091",
@@ -3373,10 +4053,14 @@ window.BOARD={
    "title": "人工智能實驗教室",
    "url": "https://www.sjkaho.edu.mo/?list_36/703.html",
    "note": "報價書編號 SJ-26/27-B02。施工地點 D 座，施工日期 2026/11/23 至 2027/01/23。詢價文件本體須親臨學校校務處蓋章領取，附件不含文件本體；查詢 it@sjkaho.edu.mo 或 28870266 轉 高sir。",
-   "file": "https://sjkaho.edu.mo/uploads/price_check/2026-2027_SJKAHO_pricecheck_SJ-2627-B02.zip",
+   "file": "files/n0915ea4f79f.jpg",
    "label": "已公佈判給結果",
    "closed": true,
-   "id": "n0915ea4f79f"
+   "id": "n0915ea4f79f",
+   "imgs": [
+    "files/n0915ea4f79f.jpg"
+   ],
+   "src": "https://sjkaho.edu.mo/uploads/price_check/2026-2027_SJKAHO_pricecheck_SJ-2627-B02.zip"
   },
   {
    "school": "006",
@@ -3388,8 +4072,12 @@ window.BOARD={
    "title": "資訊設備、校舍修葺、教學家具、人工智能實驗教室及體育設備",
    "url": "https://www.esf.edu.mo/tender_detail/article/muo4pf90.html",
    "note": "同一份招標文件涵蓋五類採購（SC26-1190685、SC26-1192071、SC26-1192082、SC26-1190450、SC26-1190449）；10 月 26 日 16:00 開標。",
-   "file": "https://www.esf.edu.mo/images/2026Schoolnews/1001/2026-2027%E5%AD%B8%E5%B9%B4%E6%A0%A1%E8%88%8D%E8%88%88%E5%BB%BA%E8%88%87%E4%BF%AE%E8%91%BA%E5%8F%8A%E8%A8%AD%E5%82%99%E8%B3%BC%E7%BD%AE%20%E5%85%AC%E9%96%8B%E6%8B%9B%E6%A8%99.pdf",
-   "id": "n0060ac46f98"
+   "file": "files/n0060ac46f98.jpg",
+   "id": "n0060ac46f98",
+   "imgs": [
+    "files/n0060ac46f98.jpg"
+   ],
+   "src": "https://www.esf.edu.mo/images/2026Schoolnews/1001/2026-2027%E5%AD%B8%E5%B9%B4%E6%A0%A1%E8%88%8D%E8%88%88%E5%BB%BA%E8%88%87%E4%BF%AE%E8%91%BA%E5%8F%8A%E8%A8%AD%E5%82%99%E8%B3%BC%E7%BD%AE%20%E5%85%AC%E9%96%8B%E6%8B%9B%E6%A8%99.pdf"
   },
   {
    "school": "019",
@@ -3400,10 +4088,14 @@ window.BOARD={
    "title": "B 座教學樓二至五樓走廊地台翻新工程（第三次招標）",
    "url": "https://www.cskphc.edu.mo/list-134/909",
    "note": "資助編號 14.6.2／M26-0005930154；招標期 10/2 09:00 至 10/26 12:00，10/27 11:00 公開開標；11/12 開標及甄選結果，判給承建建築工程有限公司（MOP 451,440，82 分）。",
-   "file": "https://www.cskphc.edu.mo/uploads/ueditor/file/20260930/1790754473912393.pdf",
+   "file": "files/n019bbca0d70.jpg",
    "label": "已公佈甄選結果",
    "closed": true,
-   "id": "n019bbca0d70"
+   "id": "n019bbca0d70",
+   "imgs": [
+    "files/n019bbca0d70.jpg"
+   ],
+   "src": "https://www.cskphc.edu.mo/uploads/ueditor/file/20260930/1790754473912393.pdf"
   },
   {
    "school": "042",
@@ -3414,10 +4106,14 @@ window.BOARD={
    "title": "資訊設備及人工智能實驗教室",
    "url": "https://www.cdsj5.edu.mo/cht/include/campus/detail/?category=%E6%8E%A1%E8%B3%BC%E6%8B%9B%E6%A8%99&j=1926",
    "note": "CDSJ5/2627/T004；可競投全部或部份項目；辦公日 09:30–12:00、14:00–16:00 收標，截止 10 月 20 日 12:00；10 月 21 日 15:00 開標，11 月 9 日公佈判給結果。",
-   "file": "https://www.cdsj5.edu.mo/cht/images/pdf/3925/2/%E8%B3%87%E8%A8%8A%E6%8A%95%E6%A8%99%E7%B0%A1%E4%BB%8B.pdf",
+   "file": "files/n0425b228d74.jpg",
    "label": "已公佈判給結果",
    "closed": true,
-   "id": "n0425b228d74"
+   "id": "n0425b228d74",
+   "imgs": [
+    "files/n0425b228d74.jpg"
+   ],
+   "src": "https://www.cdsj5.edu.mo/cht/images/pdf/3925/2/%E8%B3%87%E8%A8%8A%E6%8A%95%E6%A8%99%E7%B0%A1%E4%BB%8B.pdf"
   },
   {
    "school": "048",
@@ -3428,10 +4124,14 @@ window.BOARD={
    "title": "閱讀推廣－圖書購置（中學部）",
    "url": "https://www.emm.edu.mo/artileDetailPage/article/mune6ec3.html",
    "note": "編號 SC26-1191362；閱讀推廣 13.1.1.1 紙本圖書（R26-0005921386）。標書須於 2026-10-20 17:00 前交至澳坊中學地下總務處；開標 2026-10-21 14:15 於地下會議室；10/21 公佈開標結果、10/26 公佈判給結果。",
-   "file": "https://www.emm.edu.mo/bidding/BD0FE775-760C-9209-37A5-DBFA9DABACC0.pdf",
+   "file": "files/n0480678718b.jpg",
    "label": "已公佈判給結果",
    "closed": true,
-   "id": "n0480678718b"
+   "id": "n0480678718b",
+   "imgs": [
+    "files/n0480678718b.jpg"
+   ],
+   "src": "https://www.emm.edu.mo/bidding/BD0FE775-760C-9209-37A5-DBFA9DABACC0.pdf"
   },
   {
    "school": "048",
@@ -3441,10 +4141,14 @@ window.BOARD={
    "title": "閱讀推廣－圖書購置（小幼部）",
    "url": "https://www.emm.edu.mo/artileDetailPage/article/munb9zl4.html",
    "note": "編號 SC26-1192105；小幼部閱讀推廣（紙本圖書）。投標公司須知及報價單總表未載截止日期時間，僅要求於標書訂明之截標日期前密封遞交澳坊中學（小幼部）；每頁報價單須蓋章及標頁碼；聯絡圖書館李老師 28450311；2026-11-12 公佈判給結果。",
-   "file": "https://www.emm.edu.mo/%E6%8A%95%E6%A8%99%E5%85%AC%E5%8F%B8%E9%A0%88%E7%9F%A5.pdf",
+   "file": "files/n04821afb13d.jpg",
    "label": "已公佈判給結果",
    "closed": true,
-   "id": "n04821afb13d"
+   "id": "n04821afb13d",
+   "imgs": [
+    "files/n04821afb13d.jpg"
+   ],
+   "src": "https://www.emm.edu.mo/%E6%8A%95%E6%A8%99%E5%85%AC%E5%8F%B8%E9%A0%88%E7%9F%A5.pdf"
   },
   {
    "school": "075",
@@ -3456,7 +4160,12 @@ window.BOARD={
    "note": "公開招標文件；掃描 PDF，截標時間待核。判給結果於 2026-11-27 上載。",
    "label": "已公佈判給結果",
    "closed": true,
-   "id": "n0752adca957"
+   "id": "n0752adca957",
+   "imgs": [
+    "files/n0752adca957.jpg"
+   ],
+   "src": "https://cdn.fuluen.edu.mo/wp-content/uploads/2026/09/20260930074502436.pdf",
+   "file": "files/n0752adca957.jpg"
   },
   {
    "school": "080",
@@ -3469,7 +4178,12 @@ window.BOARD={
    "note": "邀請 6 間公司報價（有營小食、君膳食品加工廠、御膳小食、蜜蜂輕食、裕峰食物加工廠、榮基食品工場）；2026-10-08 判給結果：裕峰食物加工廠獲判給。",
    "label": "已公佈判給結果",
    "closed": true,
-   "id": "n0804ada199e"
+   "id": "n0804ada199e",
+   "imgs": [
+    "files/n0804ada199e.jpg"
+   ],
+   "src": "",
+   "file": "files/n0804ada199e.jpg"
   },
   {
    "school": "086",
@@ -3480,10 +4194,14 @@ window.BOARD={
    "title": "2026-2027 年度閱讀推廣－圖書購置（書面詢價）",
    "url": "https://www.srleng.edu.mo/announcement/view/898",
    "note": "9 月 23 日開標（星光書店有限公司、一書齋兩家獲接納）；9 月 30 日詢價結果判給一書齋。校網未見原詢價公告及截止日期。",
-   "file": "https://www.srleng.edu.mo/uploads/attachment/2026/10/202610226ad98fb27dabd.pdf",
+   "file": "files/n086d4e71e19.jpg",
    "label": "已公佈判給結果",
    "closed": true,
-   "id": "n086d4e71e19"
+   "id": "n086d4e71e19",
+   "imgs": [
+    "files/n086d4e71e19.jpg"
+   ],
+   "src": "https://www.srleng.edu.mo/uploads/attachment/2026/10/202610226ad98fb27dabd.pdf"
   },
   {
    "school": "168",
@@ -3494,10 +4212,14 @@ window.BOARD={
    "title": "高中畢業旅行行程服務",
    "url": "https://www.mss.edu.mo/schoolinf/info/1473-tender2627",
    "note": "報價書編號 MSS/QUOTE/2026092901；以書面報價邀請書邀請公司報價，電郵 mssedu88@gmail.com；開標 2026-10-23、判給 2026-10-28。",
-   "file": "https://www.mss.edu.mo/images/tender/2026092901/%E6%9B%B8%E9%9D%A2%E8%A9%A2%E5%83%B9%E9%82%80%E8%AB%8B%E6%9B%B8_2026-2027%E5%AD%B8%E5%B9%B4_[SC25-1185432]%E9%AB%98%E4%B8%AD%E7%95%A2%E6%A5%AD%E6%97%85%E8%A1%8C(%E5%A0%B1%E5%83%B9%E6%9B%B8%E7%B7%A8%E8%99%9F%EF%BC%9Amssquote).pdf",
+   "file": "files/n1680529056e.jpg",
    "label": "已公佈判給結果",
    "closed": true,
-   "id": "n1680529056e"
+   "id": "n1680529056e",
+   "imgs": [
+    "files/n1680529056e.jpg"
+   ],
+   "src": "https://www.mss.edu.mo/images/tender/2026092901/%E6%9B%B8%E9%9D%A2%E8%A9%A2%E5%83%B9%E9%82%80%E8%AB%8B%E6%9B%B8_2026-2027%E5%AD%B8%E5%B9%B4_[SC25-1185432]%E9%AB%98%E4%B8%AD%E7%95%A2%E6%A5%AD%E6%97%85%E8%A1%8C(%E5%A0%B1%E5%83%B9%E6%9B%B8%E7%B7%A8%E8%99%9F%EF%BC%9Amssquote).pdf"
   },
   {
    "school": "020",
@@ -3507,10 +4229,14 @@ window.BOARD={
    "title": "校舍興建與修葺及設備購置－其他設備（藝術設備）（招標 4 G 組）",
    "url": "https://www.mbc.edu.mo/it-school/mbc/mbcindex.html",
    "note": "2026/2027 學校年度學校發展資助計劃—招標 4（詢價標）G 組；限獲邀公司，校方以電郵發出邀請；Drive 內有獨立組別標書 PDF；10 月 15 日公佈開標結果、10 月 28 日公佈評標結果；附件未能完整讀取，截止時間及判給明細待核。",
-   "file": "https://drive.google.com/file/d/1zggkpjhEixrwDYLc64PVC7Rr7JwMbFs1/view",
+   "file": "files/n0204c64b9cd.jpg",
    "label": "已公佈評標結果",
    "closed": true,
-   "id": "n0204c64b9cd"
+   "id": "n0204c64b9cd",
+   "imgs": [
+    "files/n0204c64b9cd.jpg"
+   ],
+   "src": "https://drive.google.com/file/d/1zggkpjhEixrwDYLc64PVC7Rr7JwMbFs1/view"
   },
   {
    "school": "020",
@@ -3520,10 +4246,14 @@ window.BOARD={
    "title": "圖書購置（招標 4 J 組）",
    "url": "https://www.mbc.edu.mo/it-school/mbc/mbcindex.html",
    "note": "2026/2027 學校年度學校發展資助計劃—招標 4（詢價標）J 組；限獲邀公司，校方以電郵發出邀請；Drive 內有獨立組別標書及書單；10 月 15 日公佈開標結果、10 月 28 日公佈評標結果；附件未能完整讀取，截止時間及判給明細待核。",
-   "file": "https://drive.google.com/file/d/12wNNkjCzvrwqRN2dVyoX8V7Vagk15RyG/view",
+   "file": "files/n020fdbe3160.jpg",
    "label": "已公佈評標結果",
    "closed": true,
-   "id": "n020fdbe3160"
+   "id": "n020fdbe3160",
+   "imgs": [
+    "files/n020fdbe3160.jpg"
+   ],
+   "src": "https://drive.google.com/file/d/12wNNkjCzvrwqRN2dVyoX8V7Vagk15RyG/view"
   },
   {
    "school": "014",
@@ -3535,10 +4265,14 @@ window.BOARD={
    "title": "第一校 體育設備（智慧體育管理系統）",
    "url": "https://www.cdsj.edu.mo/zhao-biao-wen-jian/2627047sport",
    "note": "招標編號 04726271501（SC26-1190978）；項目 15.1.1 智慧體育管理系統（M26-0005929114）。交至第三校（天神巷 43 號）；10/22 下午 3 時截標，10/23 上午 10 時開標；判給澳門電訊股份有限公司。",
-   "file": "https://www.cdsj.edu.mo/_files/ugd/564bd8_0241b2b5983a46b2aa0f30ff3955f1d8.pdf",
+   "file": "files/n01451f38533.jpg",
    "label": "已公佈判給結果",
    "closed": true,
-   "id": "n01451f38533"
+   "id": "n01451f38533",
+   "imgs": [
+    "files/n01451f38533.jpg"
+   ],
+   "src": "https://www.cdsj.edu.mo/_files/ugd/564bd8_0241b2b5983a46b2aa0f30ff3955f1d8.pdf"
   },
   {
    "school": "014",
@@ -3550,10 +4284,14 @@ window.BOARD={
    "title": "第一校 人工智能實驗教室",
    "url": "https://www.cdsj.edu.mo/zhao-biao-wen-jian/2627047ai",
    "note": "招標編號 04726271601（SC26-1190977）；5 個項目：AI 拼搭模型、實物編程機械人、機械狗、AI 拼搭模型、百拼電子世界，可分項判給。交至第三校（天神巷 43 號）；10/22 下午 3 時截標，10/23 上午 10 時開標；全部判給匯盈科技有限公司。",
-   "file": "https://www.cdsj.edu.mo/_files/ugd/564bd8_065b55f39e754a18890d64ff9818adaf.pdf",
+   "file": "files/n0148c684dfc.jpg",
    "label": "已公佈判給結果",
    "closed": true,
-   "id": "n0148c684dfc"
+   "id": "n0148c684dfc",
+   "imgs": [
+    "files/n0148c684dfc.jpg"
+   ],
+   "src": "https://www.cdsj.edu.mo/_files/ugd/564bd8_065b55f39e754a18890d64ff9818adaf.pdf"
   },
   {
    "school": "014",
@@ -3565,10 +4303,14 @@ window.BOARD={
    "title": "第三校 體育設備",
    "url": "https://www.cdsj.edu.mo/zhao-biao-wen-jian/2627049sport",
    "note": "招標編號 04926271501（SC26-1191706）；項目：智慧體育一體機、智慧體育管理系統、排球球柱，可分項判給。交至第三校（天神巷 43 號）；10/22 下午 3 時截標，10/23 上午 10 時開標；項目 1、2 判給澳門電訊股份有限公司，項目 3（排球球柱）沒有公司投標。",
-   "file": "https://www.cdsj.edu.mo/_files/ugd/564bd8_7d0bfa5d5d304eb6aa9d5ab9f4b008d3.pdf",
+   "file": "files/n014b577634d.jpg",
    "label": "已公佈判給結果",
    "closed": true,
-   "id": "n014b577634d"
+   "id": "n014b577634d",
+   "imgs": [
+    "files/n014b577634d.jpg"
+   ],
+   "src": "https://www.cdsj.edu.mo/_files/ugd/564bd8_7d0bfa5d5d304eb6aa9d5ab9f4b008d3.pdf"
   },
   {
    "school": "014",
@@ -3580,10 +4322,14 @@ window.BOARD={
    "title": "第三校 人工智能實驗教室",
    "url": "https://www.cdsj.edu.mo/zhao-biao-wen-jian/2627049ai",
    "note": "招標編號 04926271601（SC26-1191718）；3 個項目：AI 拼搭模型套件、人工智能實驗教室平台/課程及教具、人工智能/高空經濟及物聯網科技實作套件，可分項判給。交至第三校（天神巷 43 號）；10/22 下午 3 時截標，10/23 上午 10 時開標；全部判給匯盈科技有限公司。",
-   "file": "https://www.cdsj.edu.mo/_files/ugd/efc878_9d0407a09b044549b02fc9382483b8a7.pdf",
+   "file": "files/n014fc09f47b.jpg",
    "label": "已公佈判給結果",
    "closed": true,
-   "id": "n014fc09f47b"
+   "id": "n014fc09f47b",
+   "imgs": [
+    "files/n014fc09f47b.jpg"
+   ],
+   "src": "https://www.cdsj.edu.mo/_files/ugd/efc878_9d0407a09b044549b02fc9382483b8a7.pdf"
   },
   {
    "school": "014",
@@ -3595,10 +4341,14 @@ window.BOARD={
    "title": "第二校 資訊設備",
    "url": "https://www.cdsj.edu.mo/zhao-biao-wen-jian/2627179it",
    "note": "招標編號 17926271402（SC26-1191573）；項目：3D 打印機及掃瞄儀、智慧教室無線接入點，可分項判給。交至第三校（天神巷 43 號）；10/22 下午 3 時截標，10/23 上午 10 時開標；3D 打印機及掃瞄儀判給匯盈科技有限公司，智慧教室無線接入點沒有公司投標。",
-   "file": "https://www.cdsj.edu.mo/_files/ugd/564bd8_405f3379c1e14271ace196972ea12888.pdf",
+   "file": "files/n014ce928d4b.jpg",
    "label": "已公佈判給結果",
    "closed": true,
-   "id": "n014ce928d4b"
+   "id": "n014ce928d4b",
+   "imgs": [
+    "files/n014ce928d4b.jpg"
+   ],
+   "src": "https://www.cdsj.edu.mo/_files/ugd/564bd8_405f3379c1e14271ace196972ea12888.pdf"
   },
   {
    "school": "014",
@@ -3610,10 +4360,14 @@ window.BOARD={
    "title": "第二校 體育設備",
    "url": "https://www.cdsj.edu.mo/zhao-biao-wen-jian/179sport",
    "note": "招標編號 17926271501（SC26-1191729）；項目：購置體育物資（排球球柱/底座支架）、智慧體育一體機、智慧體育管理系統，可分項判給。交至第三校（天神巷 43 號）；10/22 下午 3 時截標，10/23 上午 10 時開標；項目 1 沒有公司投標，項目 2、3 判給澳門電訊股份有限公司。",
-   "file": "https://www.cdsj.edu.mo/_files/ugd/564bd8_9a0d91dbb6ca4837bd57d4502eaf4b01.pdf",
+   "file": "files/n01474598d08.jpg",
    "label": "已公佈判給結果",
    "closed": true,
-   "id": "n01474598d08"
+   "id": "n01474598d08",
+   "imgs": [
+    "files/n01474598d08.jpg"
+   ],
+   "src": "https://www.cdsj.edu.mo/_files/ugd/564bd8_9a0d91dbb6ca4837bd57d4502eaf4b01.pdf"
   },
   {
    "school": "014",
@@ -3625,10 +4379,14 @@ window.BOARD={
    "title": "第二校 人工智能實驗教室",
    "url": "https://www.cdsj.edu.mo/zhao-biao-wen-jian/179aiplan",
    "note": "招標編號 17926271601（SC26-1192135）；4 個項目：人工智能實驗教室平台/課程及教具、AI 主導跨學科教學活動教具、AI 機械人、AI 機械狗，可分項判給。交至第三校（天神巷 43 號）；10/22 下午 3 時截標，10/23 上午 10 時開標；全部判給匯盈科技有限公司。",
-   "file": "https://www.cdsj.edu.mo/_files/ugd/efc878_de0eaf0664b842b4b3804d714b186c50.pdf",
+   "file": "files/n014b03f50b5.jpg",
    "label": "已公佈判給結果",
    "closed": true,
-   "id": "n014b03f50b5"
+   "id": "n014b03f50b5",
+   "imgs": [
+    "files/n014b03f50b5.jpg"
+   ],
+   "src": "https://www.cdsj.edu.mo/_files/ugd/efc878_de0eaf0664b842b4b3804d714b186c50.pdf"
   },
   {
    "school": "131",
@@ -3641,7 +4399,12 @@ window.BOARD={
    "note": "ASUM/TENDER/003/2627；11 月 11 日公佈判給結果。",
    "label": "已公佈判給結果",
    "closed": true,
-   "id": "n131d9a91a7c"
+   "id": "n131d9a91a7c",
+   "imgs": [
+    "files/n131d9a91a7c.jpg"
+   ],
+   "src": "https://www.asum.edu.mo/uploads/ueditor/file/20260928/1790557263763995.pdf",
+   "file": "files/n131d9a91a7c.jpg"
   },
   {
    "school": "131",
@@ -3654,7 +4417,12 @@ window.BOARD={
    "note": "ASUM/TENDER/004/2627；10 月 29 日公佈判給結果。",
    "label": "已公佈判給結果",
    "closed": true,
-   "id": "n131f8dff30e"
+   "id": "n131f8dff30e",
+   "imgs": [
+    "files/n131f8dff30e.jpg"
+   ],
+   "src": "https://www.asum.edu.mo/uploads/ueditor/file/20260928/1790581136342154.pdf",
+   "file": "files/n131f8dff30e.jpg"
   },
   {
    "school": "167",
@@ -3667,7 +4435,12 @@ window.BOARD={
    "note": "SC26-1189851；涵蓋互動顯示屏、教師及專職人員手提電腦、進階學生電腦及顯示器、軟件、3D 打印機及鐳射雕刻機、掃瞄器、統計／數據處理軟件；2026-10-21 14:00 開標；2026-10-21 公佈開標結果、2026-11-02 公佈甄選結果（思維電腦、卓越科技、匯盈科技、網通資訊、澳門實驗室設備等獲判給）。",
    "label": "已公佈甄選結果",
    "closed": true,
-   "id": "n167e02fe198"
+   "id": "n167e02fe198",
+   "imgs": [
+    "files/n167e02fe198.jpg"
+   ],
+   "src": "https://wp.pooito.edu.mo/inquiry/wp-content/uploads/sites/5/2026/09/SC26-1189851_2026-2027%E5%AD%B8%E5%B9%B4_%E6%A0%A1%E8%88%8D%E8%88%88%E5%BB%BA%E8%88%87%E4%BF%AE%E8%91%BA%E5%8F%8A%E8%A8%AD%E5%82%99%E8%B3%BC%E7%BD%AE-%E8%B3%87%E8%A8%8A%E8%A8%AD%E5%82%99_%E5%85%AC%E9%96%8B%E6%8B%9B%E6%A8%99%E5%8F%8A%E5%A0%B1%E5%83%B9%E5%96%AE.pdf",
+   "file": "files/n167e02fe198.jpg"
   },
   {
    "school": "167",
@@ -3680,7 +4453,12 @@ window.BOARD={
    "note": "SC26-1190029；涵蓋互動教學軟件－人工智能教學平台及資源、AI 實驗教室其他非年費項目（伺服器電腦、中高階算力手提電腦、樹莓派）、AI 數字微流控核酸檢測儀、電子創新小組常規教學設備；2026-10-21 16:00 開標；2026-10-21 公佈開標結果、2026-11-02 公佈甄選結果（匯盈科技、卓越科技、澳門深場科學國際、恆美科技教育用品批發獲判給）。",
    "label": "已公佈甄選結果",
    "closed": true,
-   "id": "n167ef1856fa"
+   "id": "n167ef1856fa",
+   "imgs": [
+    "files/n167ef1856fa.jpg"
+   ],
+   "src": "https://wp.pooito.edu.mo/inquiry/wp-content/uploads/sites/5/2026/09/SC26-1190029_2026-2027%E5%AD%B8%E5%B9%B4-%E4%BA%BA%E5%B7%A5%E6%99%BA%E8%83%BD%E5%AF%A6%E9%A9%97%E6%95%99%E5%AE%A4-%E5%85%AC%E9%96%8B%E6%8B%9B%E6%A8%99%E5%8F%8A%E5%A0%B1%E5%83%B9%E5%96%AE-2.pdf",
+   "file": "files/n167ef1856fa.jpg"
   },
   {
    "school": "167",
@@ -3693,7 +4471,12 @@ window.BOARD={
    "note": "SC26-1189802；涵蓋教師電腦、課室電子白板、實物投影儀、校園網絡設備升級工程、3D 打印機、禮堂直播設備 6 項；2026-10-27 15:00 開標；2026-10-28 公佈開標結果、2026-11-06 公佈甄選結果（卓越科技、思維電腦、匯盈科技獲判給）。",
    "label": "已公佈甄選結果",
    "closed": true,
-   "id": "n16726533c1b"
+   "id": "n16726533c1b",
+   "imgs": [
+    "files/n16726533c1b.jpg"
+   ],
+   "src": "https://wp.pooito.edu.mo/inquiry/wp-content/uploads/sites/5/2026/09/SC26-1189802_%E6%A0%A1%E8%88%8D%E8%88%88%E5%BB%BA%E8%88%87%E4%BF%AE%E8%91%BA%E5%8F%8A%E8%A8%AD%E5%82%99%E8%B3%BC%E7%BD%AE_%E8%B3%87%E8%A8%8A%E8%A8%AD%E5%82%99-%E5%85%AC%E9%96%8B%E6%8B%9B%E6%A8%99-.pdf",
+   "file": "files/n16726533c1b.jpg"
   },
   {
    "school": "167",
@@ -3706,7 +4489,12 @@ window.BOARD={
    "note": "SC26-1189801；限詢價邀請名單內公司；涵蓋校園監控、禮堂音響配套、大堂廣播和音響 3 項；2026-10-28 公佈開標結果、2026-11-06 公佈甄選結果：3 項均由思維電腦有限公司獲判給。",
    "label": "已公佈甄選結果",
    "closed": true,
-   "id": "n16725d4ba5d"
+   "id": "n16725d4ba5d",
+   "imgs": [
+    "files/n16725d4ba5d.jpg"
+   ],
+   "src": "https://wp.pooito.edu.mo/inquiry/wp-content/uploads/sites/5/2026/09/SC26-1189801_%E6%A0%A1%E8%88%8D%E8%88%88%E5%BB%BA%E8%88%87%E4%BF%AE%E8%91%BA%E5%8F%8A%E8%A8%AD%E5%82%99%E8%B3%BC%E7%BD%AE-%E5%85%B6%E4%BB%96%E8%A8%AD%E5%82%99%EF%BC%88%E9%9F%B3%E9%9F%BF%E5%8F%8A%E7%9B%A3%E6%8E%A7%EF%BC%89-%E6%9B%B8%E9%9D%A2%E8%A9%A2%E5%83%B9.pdf",
+   "file": "files/n16725d4ba5d.jpg"
   },
   {
    "school": "167",
@@ -3719,7 +4507,12 @@ window.BOARD={
    "note": "SC26-1190876；涵蓋機械車編程教學（M26-0005936715）、機械狗編程教學（M26-0005936742）、AI 人機互動體驗（M26-0005936766）3 項；2026-10-29 公佈開標結果、2026-11-06 公佈甄選結果：恆美科技教育用品批發、進智科技有限公司、光大數碼科技有限公司分別獲判給。",
    "label": "已公佈甄選結果",
    "closed": true,
-   "id": "n167334ade4b"
+   "id": "n167334ade4b",
+   "imgs": [
+    "files/n167334ade4b.jpg"
+   ],
+   "src": "https://wp.pooito.edu.mo/inquiry/wp-content/uploads/sites/5/2026/09/SC26-1190876_%E4%BA%BA%E5%B7%A5%E6%99%BA%E8%83%BD%E5%AF%A6%E9%A9%97%E6%95%99%E5%AE%A4-%E6%9B%B8%E9%9D%A2%E8%A9%A2%E5%83%B9.pdf",
+   "file": "files/n167334ade4b.jpg"
   },
   {
    "school": "167",
@@ -3732,7 +4525,12 @@ window.BOARD={
    "note": "SC26-1190435；涵蓋實物投影機（14.1.2）、互動顯示屏／電子白板（14.1.3）、學生電腦－機身（14.1.4）3 項；2026-10-27 15:00 開標；2026-10-27 公佈開標結果、2026-11-06 公佈甄選結果：3 項均由思維電腦有限公司獲判給。",
    "label": "已公佈甄選結果",
    "closed": true,
-   "id": "n1679dda27e5"
+   "id": "n1679dda27e5",
+   "imgs": [
+    "files/n1679dda27e5.jpg"
+   ],
+   "src": "https://wp.pooito.edu.mo/inquiry/wp-content/uploads/sites/5/2026/09/%E8%B3%87%E8%A8%8A%E8%A8%AD%E5%82%99_%E7%B4%99%E6%9C%AC.pdf",
+   "file": "files/n1679dda27e5.jpg"
   },
   {
    "school": "167",
@@ -3745,7 +4543,12 @@ window.BOARD={
    "note": "SC26-1190937；限獲邀公司報價（曾邀請進智科技、展澳科技等）；項目一 驅動機械車編程教學（小五、六）【M26-0005936778】：機械車套件連配件 6 套及機器人訓練場地連道具包 1 套；項目二 AI 人機互動體驗【M26-0005936781】：人形機械人 1 項（RIEdu 智能版）；兩項分別判給；截止前交美麗街 11 號或電郵；2026-10-26 開標、2026-11-06 公佈甄選結果：項目一恆美科技教育用品批發、項目二匯盈科技有限公司獲判給。",
    "label": "已公佈甄選結果",
    "closed": true,
-   "id": "n167d281be3c"
+   "id": "n167d281be3c",
+   "imgs": [
+    "files/n167d281be3c.jpg"
+   ],
+   "src": "",
+   "file": "files/n167d281be3c.jpg"
   },
   {
    "school": "014",
@@ -3757,10 +4560,14 @@ window.BOARD={
    "title": "第二校 姐妹學校交流（深圳深灣小學）",
    "url": "https://www.cdsj.edu.mo/zhao-biao-wen-jian/20262027%E5%AD%B8%E5%B9%B4%E8%81%96%E8%8B%A5%E7%91%9F%E6%95%99%E5%8D%80%E4%B8%AD%E5%AD%B8%E7%AC%AC%E4%BA%8C%E6%A0%A1-%E5%A7%90%E5%A6%B9%E5%AD%B8%E6%A0%A1%E4%BA%A4%E6%B5%81-%E8%88%87%E6%B7%B1%E5%9C%B3%E5%B8%82%E5%8D%97%E5%B1%B1%E5%AF%A6%E9%A9%97%E6%95%99%E8%82%B2%E9%9B%86%E5%9C%98%E6%B7%B1%E7%81%A3%E5%B0%8F%E5%AD%B8%E4%BA%A4%E6%B5%81%E6%B4%BB%E5%8B%95",
    "note": "招標編號 17926270603（SC26-1192383）；項目為姐妹學校締結與交流活動—與深圳市南山實驗教育集團深灣小學交流活動。交至第三校（天神巷 43 號）；10/13 中午 12:00 截標，10/16 下午 2:30 開標；11/4 判給金時代旅遊有限公司 $52,500。",
-   "file": "https://www.cdsj.edu.mo/_files/ugd/564bd8_102a2f089a7a4dd38c4401a4e0d9819a.pdf",
+   "file": "files/n014946fb437.jpg",
    "label": "已公佈判給結果",
    "closed": true,
-   "id": "n014946fb437"
+   "id": "n014946fb437",
+   "imgs": [
+    "files/n014946fb437.jpg"
+   ],
+   "src": "https://www.cdsj.edu.mo/_files/ugd/564bd8_102a2f089a7a4dd38c4401a4e0d9819a.pdf"
   },
   {
    "school": "014",
@@ -3772,10 +4579,14 @@ window.BOARD={
    "title": "第三校 姐妹學校交流（嘉興市南湖實驗學校）",
    "url": "https://www.cdsj.edu.mo/zhao-biao-wen-jian/20262027%E5%AD%B8%E5%B9%B4%E8%81%96%E8%8B%A5%E7%91%9F%E6%95%99%E5%8D%80%E4%B8%AD%E5%AD%B8%E7%AC%AC%E4%B8%89%E6%A0%A1-%E5%A7%90%E5%A6%B9%E5%AD%B8%E6%A0%A1%E4%BA%A4%E6%B5%81-%E5%98%89%E8%88%88%E5%B8%82%E5%8D%97%E6%B9%96%E5%AF%A6%E9%A9%97%E5%AD%B8%E6%A0%A1%E4%BA%A4%E6%B5%81%E6%B4%BB%E5%8B%95",
    "note": "招標編號 04926270602；項目為姐妹學校交流—第一類別（姐妹學校締結與交流活動）—與嘉興市南湖實驗學校交流活動。交至第三校（天神巷 43 號）；10/16 中午 12:00 截標，同日（10/16）下午 2:30 開標；11/4 判給澳門中國國際旅行社有限公司 $104,500。",
-   "file": "https://www.cdsj.edu.mo/_files/ugd/564bd8_d9744850313e4f7fadd197783323db72.pdf",
+   "file": "files/n0146cf170e4.jpg",
    "label": "已公佈判給結果",
    "closed": true,
-   "id": "n0146cf170e4"
+   "id": "n0146cf170e4",
+   "imgs": [
+    "files/n0146cf170e4.jpg"
+   ],
+   "src": "https://www.cdsj.edu.mo/_files/ugd/564bd8_d9744850313e4f7fadd197783323db72.pdf"
   },
   {
    "school": "014",
@@ -3787,10 +4598,14 @@ window.BOARD={
    "title": "第三校 高中畢業旅行",
    "url": "https://www.cdsj.edu.mo/zhao-biao-wen-jian/20262027%E5%AD%B8%E5%B9%B4%E8%81%96%E8%8B%A5%E7%91%9F%E6%95%99%E5%8D%80%E4%B8%AD%E5%AD%B8%E7%AC%AC%E4%B8%89%E6%A0%A1-%E9%AB%98%E4%B8%AD%E7%95%A2%E6%A5%AD%E6%97%85%E8%A1%8C",
    "note": "招標編號 04926270601（SC26-1190990）。交至第三校（天神巷 43 號）；10/16 中午 12:00 截標，同日（10/16）下午 2:30 開標；10/30 判給環球國際旅行社有限公司 $307,400。",
-   "file": "https://www.cdsj.edu.mo/_files/ugd/564bd8_eb72dcf67b014ffaac6f2150d57490ef.pdf",
+   "file": "files/n0145af123a1.jpg",
    "label": "已公佈判給結果",
    "closed": true,
-   "id": "n0145af123a1"
+   "id": "n0145af123a1",
+   "imgs": [
+    "files/n0145af123a1.jpg"
+   ],
+   "src": "https://www.cdsj.edu.mo/_files/ugd/564bd8_eb72dcf67b014ffaac6f2150d57490ef.pdf"
   },
   {
    "school": "072",
@@ -3801,10 +4616,14 @@ window.BOARD={
    "title": "體育設備－AI 體育（正校）",
    "url": "https://kwongtai.edu.mo/articles/4590",
    "note": "正校（023 校部）；編號 M26-0005934334；整個項目判予同一公司；10/22 判給夏鼎科技有限公司 MOP 160,000（81 分）。",
-   "file": "https://kwongtai.edu.mo/uploads/023書面詢價_20262027體育設備-AI體育_詢價文件.pdf",
+   "file": "files/n072f29be966.jpg",
    "label": "已公佈判給結果",
    "closed": true,
-   "id": "n072f29be966"
+   "id": "n072f29be966",
+   "imgs": [
+    "files/n072f29be966.jpg"
+   ],
+   "src": "https://kwongtai.edu.mo/uploads/023書面詢價_20262027體育設備-AI體育_詢價文件.pdf"
   },
   {
    "school": "072",
@@ -3815,10 +4634,14 @@ window.BOARD={
    "title": "體育設備－AI 體育（分校）",
    "url": "https://kwongtai.edu.mo/articles/4589",
    "note": "分校（112 校部）；編號 M26-0005928666；整個項目判予同一公司；10/22 判給夏鼎科技有限公司 MOP 110,000（73 分）。",
-   "file": "https://kwongtai.edu.mo/uploads/112書面詢價_20262027體育設備-AI體育_詢價文件.pdf",
+   "file": "files/n072b1a021b7.jpg",
    "label": "已公佈判給結果",
    "closed": true,
-   "id": "n072b1a021b7"
+   "id": "n072b1a021b7",
+   "imgs": [
+    "files/n072b1a021b7.jpg"
+   ],
+   "src": "https://kwongtai.edu.mo/uploads/112書面詢價_20262027體育設備-AI體育_詢價文件.pdf"
   },
   {
    "school": "168",
@@ -3829,10 +4652,14 @@ window.BOARD={
    "title": "資訊設備購置服務",
    "url": "https://www.mss.edu.mo/schoolinf/info/1473-tender2627",
    "note": "報價書編號 MSS/QUOTE/2026092101；開標 2026-10-21 13:30；判給結果 2026-11-25 公佈。",
-   "file": "https://www.mss.edu.mo/images/tender/MSS/QUOTE/2026092101/2026-2027_SC26-1189282_%E6%A0%A1%E8%88%8D%E8%88%88%E5%BB%BA%E8%88%87%E4%BF%AE%E8%91%BA%E5%8F%8A%E8%A8%AD%E5%82%99%E8%B3%BC%E7%BD%AE_%E8%B3%87%E8%A8%8A%E8%A8%AD%E5%82%99(%E5%85%AC%E9%96%8B%E6%8B%9B%E6%A8%99)_%E5%85%AC%E9%96%8B%E6%8B%9B%E6%A8%99%E5%85%AC%E5%91%8A.pdf",
+   "file": "files/n168b36587b3.jpg",
    "label": "已公佈判給結果",
    "closed": true,
-   "id": "n168b36587b3"
+   "id": "n168b36587b3",
+   "imgs": [
+    "files/n168b36587b3.jpg"
+   ],
+   "src": "https://www.mss.edu.mo/images/tender/MSS/QUOTE/2026092101/2026-2027_SC26-1189282_%E6%A0%A1%E8%88%8D%E8%88%88%E5%BB%BA%E8%88%87%E4%BF%AE%E8%91%BA%E5%8F%8A%E8%A8%AD%E5%82%99%E8%B3%BC%E7%BD%AE_%E8%B3%87%E8%A8%8A%E8%A8%AD%E5%82%99(%E5%85%AC%E9%96%8B%E6%8B%9B%E6%A8%99)_%E5%85%AC%E9%96%8B%E6%8B%9B%E6%A8%99%E5%85%AC%E5%91%8A.pdf"
   },
   {
    "school": "063",
@@ -3844,7 +4671,12 @@ window.BOARD={
    "title": "幼稚園體驗人工智能教育教具（小學部）",
    "url": "http://www.keangpeng.edu.mo/images/doc/primary/2026_2027/20260925%E5%B9%BC%E7%A8%9A%E5%9C%92%E9%AB%94%E9%A9%97%E4%BA%BA%E5%B7%A5%E6%99%BA%E8%83%BD%E6%95%99%E8%82%B2%E6%95%99%E5%85%B7%E6%9B%B8%E9%9D%A2%E8%A9%A2%E5%83%B9%E6%96%87%E4%BB%B6.pdf",
    "note": "小學部；須競投全部項目；校址澳門俾利喇街 126-128A 號；公告頁未列發佈日，按 PDF 所載詢價起始日標示；未見判給結果。",
-   "id": "n063efa6bb5c"
+   "id": "n063efa6bb5c",
+   "imgs": [
+    "files/n063efa6bb5c.jpg"
+   ],
+   "src": "http://www.keangpeng.edu.mo/images/doc/primary/2026_2027/20260925%E5%B9%BC%E7%A8%9A%E5%9C%92%E9%AB%94%E9%A9%97%E4%BA%BA%E5%B7%A5%E6%99%BA%E8%83%BD%E6%95%99%E8%82%B2%E6%95%99%E5%85%B7%E6%9B%B8%E9%9D%A2%E8%A9%A2%E5%83%B9%E6%96%87%E4%BB%B6.pdf",
+   "file": "files/n063efa6bb5c.jpg"
   },
   {
    "school": "080",
@@ -3857,7 +4689,12 @@ window.BOARD={
    "note": "邀請 5 間公司報價（展澳科技、夏鼎科技、承德科技、澳門電訊、科大訊飛（澳門））；2026-10-06 開標結果：展澳科技有限公司及澳門電訊股份有限公司獲接納；未見另行公佈判給結果。",
    "label": "已公佈開標結果",
    "closed": true,
-   "id": "n080140bce57"
+   "id": "n080140bce57",
+   "imgs": [
+    "files/n080140bce57.jpg"
+   ],
+   "src": "",
+   "file": "files/n080140bce57.jpg"
   },
   {
    "school": "080",
@@ -3870,7 +4707,12 @@ window.BOARD={
    "note": "邀請 6 間公司報價（百康專業運動用品、松森體育用品、致富商業中心、新世澳體育用品及工程、友樂文娛體育會、Amizade Macau）；2026-10-06 開標結果：新世澳體育用品及工程有限公司、致富商業中心、松森體育用品獲接納；未見另行公佈判給結果。",
    "label": "已公佈開標結果",
    "closed": true,
-   "id": "n080e8361acd"
+   "id": "n080e8361acd",
+   "imgs": [
+    "files/n080e8361acd.jpg"
+   ],
+   "src": "",
+   "file": "files/n080e8361acd.jpg"
   },
   {
    "school": "168",
@@ -3881,10 +4723,14 @@ window.BOARD={
    "title": "參訪或學習交流活動（第一次招標）",
    "url": "https://www.mss.edu.mo/schoolinf/info/1473-tender2627",
    "note": "報價書編號 MSSQUOTE2026091601；開標 2026-10-22 13:30；判給結果 2026-11-09 公佈。",
-   "file": "https://www.mss.edu.mo/images/tender/MSSQUOTE2026091601/26-27%E5%AD%B8%E5%B9%B4_%E5%8F%83%E8%A8%AA%E6%88%96%E5%AD%B8%E7%BF%92%E4%BA%A4%E6%B5%81%E6%B4%BB%E5%8B%95_%E7%AC%AC%E4%B8%80%E6%AC%A1%E5%85%AC%E9%96%8B%E6%8B%9B%E6%A8%99%E5%85%AC%E5%91%8A%EF%BC%88%E5%A0%B1%E5%83%B9%E6%9B%B8%E7%B7%A8%E8%99%9F%EF%BC%9AMSSQUOTE2026091601).pdf",
+   "file": "files/n168e0ade4b4.jpg",
    "label": "已公佈判給結果",
    "closed": true,
-   "id": "n168e0ade4b4"
+   "id": "n168e0ade4b4",
+   "imgs": [
+    "files/n168e0ade4b4.jpg"
+   ],
+   "src": "https://www.mss.edu.mo/images/tender/MSSQUOTE2026091601/26-27%E5%AD%B8%E5%B9%B4_%E5%8F%83%E8%A8%AA%E6%88%96%E5%AD%B8%E7%BF%92%E4%BA%A4%E6%B5%81%E6%B4%BB%E5%8B%95_%E7%AC%AC%E4%B8%80%E6%AC%A1%E5%85%AC%E9%96%8B%E6%8B%9B%E6%A8%99%E5%85%AC%E5%91%8A%EF%BC%88%E5%A0%B1%E5%83%B9%E6%9B%B8%E7%B7%A8%E8%99%9F%EF%BC%9AMSSQUOTE2026091601).pdf"
   },
   {
    "school": "188",
@@ -3894,10 +4740,14 @@ window.BOARD={
    "title": "深圳光明區高級中學姐妹校交流",
    "url": "http://www.cdsj6.edu.mo/%E6%9B%B8%E9%9D%A2%E8%A9%A2%E5%83%B9%E5%8F%8A%E5%85%AC%E9%96%8B%E6%8B%9B%E6%A8%99%E7%9B%B8%E9%97%9C%E8%B3%87%E8%A8%8A/20262027%E5%AD%B8%E5%B9%B4/2026-09-23-%E6%B7%B1%E5%9C%B3%E5%85%89%E6%98%8E%E9%AB%98%E4%B8%AD%E5%85%AC%E9%96%8B%E6%8B%9B%E6%A8%99",
    "note": "頁面標題為「深圳光明高中公開招標」；2026-10-22 已公佈判給結果（〈深圳光明區高級中學姐妹校交流判給結果〉）。附件 PDF 未能讀取，截標時間不詳。",
-   "file": "https://drive.google.com/uc?id=1xUrDgO2VMbGifMCFHO2D9KeQlavmUFrf&export=download",
+   "file": "files/n188f2804db4.jpg",
    "label": "已公佈判給結果",
    "closed": true,
-   "id": "n188f2804db4"
+   "id": "n188f2804db4",
+   "imgs": [
+    "files/n188f2804db4.jpg"
+   ],
+   "src": "https://drive.google.com/uc?id=1xUrDgO2VMbGifMCFHO2D9KeQlavmUFrf&export=download"
   },
   {
    "school": "188",
@@ -3907,10 +4757,14 @@ window.BOARD={
    "title": "高三畢業旅行",
    "url": "http://www.cdsj6.edu.mo/%E6%9B%B8%E9%9D%A2%E8%A9%A2%E5%83%B9%E5%8F%8A%E5%85%AC%E9%96%8B%E6%8B%9B%E6%A8%99%E7%9B%B8%E9%97%9C%E8%B3%87%E8%A8%8A/20262027%E5%AD%B8%E5%B9%B4/2026-09-23-%E9%AB%98%E4%B8%89%E7%95%A2%E6%A5%AD%E6%97%85%E8%A1%8C%E5%85%AC%E9%96%8B%E6%8B%9B%E6%A8%99",
    "note": "2026-10-22 已公佈判給結果（〈高三畢業旅行判給結果〉）。附件 PDF 未能讀取，截標時間不詳。",
-   "file": "https://drive.google.com/uc?id=1GM0Nhd_GlxGTM34A94Wm2R0wV1z4QIwl&export=download",
+   "file": "files/n188c25da945.jpg",
    "label": "已公佈判給結果",
    "closed": true,
-   "id": "n188c25da945"
+   "id": "n188c25da945",
+   "imgs": [
+    "files/n188c25da945.jpg"
+   ],
+   "src": "https://drive.google.com/uc?id=1GM0Nhd_GlxGTM34A94Wm2R0wV1z4QIwl&export=download"
   },
   {
    "school": "020",
@@ -3920,10 +4774,14 @@ window.BOARD={
    "title": "校舍興建與修葺及設備購置－校舍修葺（招標 3 A 組）",
    "url": "https://www.mbc.edu.mo/it-school/mbc/mbcindex.html",
    "note": "2026/2027 學校年度學校發展資助計劃—招標 3（公開標）A 組；Drive 內有獨立組別標書 PDF；10 月 15 日公佈開標結果、10 月 28 日公佈評標結果；附件未能完整讀取，截止時間及判給明細待核。",
-   "file": "https://drive.google.com/file/d/13QDXlEOua_lriMVckb3OzrxvxpfMiEJL/view",
+   "file": "files/n0208270f61c.jpg",
    "label": "已公佈評標結果",
    "closed": true,
-   "id": "n0208270f61c"
+   "id": "n0208270f61c",
+   "imgs": [
+    "files/n0208270f61c.jpg"
+   ],
+   "src": "https://drive.google.com/file/d/13QDXlEOua_lriMVckb3OzrxvxpfMiEJL/view"
   },
   {
    "school": "020",
@@ -3933,10 +4791,14 @@ window.BOARD={
    "title": "校舍興建與修葺及設備購置－科普教育設備（招標 3 B 組）",
    "url": "https://www.mbc.edu.mo/it-school/mbc/mbcindex.html",
    "note": "2026/2027 學校年度學校發展資助計劃—招標 3（公開標）B 組；Drive 內有獨立組別標書 PDF；10 月 15 日公佈開標結果、10 月 28 日公佈評標結果；附件未能完整讀取，截止時間及判給明細待核。",
-   "file": "https://drive.google.com/file/d/1R6h-w1VFUxL8N-KdzuwR153J82Aq24cY/view",
+   "file": "files/n020efde5244.jpg",
    "label": "已公佈評標結果",
    "closed": true,
-   "id": "n020efde5244"
+   "id": "n020efde5244",
+   "imgs": [
+    "files/n020efde5244.jpg"
+   ],
+   "src": "https://drive.google.com/file/d/1R6h-w1VFUxL8N-KdzuwR153J82Aq24cY/view"
   },
   {
    "school": "020",
@@ -3946,10 +4808,14 @@ window.BOARD={
    "title": "校舍興建與修葺及設備購置－資訊設備（招標 3 C 組）",
    "url": "https://www.mbc.edu.mo/it-school/mbc/mbcindex.html",
    "note": "2026/2027 學校年度學校發展資助計劃—招標 3（公開標）C 組；Drive 內有獨立組別標書 PDF；10 月 15 日公佈開標結果、10 月 28 日公佈評標結果；附件未能完整讀取，截止時間及判給明細待核。",
-   "file": "https://drive.google.com/file/d/1gx0-clU1vR7LjfmLHzrY04OvWCTloMdz/view",
+   "file": "files/n02068eb908a.jpg",
    "label": "已公佈評標結果",
    "closed": true,
-   "id": "n02068eb908a"
+   "id": "n02068eb908a",
+   "imgs": [
+    "files/n02068eb908a.jpg"
+   ],
+   "src": "https://drive.google.com/file/d/1gx0-clU1vR7LjfmLHzrY04OvWCTloMdz/view"
   },
   {
    "school": "020",
@@ -3959,10 +4825,14 @@ window.BOARD={
    "title": "體育設備（招標 3 H 組）",
    "url": "https://www.mbc.edu.mo/it-school/mbc/mbcindex.html",
    "note": "2026/2027 學校年度學校發展資助計劃—招標 3（公開標）H 組；Drive 內有獨立組別標書 PDF；10 月 15 日公佈開標結果、10 月 28 日公佈評標結果；附件未能完整讀取，截止時間及判給明細待核。",
-   "file": "https://drive.google.com/file/d/1Q1EvyRx2z93VDGO6rOu60Ga3skx1sYKa/view",
+   "file": "files/n02025997018.jpg",
    "label": "已公佈評標結果",
    "closed": true,
-   "id": "n02025997018"
+   "id": "n02025997018",
+   "imgs": [
+    "files/n02025997018.jpg"
+   ],
+   "src": "https://drive.google.com/file/d/1Q1EvyRx2z93VDGO6rOu60Ga3skx1sYKa/view"
   },
   {
    "school": "020",
@@ -3972,10 +4842,14 @@ window.BOARD={
    "title": "參訪或學習交流（招標 3 I 組）",
    "url": "https://www.mbc.edu.mo/it-school/mbc/mbcindex.html",
    "note": "2026/2027 學校年度學校發展資助計劃—招標 3（公開標）I 組；校方 10 月 9 日就本組發出補充說明，Drive 內 I 組 PDF 亦於 10 月 8 日更新；10 月 15 日公佈開標結果、10 月 28 日公佈評標結果；附件未能完整讀取，截止時間及判給明細待核。",
-   "file": "https://drive.google.com/file/d/1r1LtCyzs40NRm6nh6JuMKRTAZesdKVda/view",
+   "file": "files/n02091c862fd.jpg",
    "label": "已公佈評標結果",
    "closed": true,
-   "id": "n02091c862fd"
+   "id": "n02091c862fd",
+   "imgs": [
+    "files/n02091c862fd.jpg"
+   ],
+   "src": "https://drive.google.com/file/d/1r1LtCyzs40NRm6nh6JuMKRTAZesdKVda/view"
   },
   {
    "school": "020",
@@ -3985,10 +4859,14 @@ window.BOARD={
    "title": "人工智能實驗教室（招標 3 K 組）",
    "url": "https://www.mbc.edu.mo/it-school/mbc/mbcindex.html",
    "note": "2026/2027 學校年度學校發展資助計劃—招標 3（公開標）K 組；Drive 內有獨立組別標書 PDF；10 月 15 日公佈開標結果、10 月 28 日公佈評標結果；附件未能完整讀取，截止時間及判給明細待核。",
-   "file": "https://drive.google.com/file/d/1JYqZeJtAhA1JqDpfB53SWCzYiSVvGMIz/view",
+   "file": "files/n020cb68df6d.jpg",
    "label": "已公佈評標結果",
    "closed": true,
-   "id": "n020cb68df6d"
+   "id": "n020cb68df6d",
+   "imgs": [
+    "files/n020cb68df6d.jpg"
+   ],
+   "src": "https://drive.google.com/file/d/1JYqZeJtAhA1JqDpfB53SWCzYiSVvGMIz/view"
   },
   {
    "school": "064",
@@ -4001,7 +4879,12 @@ window.BOARD={
    "note": "招標編號 SW2627-010；行程 2026-12-16 至 2026-12-20；報價期 2026-09-22 至 2026-10-13 16:00；交回祐漢新邨第八街 37A-39 號新華學校（中學部）；2026-10-22 公佈判給結果。",
    "label": "已公佈判給結果",
    "closed": true,
-   "id": "n064e1d5aaf5"
+   "id": "n064e1d5aaf5",
+   "imgs": [
+    "files/n064e1d5aaf5.jpg"
+   ],
+   "src": "https://www.sunwah.edu.mo/26-27%E5%AD%B8%E5%B9%B4%20%E6%8B%9B%E6%A8%99%E6%96%87%E4%BB%B6/20261220_Z0Z6%E2%88%95Z0Z7%E5%AD%B8%E6%A0%A1%E5%B9%B4%E5%BA%A6%E8%88%89%E8%A1%8C%E7%9A%84%E9%AB%98%E4%B8%AD%E7%95%A2%E6%A5%AD%E6%97%85%E8%A1%8C%E8%A1%8C%E7%A8%8B%E6%9C%8Dl.pdf",
+   "file": "files/n064e1d5aaf5.jpg"
   },
   {
    "school": "064",
@@ -4014,7 +4897,12 @@ window.BOARD={
    "note": "招標編號 SW2627-011；行程 2027-04-02 至 2027-04-06；報價期 2026-09-22 至 2026-10-13 16:00；交回祐漢新邨第八街 37A-39 號新華學校（中學部）；2026-10-30 公佈判給結果。",
    "label": "已公佈判給結果",
    "closed": true,
-   "id": "n064f2cdf843"
+   "id": "n064f2cdf843",
+   "imgs": [
+    "files/n064f2cdf843.jpg"
+   ],
+   "src": "https://www.sunwah.edu.mo/26-27%E5%AD%B8%E5%B9%B4%20%E6%8B%9B%E6%A8%99%E6%96%87%E4%BB%B6/20260921_Z0Z6%EF%BC%8FZ0z7%E5%AD%B8%E6%A0%A1%E5%B9%B4%E5%BA%A6%E8%88%89%E8%A1%8C%E7%9A%84%E8%AA%8D%E8%AD%98%E7%A5%96%E5%9C%8B%E3%80%81%E6%84%9B%E6%88%91%E4%B8%AD%E8%8F%AF%EF%BC%8D%E4%B8%80%E6%B5%B7%E5%8D%97%E5%AD%B8%E7%BF%92%E4%BA%A4%E6%B5%81%E5%9C%98%E8%A1%8C%E7%A8%8B%E6%9C%8D%E5%8B%99.pdf",
+   "file": "files/n064f2cdf843.jpg"
   },
   {
    "school": "080",
@@ -4027,7 +4915,12 @@ window.BOARD={
    "note": "2026-10-13 15:00 開標；2026-10-29 判給結果：續期輔助教學軟件（14.6.5）卓越科技有限公司、智慧聽說課堂（14.6.6）展澳科技有限公司、鐳射切割機購置（14.6.8）藍點科普教育有限公司、圖書館管理系統（14.6.10）Canon Hongkong Company Limited（Macau Branch）。",
    "label": "已公佈判給結果",
    "closed": true,
-   "id": "n08073f057c4"
+   "id": "n08073f057c4",
+   "imgs": [
+    "files/n08073f057c4.jpg"
+   ],
+   "src": "",
+   "file": "files/n08073f057c4.jpg"
   },
   {
    "school": "012",
@@ -4041,7 +4934,12 @@ window.BOARD={
    "note": "編號 SC26-1192043；即日起至 9/23 截標，9/21 08:30 起收標；判給結果 9/29 公佈（夏鼎科技有限公司）。",
    "label": "已公佈判給結果",
    "closed": true,
-   "id": "n012935b4f69"
+   "id": "n012935b4f69",
+   "imgs": [
+    "files/n012935b4f69.jpg"
+   ],
+   "src": "https://www.louhau.edu.mo/www/bidding/k/2026-2027%E9%AB%94%E8%82%B2%E8%A8%AD%E5%82%99.pdf",
+   "file": "files/n012935b4f69.jpg"
   },
   {
    "school": "012",
@@ -4055,7 +4953,12 @@ window.BOARD={
    "note": "編號 SC26-1189941；公開招標，須競投全部項目；收標 9/21 08:30 至 9/23 12:00；判給結果 9/29 公佈。",
    "label": "已公佈判給結果",
    "closed": true,
-   "id": "n012b683a0fb"
+   "id": "n012b683a0fb",
+   "imgs": [
+    "files/n012b683a0fb.jpg"
+   ],
+   "src": "https://www.louhau.edu.mo/www/bidding/k/2026-2027%E5%AD%B8%E7%94%9F%E6%A0%A1%E5%A4%96%E5%BE%B7%E8%82%B2%E7%A0%94%E5%AD%B8%E6%B4%BB%E5%8B%95%E6%A8%99%E6%9B%B8%E6%96%87%E4%BB%B6.pdf",
+   "file": "files/n012b683a0fb.jpg"
   },
   {
    "school": "012",
@@ -4069,7 +4972,12 @@ window.BOARD={
    "note": "編號 SC26-1189936（教學人員學習及弘揚中國歷史文化）、SC26-1189939（姐妹學校交流）；可選擇競投全部或部分項目，分項判給；判給結果 9/29 公佈。",
    "label": "已公佈判給結果",
    "closed": true,
-   "id": "n0120be3cbeb"
+   "id": "n0120be3cbeb",
+   "imgs": [
+    "files/n0120be3cbeb.jpg"
+   ],
+   "src": "https://www.louhau.edu.mo/www/bidding/k/2026-2027%E5%8F%83%E8%A8%AA%E6%88%96%E5%AD%B8%E7%BF%92%E4%BA%A4%E6%B5%81%E6%A8%99%E6%9B%B8%E6%96%87%E4%BB%B6.pdf",
+   "file": "files/n0120be3cbeb.jpg"
   },
   {
    "school": "012",
@@ -4083,7 +4991,12 @@ window.BOARD={
    "note": "編號 SC26-1191625；即日起至 9/23 截標，9/21 08:30 起收標；判給結果 9/29 公佈。",
    "label": "已公佈判給結果",
    "closed": true,
-   "id": "n0121152c744"
+   "id": "n0121152c744",
+   "imgs": [
+    "files/n0121152c744.jpg"
+   ],
+   "src": "https://www.louhau.edu.mo/www/bidding/k/2026-2027%E6%A0%A1%E8%88%8D%E8%88%88%E5%BB%BA%E8%88%87%E4%BF%AE%E8%91%BA%E5%8F%8A%E8%A8%AD%E5%82%99%E8%B3%BC%E7%BD%AE%E8%B3%87%E8%A8%8A%E8%A8%AD%E5%82%99.pdf",
+   "file": "files/n0121152c744.jpg"
   },
   {
    "school": "043",
@@ -4095,10 +5008,14 @@ window.BOARD={
    "title": "教學人員學習及弘揚中國歷史文化行程服務",
    "url": "https://www.phcsuc.edu.mo/?page_id=24177",
    "note": "編號 031/26/004；須帶公司印章到分校校務處遞交；10/13 09:30 開標（5 間公司），10/15 判給華盛國際旅遊有限公司（上海中華文化及科技探索 5 天學習團，M26-0005939198）。",
-   "file": "https://www.phcsuc.edu.mo/wp-content/uploads/2026/09/031-26-0042026-2027_%E5%85%AC%E9%96%8B%E6%8B%9B%E6%A8%99%E6%96%87%E4%BB%B6_%E5%8F%83%E8%A8%AA%E6%88%96%E5%AD%B8%E7%BF%92%E4%BA%A4%E6%B5%81%E6%B4%BB%E5%8B%95-%E6%95%99%E5%AD%B8%E4%BA%BA%E5%93%A1%E5%AD%B8%E7%BF%92%E5%8F%8A%E5%BC%98%E6%8F%9A%E4%B8%AD%E5%9C%8B%E6%AD%B7%E5%8F%B2%E6%96%87%E5%8C%96.pdf",
+   "file": "files/n043c439ee65.jpg",
    "label": "已公佈判給結果",
    "closed": true,
-   "id": "n043c439ee65"
+   "id": "n043c439ee65",
+   "imgs": [
+    "files/n043c439ee65.jpg"
+   ],
+   "src": "https://www.phcsuc.edu.mo/wp-content/uploads/2026/09/031-26-0042026-2027_%E5%85%AC%E9%96%8B%E6%8B%9B%E6%A8%99%E6%96%87%E4%BB%B6_%E5%8F%83%E8%A8%AA%E6%88%96%E5%AD%B8%E7%BF%92%E4%BA%A4%E6%B5%81%E6%B4%BB%E5%8B%95-%E6%95%99%E5%AD%B8%E4%BA%BA%E5%93%A1%E5%AD%B8%E7%BF%92%E5%8F%8A%E5%BC%98%E6%8F%9A%E4%B8%AD%E5%9C%8B%E6%AD%B7%E5%8F%B2%E6%96%87%E5%8C%96.pdf"
   },
   {
    "school": "005",
@@ -4112,7 +5029,12 @@ window.BOARD={
    "note": "公開招標，可競投全部或部分項目；共 5 團（高三畢業旅行 SC26-1189724／M26-0005918048、廣州深圳三天體驗營、認識祖國愛我中華－西安 6 天團、世界機器人大賽 WER 2026 上海、貴州愛國科普之旅教師團）；2026-10-08 17:00 開標；2026-10-12 公佈判給結果。文件第 5.1 條截止年份誤植為 2025 年。",
    "label": "已公佈判給結果",
    "closed": true,
-   "id": "n005797d9967"
+   "id": "n005797d9967",
+   "imgs": [
+    "files/n005797d9967.jpg"
+   ],
+   "src": "http://www.lingnan.edu.mo/2026-2027%20%E5%B6%BA%E5%8D%97%E4%B8%AD%E5%AD%B8%20-%20%E5%8F%83%E8%A8%AA%E6%88%96%E5%AD%B8%E7%BF%92%E4%BA%A4%E6%B5%81%E6%B4%BB%E5%8B%95%20-%20%E6%8B%9B%E6%A8%99.pdf",
+   "file": "files/n005797d9967.jpg"
   },
   {
    "school": "075",
@@ -4124,7 +5046,12 @@ window.BOARD={
    "note": "公開招標文件；掃描 PDF，截標時間待核。判給結果於 2026-11-27 上載。",
    "label": "已公佈判給結果",
    "closed": true,
-   "id": "n075f115bc13"
+   "id": "n075f115bc13",
+   "imgs": [
+    "files/n075f115bc13.jpg"
+   ],
+   "src": "https://cdn.fuluen.edu.mo/wp-content/uploads/2026/09/20260919073208525.pdf",
+   "file": "files/n075f115bc13.jpg"
   },
   {
    "school": "080",
@@ -4137,7 +5064,12 @@ window.BOARD={
    "note": "邀請 6 間公司報價（澳門錦倫旅行社、華國旅行社、好美旅行社、澳門葡京旅行社、環球國際旅遊、澳門中國旅行社）；2026-09-29 判給結果：澳門中國旅行社股份有限公司獲判給。",
    "label": "已公佈判給結果",
    "closed": true,
-   "id": "n0806c917856"
+   "id": "n0806c917856",
+   "imgs": [
+    "files/n0806c917856.jpg"
+   ],
+   "src": "",
+   "file": "files/n0806c917856.jpg"
   },
   {
    "school": "089",
@@ -4148,10 +5080,14 @@ window.BOARD={
    "title": "正校資訊設備、課室電腦及網絡更新",
    "url": "https://www.madalena.edu.mo/index.php?id=1643",
    "note": "027 校部，14.1。包括儲存設備、交換機、軟件、打印機、充電車及禮堂投影幕；10 月 27 日已公佈判給結果。",
-   "file": "https://www.madalena.edu.mo/data/upload/image/20260918/1789722867192983.pdf",
+   "file": "files/n0891f516495.jpg",
    "label": "已公佈判給結果",
    "closed": true,
-   "id": "n0891f516495"
+   "id": "n0891f516495",
+   "imgs": [
+    "files/n0891f516495.jpg"
+   ],
+   "src": "https://www.madalena.edu.mo/data/upload/image/20260918/1789722867192983.pdf"
   },
   {
    "school": "089",
@@ -4162,10 +5098,14 @@ window.BOARD={
    "title": "正校課室、禮堂及操場音響",
    "url": "https://www.madalena.edu.mo/index.php?id=1643",
    "note": "027 校部，14.3。10 月 27 日公佈判給結果。",
-   "file": "https://www.madalena.edu.mo/data/upload/image/20260918/1789723182327917.pdf",
+   "file": "files/n089a869903d.jpg",
    "label": "已公佈判給結果",
    "closed": true,
-   "id": "n089a869903d"
+   "id": "n089a869903d",
+   "imgs": [
+    "files/n089a869903d.jpg"
+   ],
+   "src": "https://www.madalena.edu.mo/data/upload/image/20260918/1789723182327917.pdf"
   },
   {
    "school": "089",
@@ -4176,10 +5116,14 @@ window.BOARD={
    "title": "分校電腦、平板、網絡及教學設備",
    "url": "https://www.madalena.edu.mo/index.php?id=1643",
    "note": "178 校部，14.1。包括軟件、3D 打印機、鐳射雕刻機及投影設備；10 月 27 日已公佈判給結果。",
-   "file": "https://www.madalena.edu.mo/data/upload/image/20260918/1789722917802116.pdf",
+   "file": "files/n0898d960d9f.jpg",
    "label": "已公佈判給結果",
    "closed": true,
-   "id": "n0898d960d9f"
+   "id": "n0898d960d9f",
+   "imgs": [
+    "files/n0898d960d9f.jpg"
+   ],
+   "src": "https://www.madalena.edu.mo/data/upload/image/20260918/1789722917802116.pdf"
   },
   {
    "school": "089",
@@ -4190,10 +5134,14 @@ window.BOARD={
    "title": "分校課室、禮堂音響及監控更換",
    "url": "https://www.madalena.edu.mo/index.php?id=1643",
    "note": "178 校部，14.8。校網另附樓層攝像機位置圖；10 月 27 日已公佈判給結果。",
-   "file": "https://www.madalena.edu.mo/data/upload/image/20260918/1789693548856674.pdf",
+   "file": "files/n089a5786d11.jpg",
    "label": "已公佈判給結果",
    "closed": true,
-   "id": "n089a5786d11"
+   "id": "n089a5786d11",
+   "imgs": [
+    "files/n089a5786d11.jpg"
+   ],
+   "src": "https://www.madalena.edu.mo/data/upload/image/20260918/1789693548856674.pdf"
   },
   {
    "school": "089",
@@ -4204,10 +5152,14 @@ window.BOARD={
    "title": "分校人工智能實驗教室、網上學習平台及硬件",
    "url": "https://www.madalena.edu.mo/index.php?id=1643",
    "note": "178 校部，16.1。包括人工智能教學活動用硬體套裝；10 月 27 日已公佈判給結果。",
-   "file": "https://www.madalena.edu.mo/data/upload/image/20260918/1789693548396137.pdf",
+   "file": "files/n08941a6e9c4.jpg",
    "label": "已公佈判給結果",
    "closed": true,
-   "id": "n08941a6e9c4"
+   "id": "n08941a6e9c4",
+   "imgs": [
+    "files/n08941a6e9c4.jpg"
+   ],
+   "src": "https://www.madalena.edu.mo/data/upload/image/20260918/1789693548396137.pdf"
   },
   {
    "school": "095",
@@ -4218,10 +5170,14 @@ window.BOARD={
    "title": "地球·長空—地理生態與航天科普一天學習團",
    "url": "https://www.fcp.edu.mo/xiaozhaowenjian/show/792.html",
    "note": "同一招標公告 4 個活動子項目之一（附表 1 編號 FCP01-M26-0005926180；SC26-1190529）；每項活動須獨立填寫報價表，校方保留部分判給；須親臨麻子街 99 號傳達室交標；開標 2026-10-26 15:30、甄選 2026-10-27 14:00；判給日期 2026-10-27，連同其餘 3 項判給澧順（澳門）國際旅行社有限公司，本項 $28,860。",
-   "file": "https://www.fcp.edu.mo/public/static/uploads/file/20260918/1789721110950865.pdf",
+   "file": "files/n0957fa8ae51.jpg",
    "label": "已公佈判給結果",
    "closed": true,
-   "id": "n0957fa8ae51"
+   "id": "n0957fa8ae51",
+   "imgs": [
+    "files/n0957fa8ae51.jpg"
+   ],
+   "src": "https://www.fcp.edu.mo/public/static/uploads/file/20260918/1789721110950865.pdf"
   },
   {
    "school": "095",
@@ -4232,10 +5188,14 @@ window.BOARD={
    "title": "姐妹學校交流—廣州鄺維煜紀念中學附屬雅正學校參訪及交流",
    "url": "https://www.fcp.edu.mo/xiaozhaowenjian/show/792.html",
    "note": "同一招標公告 4 個活動子項目之一（附表 1 編號 FCP02-M26-0005926044；SC26-1190531）；每項活動須獨立填寫報價表，校方保留部分判給；須親臨麻子街 99 號傳達室交標；開標 2026-10-26 15:30、甄選 2026-10-27 14:00；判給日期 2026-10-27，判予澧順（澳門）國際旅行社有限公司，本項 $52,000。",
-   "file": "https://www.fcp.edu.mo/public/static/uploads/file/20260918/1789721110950865.pdf",
+   "file": "files/n095ca57734e.jpg",
    "label": "已公佈判給結果",
    "closed": true,
-   "id": "n095ca57734e"
+   "id": "n095ca57734e",
+   "imgs": [
+    "files/n095ca57734e.jpg"
+   ],
+   "src": "https://www.fcp.edu.mo/public/static/uploads/file/20260918/1789721110950865.pdf"
   },
   {
    "school": "095",
@@ -4246,10 +5206,14 @@ window.BOARD={
    "title": "關愛及生活體驗一天團",
    "url": "https://www.fcp.edu.mo/xiaozhaowenjian/show/792.html",
    "note": "同一招標公告 4 個活動子項目之一（附表 1 編號 FCP03-M26-0005926169；SC26-1190529「認識祖國、愛我中華」）；每項活動須獨立填寫報價表，校方保留部分判給；須親臨麻子街 99 號傳達室交標；開標 2026-10-26 15:30、甄選 2026-10-27 14:00；判給日期 2026-10-27，判予澧順（澳門）國際旅行社有限公司，本項 $10,890。",
-   "file": "https://www.fcp.edu.mo/public/static/uploads/file/20260918/1789721110950865.pdf",
+   "file": "files/n095483d2295.jpg",
    "label": "已公佈判給結果",
    "closed": true,
-   "id": "n095483d2295"
+   "id": "n095483d2295",
+   "imgs": [
+    "files/n095483d2295.jpg"
+   ],
+   "src": "https://www.fcp.edu.mo/public/static/uploads/file/20260918/1789721110950865.pdf"
   },
   {
    "school": "095",
@@ -4260,10 +5224,14 @@ window.BOARD={
    "title": "教學人員學習及弘揚中國歷史文化—福建省歷史文化教學人員學習團",
    "url": "https://www.fcp.edu.mo/xiaozhaowenjian/show/792.html",
    "note": "同一招標公告 4 個活動子項目之一（附表 1 編號 FCP04-M26-0005923583；SC26-1189439）；每項活動須獨立填寫報價表，校方保留部分判給；須親臨麻子街 99 號傳達室交標；開標 2026-10-26 15:30、甄選 2026-10-27 14:00；判給日期 2026-10-27，判予澧順（澳門）國際旅行社有限公司，本項 $110,000。",
-   "file": "https://www.fcp.edu.mo/public/static/uploads/file/20260918/1789721110950865.pdf",
+   "file": "files/n095f2d0f858.jpg",
    "label": "已公佈判給結果",
    "closed": true,
-   "id": "n095f2d0f858"
+   "id": "n095f2d0f858",
+   "imgs": [
+    "files/n095f2d0f858.jpg"
+   ],
+   "src": "https://www.fcp.edu.mo/public/static/uploads/file/20260918/1789721110950865.pdf"
   },
   {
    "school": "030",
@@ -4274,10 +5242,14 @@ window.BOARD={
    "title": "核心網絡交換機連配件",
    "url": "https://www.hoifai.edu.mo/tender/1322-%E6%A0%B8%E5%BF%83%E7%B6%B2%E7%B5%A1%E4%BA%A4%E6%8F%9B%E6%A9%9F%EF%A6%9A%E9%85%8D%E4%BB%B6_%E5%85%AC%E9%96%8B%E6%8B%9B%E6%A8%99_%E6%A8%99%E6%9B%B8",
    "note": "M26-0005933145（SC26-1191969）；10 月 21 日 14:30 開標；10 月 28 日公佈判給結果。",
-   "file": "https://www.hoifai.edu.mo/images/%E6%8B%9B%E6%A8%99%E6%96%87%E4%BB%B6/2026/Core_Switch/26-27%E5%AD%B8%E5%B9%B4_M26-0005933145_%E6%A0%B8%E5%BF%83%E7%B6%B2%E7%B5%A1%E4%BA%A4%E6%8F%9B%E6%A9%9F%EF%A6%9A%E9%85%8D%E4%BB%B6_%E5%85%AC%E9%96%8B%E6%8B%9B%E6%A8%99_%E6%A8%99%E6%9B%B8.pdf",
+   "file": "files/n0304e3f4935.jpg",
    "label": "已公佈判給結果",
    "closed": true,
-   "id": "n0304e3f4935"
+   "id": "n0304e3f4935",
+   "imgs": [
+    "files/n0304e3f4935.jpg"
+   ],
+   "src": "https://www.hoifai.edu.mo/images/%E6%8B%9B%E6%A8%99%E6%96%87%E4%BB%B6/2026/Core_Switch/26-27%E5%AD%B8%E5%B9%B4_M26-0005933145_%E6%A0%B8%E5%BF%83%E7%B6%B2%E7%B5%A1%E4%BA%A4%E6%8F%9B%E6%A9%9F%EF%A6%9A%E9%85%8D%E4%BB%B6_%E5%85%AC%E9%96%8B%E6%8B%9B%E6%A8%99_%E6%A8%99%E6%9B%B8.pdf"
   },
   {
    "school": "168",
@@ -4288,10 +5260,14 @@ window.BOARD={
    "title": "體育設備購置（第一次詢價）",
    "url": "https://www.mss.edu.mo/schoolinf/info/1473-tender2627",
    "note": "報價書編號 MSS/QUOTE/2026090701；以書面報價邀請書邀請公司報價，電郵 mssedu88@gmail.com；開標結果 2026-11-03 公佈。",
-   "file": "https://www.mss.edu.mo/images/tender/chuang-xin-zhong-xue-ti-yu-she-bei-gou-zhi-di-yi-ci-shu-mian-xun-jia/%E9%AB%94%E8%82%B2%E8%A8%AD%E5%82%99%E8%B3%BC%E7%BD%AE_%E7%AC%AC%E4%B8%80%E6%AC%A1%E6%9B%B8%E9%9D%A2%E8%A9%A2%E5%83%B9%E9%82%80%E8%AB%8B%E6%9B%B8.pdf",
+   "file": "files/n168c10abf8f.jpg",
    "label": "已公佈開標結果",
    "closed": true,
-   "id": "n168c10abf8f"
+   "id": "n168c10abf8f",
+   "imgs": [
+    "files/n168c10abf8f.jpg"
+   ],
+   "src": "https://www.mss.edu.mo/images/tender/chuang-xin-zhong-xue-ti-yu-she-bei-gou-zhi-di-yi-ci-shu-mian-xun-jia/%E9%AB%94%E8%82%B2%E8%A8%AD%E5%82%99%E8%B3%BC%E7%BD%AE_%E7%AC%AC%E4%B8%80%E6%AC%A1%E6%9B%B8%E9%9D%A2%E8%A9%A2%E5%83%B9%E9%82%80%E8%AB%8B%E6%9B%B8.pdf"
   },
   {
    "school": "044",
@@ -4302,10 +5278,14 @@ window.BOARD={
    "title": "2026/2027 學年參訪或學習交流（高中畢業旅行及多條交流行程）",
    "url": "https://www.fatima.edu.mo/zh-Hant/notices/ca8e0c66-7bf0-4da7-b1e2-87d8f7d3c527",
    "note": "報價期至 2026-10-10 16:30，10 月 13 日 11:45 開標；按項目類別報價可分別判給。附件 1 列多條行程（高中畢業旅行、教學人員及學生學習交流團等），以澳門元報價，密封送交學校；聯絡劉素貞副校長 28266990。",
-   "file": "https://cdn.fatima.edu.mo/notices/ca8e0c66-7bf0-4da7-b1e2-87d8f7d3c527/annexes/%EF%BC%88%E6%A8%99%E6%9B%B8%EF%BC%892026-2027%E5%8F%83%E8%A8%AA%E6%88%96%E5%AD%B8%E7%BF%92%E4%BA%A4%E6%B5%81%E5%85%AC%E9%96%8B%E6%8B%9B%E6%A8%99.pdf",
+   "file": "files/n04409e3c011.jpg",
    "label": "已公佈判給結果",
    "closed": true,
-   "id": "n04409e3c011"
+   "id": "n04409e3c011",
+   "imgs": [
+    "files/n04409e3c011.jpg"
+   ],
+   "src": "https://cdn.fatima.edu.mo/notices/ca8e0c66-7bf0-4da7-b1e2-87d8f7d3c527/annexes/%EF%BC%88%E6%A8%99%E6%9B%B8%EF%BC%892026-2027%E5%8F%83%E8%A8%AA%E6%88%96%E5%AD%B8%E7%BF%92%E4%BA%A4%E6%B5%81%E5%85%AC%E9%96%8B%E6%8B%9B%E6%A8%99.pdf"
   },
   {
    "school": "131",
@@ -4318,7 +5298,12 @@ window.BOARD={
    "note": "ASUM/TENDER/002/2627；同一詢價涵蓋五類設備；10 月 14 日公佈判給結果。",
    "label": "已公佈判給結果",
    "closed": true,
-   "id": "n131b2d8eab9"
+   "id": "n131b2d8eab9",
+   "imgs": [
+    "files/n131b2d8eab9.jpg"
+   ],
+   "src": "https://www.asum.edu.mo/uploads/ueditor/file/20260915/1789454662474831.pdf",
+   "file": "files/n131b2d8eab9.jpg"
   },
   {
    "school": "030",
@@ -4329,10 +5314,14 @@ window.BOARD={
    "title": "人工智能實驗教室",
    "url": "https://www.hoifai.edu.mo/tender/1321-26-27%E5%AD%B8%E5%B9%B4_sc26-1191607__%E4%BA%BA%E5%B7%A5%E6%99%BA%E8%83%BD%E5%AF%A6%E9%A9%97%E6%95%99%E5%AE%A4_%E5%85%AC%E9%96%8B%E6%8B%9B%E6%A8%99_%E6%A8%99%E6%9B%B8",
    "note": "SC26-1191607（M26-0005930883）；10 月 14 日 14:30 開標；10 月 16 日公佈判給結果。",
-   "file": "https://www.hoifai.edu.mo/images/%E6%8B%9B%E6%A8%99%E6%96%87%E4%BB%B6/2026/ai_equ/26-27%E5%AD%B8%E5%B9%B4_SC26-1191607__%E4%BA%BA%E5%B7%A5%E6%99%BA%E8%83%BD%E5%AF%A6%E9%A9%97%E6%95%99%E5%AE%A4_%E5%85%AC%E9%96%8B%E6%8B%9B%E6%A8%99_%E6%A8%99%E6%9B%B8.pdf",
+   "file": "files/n0301e587445.jpg",
    "label": "已公佈判給結果",
    "closed": true,
-   "id": "n0301e587445"
+   "id": "n0301e587445",
+   "imgs": [
+    "files/n0301e587445.jpg"
+   ],
+   "src": "https://www.hoifai.edu.mo/images/%E6%8B%9B%E6%A8%99%E6%96%87%E4%BB%B6/2026/ai_equ/26-27%E5%AD%B8%E5%B9%B4_SC26-1191607__%E4%BA%BA%E5%B7%A5%E6%99%BA%E8%83%BD%E5%AF%A6%E9%A9%97%E6%95%99%E5%AE%A4_%E5%85%AC%E9%96%8B%E6%8B%9B%E6%A8%99_%E6%A8%99%E6%9B%B8.pdf"
   },
   {
    "school": "063",
@@ -4346,7 +5335,12 @@ window.BOARD={
    "note": "編號 KP202602；為小學部 10 項校外研學活動提供旅遊巴士接載；提交報價截止 2026-09-23（未列時間）；10/15 公佈判給結果（星王國際旅遊有限公司）。公告頁未列日期，按 PDF 資料夾日期 2026-09-15 標示。",
    "label": "已公佈判給結果",
    "closed": true,
-   "id": "n063d3860cb4"
+   "id": "n063d3860cb4",
+   "imgs": [
+    "files/n063d3860cb4.jpg"
+   ],
+   "src": "http://www.keangpeng.edu.mo/images/doc/2026_2027/20260915/2026-2027%E5%AD%B8%E5%B9%B4%E5%BA%A6%E9%8F%A1%E5%B9%B3%E5%AD%B8%E6%A0%A1%E5%B0%8F%E5%AD%B8%E9%83%A8%E5%AD%B8%E7%94%9F%E5%BE%B7%E8%82%B2%E7%99%BC%E5%B1%95-%E6%A0%A1%E5%A4%96%E7%A0%94%E5%AD%B8%E6%B4%BB%E5%8B%95%E6%9B%B8%E9%9D%A2%E8%A9%A2%E5%83%B9%E6%96%87%E4%BB%B6.pdf",
+   "file": "files/n063d3860cb4.jpg"
   },
   {
    "school": "089",
@@ -4357,10 +5351,14 @@ window.BOARD={
    "title": "教學人員學習及弘揚中國歷史文化團",
    "url": "https://www.madalena.edu.mo/index.php?id=1642",
    "note": "027 及 178 校部共用公告；校網列公開招標，附件為邀請報價公函；10 月 23 日已公佈判給結果。",
-   "file": "https://www.madalena.edu.mo/data/upload/image/20260915/1789443021351465.pdf",
+   "file": "files/n089b14c3d1a.jpg",
    "label": "已公佈判給結果",
    "closed": true,
-   "id": "n089b14c3d1a"
+   "id": "n089b14c3d1a",
+   "imgs": [
+    "files/n089b14c3d1a.jpg"
+   ],
+   "src": "https://www.madalena.edu.mo/data/upload/image/20260915/1789443021351465.pdf"
   },
   {
    "school": "030",
@@ -4371,10 +5369,14 @@ window.BOARD={
    "title": "體育設備",
    "url": "https://www.hoifai.edu.mo/tender/1319-26-27%E5%AD%B8%E5%B9%B4_sc26-1191802__%E9%AB%94%E8%82%B2%E8%A8%AD%E5%82%99_%E5%85%AC%E9%96%8B%E6%8B%9B%E6%A8%99_%E6%A8%99%E6%9B%B8",
    "note": "SC26-1191802；10 月 7 日 14:30 開標；10 月 12 日公佈判給結果。",
-   "file": "https://www.hoifai.edu.mo/images/%E6%8B%9B%E6%A8%99%E6%96%87%E4%BB%B6/2026/sport/26-27%E5%AD%B8%E5%B9%B4_SC26-1191802__%E9%AB%94%E8%82%B2%E8%A8%AD%E5%82%99_%E5%85%AC%E9%96%8B%E6%8B%9B%E6%A8%99_%E6%A8%99%E6%9B%B8.pdf",
+   "file": "files/n030ceabb2c8.jpg",
    "label": "已公佈判給結果",
    "closed": true,
-   "id": "n030ceabb2c8"
+   "id": "n030ceabb2c8",
+   "imgs": [
+    "files/n030ceabb2c8.jpg"
+   ],
+   "src": "https://www.hoifai.edu.mo/images/%E6%8B%9B%E6%A8%99%E6%96%87%E4%BB%B6/2026/sport/26-27%E5%AD%B8%E5%B9%B4_SC26-1191802__%E9%AB%94%E8%82%B2%E8%A8%AD%E5%82%99_%E5%85%AC%E9%96%8B%E6%8B%9B%E6%A8%99_%E6%A8%99%E6%9B%B8.pdf"
   },
   {
    "school": "072",
@@ -4385,10 +5387,14 @@ window.BOARD={
    "title": "教學人員學習及弘揚中國歷史文化－杭州文化探索學習之旅（正校）",
    "url": "https://kwongtai.edu.mo/articles/4580",
    "note": "正校（023 校部）項目；SC26-1190273／M26-0005915520；杭州 5 日 4 夜（2027/3/25-29），教師 20 人；10/10 判給喜悅國際旅遊有限公司。",
-   "file": "https://kwongtai.edu.mo/uploads/023公開招標_2627參訪或學習交流活動_報價書方案及報價須知.pdf",
+   "file": "files/n072a86055ef.jpg",
    "label": "已公佈判給結果",
    "closed": true,
-   "id": "n072a86055ef"
+   "id": "n072a86055ef",
+   "imgs": [
+    "files/n072a86055ef.jpg"
+   ],
+   "src": "https://kwongtai.edu.mo/uploads/023公開招標_2627參訪或學習交流活動_報價書方案及報價須知.pdf"
   },
   {
    "school": "072",
@@ -4399,10 +5405,14 @@ window.BOARD={
    "title": "參訪姐妹學校邯鄲第三中學交流團（正校）",
    "url": "https://kwongtai.edu.mo/articles/4580",
    "note": "正校（023 校部）項目；SC26-1190578／M26-0005915523；姐妹學校交流－第一類別，邯鄲 5 日 4 夜（2027/3/25-29），教師 13 人；10/10 判給喜悅國際旅遊有限公司。",
-   "file": "https://kwongtai.edu.mo/uploads/023公開招標_2627參訪或學習交流活動_報價書方案及報價須知.pdf",
+   "file": "files/n072df796f4e.jpg",
    "label": "已公佈判給結果",
    "closed": true,
-   "id": "n072df796f4e"
+   "id": "n072df796f4e",
+   "imgs": [
+    "files/n072df796f4e.jpg"
+   ],
+   "src": "https://kwongtai.edu.mo/uploads/023公開招標_2627參訪或學習交流活動_報價書方案及報價須知.pdf"
   },
   {
    "school": "072",
@@ -4413,10 +5423,14 @@ window.BOARD={
    "title": "認識祖國、愛我中華－西安科普生態研學團（正校）",
    "url": "https://kwongtai.edu.mo/articles/4580",
    "note": "正校（023 校部）項目；SC26-1190652／M26-0005916169；西安 5 日 4 夜（2027/3/25-29），共 42 人；10/10 判給金時代旅遊有限公司。",
-   "file": "https://kwongtai.edu.mo/uploads/023公開招標_2627參訪或學習交流活動_報價書方案及報價須知.pdf",
+   "file": "files/n072694ca713.jpg",
    "label": "已公佈判給結果",
    "closed": true,
-   "id": "n072694ca713"
+   "id": "n072694ca713",
+   "imgs": [
+    "files/n072694ca713.jpg"
+   ],
+   "src": "https://kwongtai.edu.mo/uploads/023公開招標_2627參訪或學習交流活動_報價書方案及報價須知.pdf"
   },
   {
    "school": "072",
@@ -4427,10 +5441,14 @@ window.BOARD={
    "title": "認識祖國、愛我中華－寧波科普生態考察團（正校）",
    "url": "https://kwongtai.edu.mo/articles/4580",
    "note": "正校（023 校部）項目；SC26-1190652／M26-0005916247；寧波 5 日 4 夜（2027/3/25-29），共 42 人；10/10 判給澳門中國國際旅行社有限公司。",
-   "file": "https://kwongtai.edu.mo/uploads/023公開招標_2627參訪或學習交流活動_報價書方案及報價須知.pdf",
+   "file": "files/n072d1c91226.jpg",
    "label": "已公佈判給結果",
    "closed": true,
-   "id": "n072d1c91226"
+   "id": "n072d1c91226",
+   "imgs": [
+    "files/n072d1c91226.jpg"
+   ],
+   "src": "https://kwongtai.edu.mo/uploads/023公開招標_2627參訪或學習交流活動_報價書方案及報價須知.pdf"
   },
   {
    "school": "072",
@@ -4441,10 +5459,14 @@ window.BOARD={
    "title": "高中畢業旅行－北京研學五天團（正校）",
    "url": "https://kwongtai.edu.mo/articles/4580",
    "note": "正校（023 校部）項目；SC26-1190833／M26-0005915696；高中畢業旅行，北京研學五天團；9/17 更正出發日期為 2026/11/15-11/19；10/10 判給華盛國際旅遊有限公司。",
-   "file": "https://kwongtai.edu.mo/uploads/023公開招標_2627參訪或學習交流活動_報價書方案及報價須知.pdf",
+   "file": "files/n072d9753174.jpg",
    "label": "已公佈判給結果",
    "closed": true,
-   "id": "n072d9753174"
+   "id": "n072d9753174",
+   "imgs": [
+    "files/n072d9753174.jpg"
+   ],
+   "src": "https://kwongtai.edu.mo/uploads/023公開招標_2627參訪或學習交流活動_報價書方案及報價須知.pdf"
   },
   {
    "school": "072",
@@ -4455,10 +5477,14 @@ window.BOARD={
    "title": "教學人員學習及弘揚中國歷史文化－杭州文化探索學習之旅（分校）",
    "url": "https://kwongtai.edu.mo/articles/4580",
    "note": "分校（112 校部）項目；SC26-1190883／M26-0005923954；杭州 5 日 4 夜（2027/3/25-29），教師 15 人；10/20 判給喜悅國際旅遊有限公司。",
-   "file": "https://kwongtai.edu.mo/uploads/112公開招標_2627參訪或學習交流活動_報價書方案及報價須知.pdf",
+   "file": "files/n07291f2d09c.jpg",
    "label": "已公佈判給結果",
    "closed": true,
-   "id": "n07291f2d09c"
+   "id": "n07291f2d09c",
+   "imgs": [
+    "files/n07291f2d09c.jpg"
+   ],
+   "src": "https://kwongtai.edu.mo/uploads/112公開招標_2627參訪或學習交流活動_報價書方案及報價須知.pdf"
   },
   {
    "school": "072",
@@ -4469,10 +5495,14 @@ window.BOARD={
    "title": "姐妹學校交流（分校）",
    "url": "https://kwongtai.edu.mo/articles/4580",
    "note": "分校（112 校部）項目；SC26-1191580／M26-0005924669；順德 2 日（2027/3/25-26），教師 9 人；10/20 判給澳門中國旅行社股份有限公司。",
-   "file": "https://kwongtai.edu.mo/uploads/112公開招標_2627參訪或學習交流活動_報價書方案及報價須知.pdf",
+   "file": "files/n072db71dea0.jpg",
    "label": "已公佈判給結果",
    "closed": true,
-   "id": "n072db71dea0"
+   "id": "n072db71dea0",
+   "imgs": [
+    "files/n072db71dea0.jpg"
+   ],
+   "src": "https://kwongtai.edu.mo/uploads/112公開招標_2627參訪或學習交流活動_報價書方案及報價須知.pdf"
   },
   {
    "school": "072",
@@ -4483,10 +5513,14 @@ window.BOARD={
    "title": "認識祖國、愛我中華－陽江學習交流（分校）",
    "url": "https://kwongtai.edu.mo/articles/4580",
    "note": "分校（112 校部）項目；SC26-1191797／M26-0005927977；陽江 3 日（2027/3/25-27），共 33 人；10/20 判給華盛國際旅遊有限公司。",
-   "file": "https://kwongtai.edu.mo/uploads/112公開招標_2627參訪或學習交流活動_報價書方案及報價須知.pdf",
+   "file": "files/n0722012a381.jpg",
    "label": "已公佈判給結果",
    "closed": true,
-   "id": "n0722012a381"
+   "id": "n0722012a381",
+   "imgs": [
+    "files/n0722012a381.jpg"
+   ],
+   "src": "https://kwongtai.edu.mo/uploads/112公開招標_2627參訪或學習交流活動_報價書方案及報價須知.pdf"
   },
   {
    "school": "072",
@@ -4497,10 +5531,14 @@ window.BOARD={
    "title": "認識祖國、愛我中華－清遠學習交流（分校）",
    "url": "https://kwongtai.edu.mo/articles/4580",
    "note": "分校（112 校部）項目；SC26-1191797／M26-0005927984；清遠 3 日（2027/3/25-27），共 33 人；10/20 判給華盛國際旅遊有限公司。",
-   "file": "https://kwongtai.edu.mo/uploads/112公開招標_2627參訪或學習交流活動_報價書方案及報價須知.pdf",
+   "file": "files/n0721ff7c607.jpg",
    "label": "已公佈判給結果",
    "closed": true,
-   "id": "n0721ff7c607"
+   "id": "n0721ff7c607",
+   "imgs": [
+    "files/n0721ff7c607.jpg"
+   ],
+   "src": "https://kwongtai.edu.mo/uploads/112公開招標_2627參訪或學習交流活動_報價書方案及報價須知.pdf"
   },
   {
    "school": "072",
@@ -4511,10 +5549,14 @@ window.BOARD={
    "title": "學生德育發展－藝·行社區（正校）",
    "url": "https://kwongtai.edu.mo/articles/4581",
    "note": "正校（023 校部）項目；SC26-1191446／M26-0005920926；校外研學活動（澳門，8 小時），共 147 人；10/10 判給華盛國際旅遊有限公司。",
-   "file": "https://kwongtai.edu.mo/uploads/023公開招標_學生德育發展活動_報價書方案及報價須知.pdf",
+   "file": "files/n07263d4bf66.jpg",
    "label": "已公佈判給結果",
    "closed": true,
-   "id": "n07263d4bf66"
+   "id": "n07263d4bf66",
+   "imgs": [
+    "files/n07263d4bf66.jpg"
+   ],
+   "src": "https://kwongtai.edu.mo/uploads/023公開招標_學生德育發展活動_報價書方案及報價須知.pdf"
   },
   {
    "school": "072",
@@ -4525,10 +5567,14 @@ window.BOARD={
    "title": "學生德育發展－橫琴合作區：環保與可持續發展（正校）",
    "url": "https://kwongtai.edu.mo/articles/4581",
    "note": "正校（023 校部）項目；SC26-1191446／M26-0005922490；校外研學活動（橫琴，8 小時），共 152 人；10/10 判給喜悅國際旅遊有限公司。",
-   "file": "https://kwongtai.edu.mo/uploads/023公開招標_學生德育發展活動_報價書方案及報價須知.pdf",
+   "file": "files/n0725607962b.jpg",
    "label": "已公佈判給結果",
    "closed": true,
-   "id": "n0725607962b"
+   "id": "n0725607962b",
+   "imgs": [
+    "files/n0725607962b.jpg"
+   ],
+   "src": "https://kwongtai.edu.mo/uploads/023公開招標_學生德育發展活動_報價書方案及報價須知.pdf"
   },
   {
    "school": "072",
@@ -4539,10 +5585,14 @@ window.BOARD={
    "title": "學生德育發展－橫琴合作區：環境教育（正校）",
    "url": "https://kwongtai.edu.mo/articles/4581",
    "note": "正校（023 校部）項目；SC26-1191446／M26-0005922493；校外研學活動（橫琴，8 小時），共 42 人；10/10 判給喜悅國際旅遊有限公司。",
-   "file": "https://kwongtai.edu.mo/uploads/023公開招標_學生德育發展活動_報價書方案及報價須知.pdf",
+   "file": "files/n072e99bab54.jpg",
    "label": "已公佈判給結果",
    "closed": true,
-   "id": "n072e99bab54"
+   "id": "n072e99bab54",
+   "imgs": [
+    "files/n072e99bab54.jpg"
+   ],
+   "src": "https://kwongtai.edu.mo/uploads/023公開招標_學生德育發展活動_報價書方案及報價須知.pdf"
   },
   {
    "school": "072",
@@ -4553,10 +5603,14 @@ window.BOARD={
    "title": "小六級校外研學活動（分校）",
    "url": "https://kwongtai.edu.mo/articles/4581",
    "note": "分校（112 校部）項目；SC26-1191799／M26-0005928001；學生德育發展－校外研學活動（澳門，1 天，2027/3/24），共 88 人；10/20 判給環球國際旅遊有限公司。",
-   "file": "https://kwongtai.edu.mo/uploads/112公開招標_學生德育發展活動_報價書方案及報價須知.pdf",
+   "file": "files/n072651ac312.jpg",
    "label": "已公佈判給結果",
    "closed": true,
-   "id": "n072651ac312"
+   "id": "n072651ac312",
+   "imgs": [
+    "files/n072651ac312.jpg"
+   ],
+   "src": "https://kwongtai.edu.mo/uploads/112公開招標_學生德育發展活動_報價書方案及報價須知.pdf"
   },
   {
    "school": "072",
@@ -4567,10 +5621,14 @@ window.BOARD={
    "title": "小五級校外研學活動（分校）",
    "url": "https://kwongtai.edu.mo/articles/4581",
    "note": "分校（112 校部）項目；SC26-1191799／M26-0005928009；學生德育發展－校外研學活動（澳門，1 天，2027/3/24），共 88 人；10/20 判給環球國際旅遊有限公司。",
-   "file": "https://kwongtai.edu.mo/uploads/112公開招標_學生德育發展活動_報價書方案及報價須知.pdf",
+   "file": "files/n072e25e33c7.jpg",
    "label": "已公佈判給結果",
    "closed": true,
-   "id": "n072e25e33c7"
+   "id": "n072e25e33c7",
+   "imgs": [
+    "files/n072e25e33c7.jpg"
+   ],
+   "src": "https://kwongtai.edu.mo/uploads/112公開招標_學生德育發展活動_報價書方案及報價須知.pdf"
   },
   {
    "school": "072",
@@ -4581,10 +5639,14 @@ window.BOARD={
    "title": "小四級校外研學活動（分校）",
    "url": "https://kwongtai.edu.mo/articles/4581",
    "note": "分校（112 校部）項目；SC26-1191799／M26-0005928014；學生德育發展－校外研學活動（澳門，1 天，2027/3/24），共 77 人；10/20 判給環球國際旅遊有限公司。",
-   "file": "https://kwongtai.edu.mo/uploads/112公開招標_學生德育發展活動_報價書方案及報價須知.pdf",
+   "file": "files/n0727c8f93c5.jpg",
    "label": "已公佈判給結果",
    "closed": true,
-   "id": "n0727c8f93c5"
+   "id": "n0727c8f93c5",
+   "imgs": [
+    "files/n0727c8f93c5.jpg"
+   ],
+   "src": "https://kwongtai.edu.mo/uploads/112公開招標_學生德育發展活動_報價書方案及報價須知.pdf"
   },
   {
    "school": "072",
@@ -4595,10 +5657,14 @@ window.BOARD={
    "title": "小三級校外研學活動（分校）",
    "url": "https://kwongtai.edu.mo/articles/4581",
    "note": "分校（112 校部）項目；SC26-1191799／M26-0005928021；學生德育發展－校外研學活動（澳門，1 天，2027/3/24），共 66 人；10/20 判給澳門中國國際旅行社有限公司。",
-   "file": "https://kwongtai.edu.mo/uploads/112公開招標_學生德育發展活動_報價書方案及報價須知.pdf",
+   "file": "files/n0727f26e647.jpg",
    "label": "已公佈判給結果",
    "closed": true,
-   "id": "n0727f26e647"
+   "id": "n0727f26e647",
+   "imgs": [
+    "files/n0727f26e647.jpg"
+   ],
+   "src": "https://kwongtai.edu.mo/uploads/112公開招標_學生德育發展活動_報價書方案及報價須知.pdf"
   },
   {
    "school": "072",
@@ -4609,10 +5675,14 @@ window.BOARD={
    "title": "小二級校外研學活動（分校）",
    "url": "https://kwongtai.edu.mo/articles/4581",
    "note": "分校（112 校部）項目；SC26-1191799／M26-0005928023；學生德育發展－校外研學活動（澳門，1 天，2027/3/24），共 55 人；10/20 判給澳門中國國際旅行社有限公司。",
-   "file": "https://kwongtai.edu.mo/uploads/112公開招標_學生德育發展活動_報價書方案及報價須知.pdf",
+   "file": "files/n07219f2171a.jpg",
    "label": "已公佈判給結果",
    "closed": true,
-   "id": "n07219f2171a"
+   "id": "n07219f2171a",
+   "imgs": [
+    "files/n07219f2171a.jpg"
+   ],
+   "src": "https://kwongtai.edu.mo/uploads/112公開招標_學生德育發展活動_報價書方案及報價須知.pdf"
   },
   {
    "school": "072",
@@ -4623,10 +5693,14 @@ window.BOARD={
    "title": "小一級校外研學活動（分校）",
    "url": "https://kwongtai.edu.mo/articles/4581",
    "note": "分校（112 校部）項目；SC26-1191799／M26-0005928025；學生德育發展－校外研學活動（澳門，1 天，2027/3/24），共 45 人；10/20 判給澳門中國國際旅行社有限公司。",
-   "file": "https://kwongtai.edu.mo/uploads/112公開招標_學生德育發展活動_報價書方案及報價須知.pdf",
+   "file": "files/n072eca1cc02.jpg",
    "label": "已公佈判給結果",
    "closed": true,
-   "id": "n072eca1cc02"
+   "id": "n072eca1cc02",
+   "imgs": [
+    "files/n072eca1cc02.jpg"
+   ],
+   "src": "https://kwongtai.edu.mo/uploads/112公開招標_學生德育發展活動_報價書方案及報價須知.pdf"
   },
   {
    "school": "088",
@@ -4638,10 +5712,14 @@ window.BOARD={
    "title": "人工智能實驗教室機械人教學資源及競賽場地套件",
    "url": "http://www.santateresa.k12.edu.mo/stinfo.html",
    "note": "ST_2627_A001；科普設備購置—人工智能實驗教室機械人教學資源補充與延伸；校網已上載判給結果。",
-   "file": "http://www.santateresa.k12.edu.mo/doc/2627/ST_2627_A001.pdf",
+   "file": "files/n08884351873.jpg",
    "label": "已公佈判給結果",
    "closed": true,
-   "id": "n08884351873"
+   "id": "n08884351873",
+   "imgs": [
+    "files/n08884351873.jpg"
+   ],
+   "src": "http://www.santateresa.k12.edu.mo/doc/2627/ST_2627_A001.pdf"
   },
   {
    "school": "088",
@@ -4653,10 +5731,14 @@ window.BOARD={
    "title": "人工智能實驗教室初小編程教學套件",
    "url": "http://www.santateresa.k12.edu.mo/stinfo.html",
    "note": "ST_2627_A002，兒童編程機械人教育版；校網已上載判給結果。",
-   "file": "http://www.santateresa.k12.edu.mo/doc/2627/ST_2627_A002.pdf",
+   "file": "files/n088aa744056.jpg",
    "label": "已公佈判給結果",
    "closed": true,
-   "id": "n088aa744056"
+   "id": "n088aa744056",
+   "imgs": [
+    "files/n088aa744056.jpg"
+   ],
+   "src": "http://www.santateresa.k12.edu.mo/doc/2627/ST_2627_A002.pdf"
   },
   {
    "school": "088",
@@ -4668,10 +5750,14 @@ window.BOARD={
    "title": "人工智能視覺學習課程使用權",
    "url": "http://www.santateresa.k12.edu.mo/stinfo.html",
    "note": "ST_2627_A005，配合 mBot2 套裝；校網已上載判給結果。",
-   "file": "http://www.santateresa.k12.edu.mo/doc/2627/ST_2627_A005.pdf",
+   "file": "files/n088a6d2a8cf.jpg",
    "label": "已公佈判給結果",
    "closed": true,
-   "id": "n088a6d2a8cf"
+   "id": "n088a6d2a8cf",
+   "imgs": [
+    "files/n088a6d2a8cf.jpg"
+   ],
+   "src": "http://www.santateresa.k12.edu.mo/doc/2627/ST_2627_A005.pdf"
   },
   {
    "school": "088",
@@ -4683,10 +5769,14 @@ window.BOARD={
    "title": "資訊設備、3D 打印機及器材防潮箱",
    "url": "http://www.santateresa.k12.edu.mo/stinfo.html",
    "note": "校網編號 ST_S2627_A004，校舍興建與修葺及設備購置—資訊設備；校網已上載判給結果。",
-   "file": "http://www.santateresa.k12.edu.mo/doc/2627/ST_S2627_A004.pdf",
+   "file": "files/n088260e2092.jpg",
    "label": "已公佈判給結果",
    "closed": true,
-   "id": "n088260e2092"
+   "id": "n088260e2092",
+   "imgs": [
+    "files/n088260e2092.jpg"
+   ],
+   "src": "http://www.santateresa.k12.edu.mo/doc/2627/ST_S2627_A004.pdf"
   },
   {
    "school": "095",
@@ -4697,10 +5787,14 @@ window.BOARD={
    "title": "購置龍獅隊設備",
    "url": "https://www.fcp.edu.mo/xiaozhaowenjian/show/795.html",
    "note": "SC26-1191697 子項目 15.2.1（共 2 個子項目）；公開招標，可競投全部或部分項目；投標期 2026-09-14 09:00 至 2026-10-06 12:00，交回麻子街 99 號；判給日期 2026-10-13（10 月 16 日刊載），判給鶴兄工作室 $6,920，交貨 1 天。",
-   "file": "https://www.fcp.edu.mo/public/static/uploads/file/20260914/1789375906336395.pdf",
+   "file": "files/n09582545b71.jpg",
    "label": "已公佈判給結果",
    "closed": true,
-   "id": "n09582545b71"
+   "id": "n09582545b71",
+   "imgs": [
+    "files/n09582545b71.jpg"
+   ],
+   "src": "https://www.fcp.edu.mo/public/static/uploads/file/20260914/1789375906336395.pdf"
   },
   {
    "school": "095",
@@ -4711,10 +5805,14 @@ window.BOARD={
    "title": "增設智慧體育教學系統",
    "url": "https://www.fcp.edu.mo/xiaozhaowenjian/show/795.html",
    "note": "SC26-1191697 子項目 15.2.2（共 2 個子項目）；公開招標，可競投全部或部分項目；投標期 2026-09-14 09:00 至 2026-10-06 12:00，交回麻子街 99 號；判給日期 2026-10-13（10 月 16 日刊載），判給澳門大溈國際人工智能科技有限公司 $157,078，交貨 21 天。",
-   "file": "https://www.fcp.edu.mo/public/static/uploads/file/20260914/1789375906336395.pdf",
+   "file": "files/n0952a9967d6.jpg",
    "label": "已公佈判給結果",
    "closed": true,
-   "id": "n0952a9967d6"
+   "id": "n0952a9967d6",
+   "imgs": [
+    "files/n0952a9967d6.jpg"
+   ],
+   "src": "https://www.fcp.edu.mo/public/static/uploads/file/20260914/1789375906336395.pdf"
   },
   {
    "school": "054",
@@ -4725,10 +5823,14 @@ window.BOARD={
    "title": "AI 實驗室進階算力電腦（重新招標）",
    "url": "https://www.puiva.edu.mo/index.php/2024-02-26-03-42-09/2024-02-26-03-20-33/1819-m26-0005926117-ai",
    "note": "編號 M26-0005926117；開標 2026-10-07 15:00；2026-10-08 公佈招標結果：卓越科技有限公司（89.5 分）。原中標公司放棄執行，校方 2026-09-09 通告取消原判給並重新招標。",
-   "file": "https://www.puiva.edu.mo/attachments/article/1819/M26-0005926117%20AI%E5%AF%A6%E9%A9%97%E5%AE%A4%E9%80%B2%E9%9A%8E%E7%AE%97%E5%8A%9B%E9%9B%BB%E8%85%A6%EF%BC%88%E9%87%8D%E6%96%B0%E6%8B%9B%E6%A8%99%EF%BC%89_%20%E5%85%AC%E9%96%8B%E6%8B%9B%E6%A8%99.pdf",
+   "file": "files/n0542eb20249.jpg",
    "label": "已公佈招標結果",
    "closed": true,
-   "id": "n0542eb20249"
+   "id": "n0542eb20249",
+   "imgs": [
+    "files/n0542eb20249.jpg"
+   ],
+   "src": "https://www.puiva.edu.mo/attachments/article/1819/M26-0005926117%20AI%E5%AF%A6%E9%A9%97%E5%AE%A4%E9%80%B2%E9%9A%8E%E7%AE%97%E5%8A%9B%E9%9B%BB%E8%85%A6%EF%BC%88%E9%87%8D%E6%96%B0%E6%8B%9B%E6%A8%99%EF%BC%89_%20%E5%85%AC%E9%96%8B%E6%8B%9B%E6%A8%99.pdf"
   },
   {
    "school": "048",
@@ -4739,10 +5841,14 @@ window.BOARD={
    "title": "高三畢業旅行（中學部）",
    "url": "https://www.emm.edu.mo/artileDetailPage/article/mtw8pikl.html",
    "note": "2026/2027 學年高三畢業旅行（2026 年 12 月舉行）；招標期自登報日起至 2026-09-30 17:00；開標 2026-10-05 11:00 於地下會議室；10/05 公佈開標結果、10/10 公佈判給結果；查詢許老師 28422665。",
-   "file": "https://www.emm.edu.mo/bidding/29898952-58C8-04A4-A4F6-F48BA5C2A535.pdf",
+   "file": "files/n048abf22828.jpg",
    "label": "已公佈判給結果",
    "closed": true,
-   "id": "n048abf22828"
+   "id": "n048abf22828",
+   "imgs": [
+    "files/n048abf22828.jpg"
+   ],
+   "src": "https://www.emm.edu.mo/bidding/29898952-58C8-04A4-A4F6-F48BA5C2A535.pdf"
   },
   {
    "school": "048",
@@ -4752,10 +5858,14 @@ window.BOARD={
    "title": "2026 年度中小幼教師團建活動",
    "url": "https://www.emm.edu.mo/artileDetailPage/article/mtw5d3tg.html",
    "note": "澳坊中學（155 校部）同一招標公告 7 個活動子項目之一（報價書編號 2026202701，附表序號 1）；每項活動須獨立填寫一份報價表，校方保留部分判給。橫琴，2027 年 1 月至 5 月（1 日），中小幼教學人員共 180 人；行程須以教師團建為核心。報價書須密封遞交至澳門東北大馬路南澳花園 109 號 1、2 樓；查詢謝明珍校長助理 28450311；2026-10-14 公佈判給結果。",
-   "file": "https://www.emm.edu.mo/%E6%BE%B3%E5%9D%8A%E4%B8%AD%E5%AD%B8(155%E6%A0%A1%E9%83%A8)2026%E8%87%B32027%E5%AD%B8%E5%B9%B4%E2%80%9C%E5%8F%83%E8%A8%AA%E6%88%96%E5%AD%B8%E7%BF%92%E4%BA%A4%E6%B5%81%E6%B4%BB%E5%8B%95%E5%8F%8A%E6%A0%A1%E6%9C%AC%E5%9F%B9%E8%A8%93%E6%B4%BB%E5%8B%95%E2%80%9D%E8%A1%8C%E7%A8%8B%E6%9C%8D%E5%8B%99%E6%8B%9B%E6%A8%99%E6%96%B9%E6%A1%88%E5%8F%8A%E5%A0%B1%E5%83%B9%E9%A0%88%E7%9F%A5.pdf",
+   "file": "files/n0484ce4ae85.jpg",
    "label": "已公佈判給結果",
    "closed": true,
-   "id": "n0484ce4ae85"
+   "id": "n0484ce4ae85",
+   "imgs": [
+    "files/n0484ce4ae85.jpg"
+   ],
+   "src": "https://www.emm.edu.mo/%E6%BE%B3%E5%9D%8A%E4%B8%AD%E5%AD%B8(155%E6%A0%A1%E9%83%A8)2026%E8%87%B32027%E5%AD%B8%E5%B9%B4%E2%80%9C%E5%8F%83%E8%A8%AA%E6%88%96%E5%AD%B8%E7%BF%92%E4%BA%A4%E6%B5%81%E6%B4%BB%E5%8B%95%E5%8F%8A%E6%A0%A1%E6%9C%AC%E5%9F%B9%E8%A8%93%E6%B4%BB%E5%8B%95%E2%80%9D%E8%A1%8C%E7%A8%8B%E6%9C%8D%E5%8B%99%E6%8B%9B%E6%A8%99%E6%96%B9%E6%A1%88%E5%8F%8A%E5%A0%B1%E5%83%B9%E9%A0%88%E7%9F%A5.pdf"
   },
   {
    "school": "048",
@@ -4765,10 +5875,14 @@ window.BOARD={
    "title": "教學人員學習及弘揚中國歷史文化之雲南歷史文化學習團",
    "url": "https://www.emm.edu.mo/artileDetailPage/article/mtw5d3tg.html",
    "note": "澳坊中學（155 校部）同一招標公告 7 個活動子項目之一（報價書編號 2026202701，附表序號 2；M26-0005932527）；每項活動須獨立填寫一份報價表，校方保留部分判給。雲南，2026-12-19 至 2026-12-23（5 日 4 夜），教學人員 25 人；須包括至少 1 個「全國愛國主義教育示範基地」。報價書須密封遞交至澳門東北大馬路南澳花園 109 號 1、2 樓；查詢謝明珍校長助理 28450311；2026-10-14 公佈判給結果。",
-   "file": "https://www.emm.edu.mo/%E6%BE%B3%E5%9D%8A%E4%B8%AD%E5%AD%B8(155%E6%A0%A1%E9%83%A8)2026%E8%87%B32027%E5%AD%B8%E5%B9%B4%E2%80%9C%E5%8F%83%E8%A8%AA%E6%88%96%E5%AD%B8%E7%BF%92%E4%BA%A4%E6%B5%81%E6%B4%BB%E5%8B%95%E5%8F%8A%E6%A0%A1%E6%9C%AC%E5%9F%B9%E8%A8%93%E6%B4%BB%E5%8B%95%E2%80%9D%E8%A1%8C%E7%A8%8B%E6%9C%8D%E5%8B%99%E6%8B%9B%E6%A8%99%E6%96%B9%E6%A1%88%E5%8F%8A%E5%A0%B1%E5%83%B9%E9%A0%88%E7%9F%A5.pdf",
+   "file": "files/n048df0b16bd.jpg",
    "label": "已公佈判給結果",
    "closed": true,
-   "id": "n048df0b16bd"
+   "id": "n048df0b16bd",
+   "imgs": [
+    "files/n048df0b16bd.jpg"
+   ],
+   "src": "https://www.emm.edu.mo/%E6%BE%B3%E5%9D%8A%E4%B8%AD%E5%AD%B8(155%E6%A0%A1%E9%83%A8)2026%E8%87%B32027%E5%AD%B8%E5%B9%B4%E2%80%9C%E5%8F%83%E8%A8%AA%E6%88%96%E5%AD%B8%E7%BF%92%E4%BA%A4%E6%B5%81%E6%B4%BB%E5%8B%95%E5%8F%8A%E6%A0%A1%E6%9C%AC%E5%9F%B9%E8%A8%93%E6%B4%BB%E5%8B%95%E2%80%9D%E8%A1%8C%E7%A8%8B%E6%9C%8D%E5%8B%99%E6%8B%9B%E6%A8%99%E6%96%B9%E6%A1%88%E5%8F%8A%E5%A0%B1%E5%83%B9%E9%A0%88%E7%9F%A5.pdf"
   },
   {
    "school": "048",
@@ -4778,10 +5892,14 @@ window.BOARD={
    "title": "「認識祖國、愛我中華」小學生粵北山嶺探索之旅",
    "url": "https://www.emm.edu.mo/artileDetailPage/article/mtw5d3tg.html",
    "note": "澳坊中學（155 校部）同一招標公告 7 個活動子項目之一（報價書編號 2026202701，附表序號 3；M26-0005935318）；每項活動須獨立填寫一份報價表，校方保留部分判給。廣東省，2027-02-20 至 2027-02-21（2 日 1 夜），小學生 40 人及教職員 4 人。報價書須密封遞交至澳門東北大馬路南澳花園 109 號 1、2 樓；查詢謝明珍校長助理 28450311；2026-10-14 公佈判給結果。",
-   "file": "https://www.emm.edu.mo/%E6%BE%B3%E5%9D%8A%E4%B8%AD%E5%AD%B8(155%E6%A0%A1%E9%83%A8)2026%E8%87%B32027%E5%AD%B8%E5%B9%B4%E2%80%9C%E5%8F%83%E8%A8%AA%E6%88%96%E5%AD%B8%E7%BF%92%E4%BA%A4%E6%B5%81%E6%B4%BB%E5%8B%95%E5%8F%8A%E6%A0%A1%E6%9C%AC%E5%9F%B9%E8%A8%93%E6%B4%BB%E5%8B%95%E2%80%9D%E8%A1%8C%E7%A8%8B%E6%9C%8D%E5%8B%99%E6%8B%9B%E6%A8%99%E6%96%B9%E6%A1%88%E5%8F%8A%E5%A0%B1%E5%83%B9%E9%A0%88%E7%9F%A5.pdf",
+   "file": "files/n0484f16f0e6.jpg",
    "label": "已公佈判給結果",
    "closed": true,
-   "id": "n0484f16f0e6"
+   "id": "n0484f16f0e6",
+   "imgs": [
+    "files/n0484f16f0e6.jpg"
+   ],
+   "src": "https://www.emm.edu.mo/%E6%BE%B3%E5%9D%8A%E4%B8%AD%E5%AD%B8(155%E6%A0%A1%E9%83%A8)2026%E8%87%B32027%E5%AD%B8%E5%B9%B4%E2%80%9C%E5%8F%83%E8%A8%AA%E6%88%96%E5%AD%B8%E7%BF%92%E4%BA%A4%E6%B5%81%E6%B4%BB%E5%8B%95%E5%8F%8A%E6%A0%A1%E6%9C%AC%E5%9F%B9%E8%A8%93%E6%B4%BB%E5%8B%95%E2%80%9D%E8%A1%8C%E7%A8%8B%E6%9C%8D%E5%8B%99%E6%8B%9B%E6%A8%99%E6%96%B9%E6%A1%88%E5%8F%8A%E5%A0%B1%E5%83%B9%E9%A0%88%E7%9F%A5.pdf"
   },
   {
    "school": "048",
@@ -4791,10 +5909,14 @@ window.BOARD={
    "title": "「認識祖國、愛我中華」香港中華文化及城市現代發展研學團",
    "url": "https://www.emm.edu.mo/artileDetailPage/article/mtw5d3tg.html",
    "note": "澳坊中學（155 校部）同一招標公告 7 個活動子項目之一（報價書編號 2026202701，附表序號 4；M26-0005935357）；每項活動須獨立填寫一份報價表，校方保留部分判給。香港，2027-05-15（1 日），小學生 40 人及教職員 4 人；學習點包括香港故宮文化博物館、啟德體育園等。報價書須密封遞交至澳門東北大馬路南澳花園 109 號 1、2 樓；查詢謝明珍校長助理 28450311；2026-10-14 公佈判給結果。",
-   "file": "https://www.emm.edu.mo/%E6%BE%B3%E5%9D%8A%E4%B8%AD%E5%AD%B8(155%E6%A0%A1%E9%83%A8)2026%E8%87%B32027%E5%AD%B8%E5%B9%B4%E2%80%9C%E5%8F%83%E8%A8%AA%E6%88%96%E5%AD%B8%E7%BF%92%E4%BA%A4%E6%B5%81%E6%B4%BB%E5%8B%95%E5%8F%8A%E6%A0%A1%E6%9C%AC%E5%9F%B9%E8%A8%93%E6%B4%BB%E5%8B%95%E2%80%9D%E8%A1%8C%E7%A8%8B%E6%9C%8D%E5%8B%99%E6%8B%9B%E6%A8%99%E6%96%B9%E6%A1%88%E5%8F%8A%E5%A0%B1%E5%83%B9%E9%A0%88%E7%9F%A5.pdf",
+   "file": "files/n0489d831176.jpg",
    "label": "已公佈判給結果",
    "closed": true,
-   "id": "n0489d831176"
+   "id": "n0489d831176",
+   "imgs": [
+    "files/n0489d831176.jpg"
+   ],
+   "src": "https://www.emm.edu.mo/%E6%BE%B3%E5%9D%8A%E4%B8%AD%E5%AD%B8(155%E6%A0%A1%E9%83%A8)2026%E8%87%B32027%E5%AD%B8%E5%B9%B4%E2%80%9C%E5%8F%83%E8%A8%AA%E6%88%96%E5%AD%B8%E7%BF%92%E4%BA%A4%E6%B5%81%E6%B4%BB%E5%8B%95%E5%8F%8A%E6%A0%A1%E6%9C%AC%E5%9F%B9%E8%A8%93%E6%B4%BB%E5%8B%95%E2%80%9D%E8%A1%8C%E7%A8%8B%E6%9C%8D%E5%8B%99%E6%8B%9B%E6%A8%99%E6%96%B9%E6%A1%88%E5%8F%8A%E5%A0%B1%E5%83%B9%E9%A0%88%E7%9F%A5.pdf"
   },
   {
    "school": "048",
@@ -4804,10 +5926,14 @@ window.BOARD={
    "title": "姐妹學校交流團—早期閱讀活動設計與指導",
    "url": "https://www.emm.edu.mo/artileDetailPage/article/mtw5d3tg.html",
    "note": "澳坊中學（155 校部）同一招標公告 7 個活動子項目之一（報價書編號 2026202701，附表序號 5；M26-0005942605）；每項活動須獨立填寫一份報價表，校方保留部分判給。橫琴粵澳深度合作區中心幼兒園，2027 年 3 月至 6 月（1 日），教學人員 23 人。報價書須密封遞交至澳門東北大馬路南澳花園 109 號 1、2 樓；查詢謝明珍校長助理 28450311；2026-10-14 公佈判給結果。",
-   "file": "https://www.emm.edu.mo/%E6%BE%B3%E5%9D%8A%E4%B8%AD%E5%AD%B8(155%E6%A0%A1%E9%83%A8)2026%E8%87%B32027%E5%AD%B8%E5%B9%B4%E2%80%9C%E5%8F%83%E8%A8%AA%E6%88%96%E5%AD%B8%E7%BF%92%E4%BA%A4%E6%B5%81%E6%B4%BB%E5%8B%95%E5%8F%8A%E6%A0%A1%E6%9C%AC%E5%9F%B9%E8%A8%93%E6%B4%BB%E5%8B%95%E2%80%9D%E8%A1%8C%E7%A8%8B%E6%9C%8D%E5%8B%99%E6%8B%9B%E6%A8%99%E6%96%B9%E6%A1%88%E5%8F%8A%E5%A0%B1%E5%83%B9%E9%A0%88%E7%9F%A5.pdf",
+   "file": "files/n048c0c9897d.jpg",
    "label": "已公佈判給結果",
    "closed": true,
-   "id": "n048c0c9897d"
+   "id": "n048c0c9897d",
+   "imgs": [
+    "files/n048c0c9897d.jpg"
+   ],
+   "src": "https://www.emm.edu.mo/%E6%BE%B3%E5%9D%8A%E4%B8%AD%E5%AD%B8(155%E6%A0%A1%E9%83%A8)2026%E8%87%B32027%E5%AD%B8%E5%B9%B4%E2%80%9C%E5%8F%83%E8%A8%AA%E6%88%96%E5%AD%B8%E7%BF%92%E4%BA%A4%E6%B5%81%E6%B4%BB%E5%8B%95%E5%8F%8A%E6%A0%A1%E6%9C%AC%E5%9F%B9%E8%A8%93%E6%B4%BB%E5%8B%95%E2%80%9D%E8%A1%8C%E7%A8%8B%E6%9C%8D%E5%8B%99%E6%8B%9B%E6%A8%99%E6%96%B9%E6%A1%88%E5%8F%8A%E5%A0%B1%E5%83%B9%E9%A0%88%E7%9F%A5.pdf"
   },
   {
    "school": "048",
@@ -4817,10 +5943,14 @@ window.BOARD={
    "title": "姐妹學校交流團—「幼小銜接」早期閱讀與識字教學",
    "url": "https://www.emm.edu.mo/artileDetailPage/article/mtw5d3tg.html",
    "note": "澳坊中學（155 校部）同一招標公告 7 個活動子項目之一（報價書編號 2026202701，附表序號 6；M26-0005942653）；每項活動須獨立填寫一份報價表，校方保留部分判給。由橫琴到澳坊中學（小幼部）／澳門，2027 年 3 月至 6 月（1 日），由姐妹學校派出的 3 名教學人員，安排交通及行程。報價書須密封遞交至澳門東北大馬路南澳花園 109 號 1、2 樓；查詢謝明珍校長助理 28450311；2026-10-14 公佈判給結果。",
-   "file": "https://www.emm.edu.mo/%E6%BE%B3%E5%9D%8A%E4%B8%AD%E5%AD%B8(155%E6%A0%A1%E9%83%A8)2026%E8%87%B32027%E5%AD%B8%E5%B9%B4%E2%80%9C%E5%8F%83%E8%A8%AA%E6%88%96%E5%AD%B8%E7%BF%92%E4%BA%A4%E6%B5%81%E6%B4%BB%E5%8B%95%E5%8F%8A%E6%A0%A1%E6%9C%AC%E5%9F%B9%E8%A8%93%E6%B4%BB%E5%8B%95%E2%80%9D%E8%A1%8C%E7%A8%8B%E6%9C%8D%E5%8B%99%E6%8B%9B%E6%A8%99%E6%96%B9%E6%A1%88%E5%8F%8A%E5%A0%B1%E5%83%B9%E9%A0%88%E7%9F%A5.pdf",
+   "file": "files/n048fed3ae4c.jpg",
    "label": "已公佈判給結果",
    "closed": true,
-   "id": "n048fed3ae4c"
+   "id": "n048fed3ae4c",
+   "imgs": [
+    "files/n048fed3ae4c.jpg"
+   ],
+   "src": "https://www.emm.edu.mo/%E6%BE%B3%E5%9D%8A%E4%B8%AD%E5%AD%B8(155%E6%A0%A1%E9%83%A8)2026%E8%87%B32027%E5%AD%B8%E5%B9%B4%E2%80%9C%E5%8F%83%E8%A8%AA%E6%88%96%E5%AD%B8%E7%BF%92%E4%BA%A4%E6%B5%81%E6%B4%BB%E5%8B%95%E5%8F%8A%E6%A0%A1%E6%9C%AC%E5%9F%B9%E8%A8%93%E6%B4%BB%E5%8B%95%E2%80%9D%E8%A1%8C%E7%A8%8B%E6%9C%8D%E5%8B%99%E6%8B%9B%E6%A8%99%E6%96%B9%E6%A1%88%E5%8F%8A%E5%A0%B1%E5%83%B9%E9%A0%88%E7%9F%A5.pdf"
   },
   {
    "school": "048",
@@ -4830,10 +5960,14 @@ window.BOARD={
    "title": "姐妹學校交流團—環境創設與文化滲透（紹興安昌）",
    "url": "https://www.emm.edu.mo/artileDetailPage/article/mtw5d3tg.html",
    "note": "澳坊中學（155 校部）同一招標公告 7 個活動子項目之一（報價書編號 2026202701，附表序號 7；M26-0005942692）；每項活動須獨立填寫一份報價表，校方保留部分判給。紹興市柯橋區安昌中心幼稚園，2027-03-26 至 2027-03-28（3 日 2 夜），教學人員 13 人。報價書須密封遞交至澳門東北大馬路南澳花園 109 號 1、2 樓；查詢謝明珍校長助理 28450311；2026-10-14 公佈判給結果。",
-   "file": "https://www.emm.edu.mo/%E6%BE%B3%E5%9D%8A%E4%B8%AD%E5%AD%B8(155%E6%A0%A1%E9%83%A8)2026%E8%87%B32027%E5%AD%B8%E5%B9%B4%E2%80%9C%E5%8F%83%E8%A8%AA%E6%88%96%E5%AD%B8%E7%BF%92%E4%BA%A4%E6%B5%81%E6%B4%BB%E5%8B%95%E5%8F%8A%E6%A0%A1%E6%9C%AC%E5%9F%B9%E8%A8%93%E6%B4%BB%E5%8B%95%E2%80%9D%E8%A1%8C%E7%A8%8B%E6%9C%8D%E5%8B%99%E6%8B%9B%E6%A8%99%E6%96%B9%E6%A1%88%E5%8F%8A%E5%A0%B1%E5%83%B9%E9%A0%88%E7%9F%A5.pdf",
+   "file": "files/n0489ab04aed.jpg",
    "label": "已公佈判給結果",
    "closed": true,
-   "id": "n0489ab04aed"
+   "id": "n0489ab04aed",
+   "imgs": [
+    "files/n0489ab04aed.jpg"
+   ],
+   "src": "https://www.emm.edu.mo/%E6%BE%B3%E5%9D%8A%E4%B8%AD%E5%AD%B8(155%E6%A0%A1%E9%83%A8)2026%E8%87%B32027%E5%AD%B8%E5%B9%B4%E2%80%9C%E5%8F%83%E8%A8%AA%E6%88%96%E5%AD%B8%E7%BF%92%E4%BA%A4%E6%B5%81%E6%B4%BB%E5%8B%95%E5%8F%8A%E6%A0%A1%E6%9C%AC%E5%9F%B9%E8%A8%93%E6%B4%BB%E5%8B%95%E2%80%9D%E8%A1%8C%E7%A8%8B%E6%9C%8D%E5%8B%99%E6%8B%9B%E6%A8%99%E6%96%B9%E6%A1%88%E5%8F%8A%E5%A0%B1%E5%83%B9%E9%A0%88%E7%9F%A5.pdf"
   },
   {
    "school": "054",
@@ -4844,10 +5978,14 @@ window.BOARD={
    "title": "上學期參訪或學習交流（116 及 174 校部）",
    "url": "https://www.puiva.edu.mo/index.php/2024-02-26-03-42-09/2024-02-26-03-20-33/1815-2026-2027-116-174",
    "note": "中學部（116 校部）及小幼部（174 校部）共用同一份招標文件，涵蓋 8 個行程（銀川六天學習團、鄭州大學研學、長沙姐妹學校交流團、初三及小六畢業旅行、紅韻粵北、幼高級畢業旅行等）；開標 2026-10-06 15:00；2026-10-16 公佈判給結果。",
-   "file": "https://www.puiva.edu.mo/attachments/article/1815/2026-2027%E5%AD%B8%E5%B9%B4%E5%8F%83%E8%A8%AA%E6%88%96%E5%AD%B8%E7%BF%92%E4%BA%A4%E6%B5%81%E9%A0%85%E7%9B%AE%EF%BC%88%E4%B8%8A%E5%AD%B8%E6%9C%9F%EF%BC%89-%E5%85%AC%E9%96%8B%E6%8B%9B%E6%A8%99116_174.pdf",
+   "file": "files/n054b2141bd8.jpg",
    "label": "已公佈招標結果",
    "closed": true,
-   "id": "n054b2141bd8"
+   "id": "n054b2141bd8",
+   "imgs": [
+    "files/n054b2141bd8.jpg"
+   ],
+   "src": "https://www.puiva.edu.mo/attachments/article/1815/2026-2027%E5%AD%B8%E5%B9%B4%E5%8F%83%E8%A8%AA%E6%88%96%E5%AD%B8%E7%BF%92%E4%BA%A4%E6%B5%81%E9%A0%85%E7%9B%AE%EF%BC%88%E4%B8%8A%E5%AD%B8%E6%9C%9F%EF%BC%89-%E5%85%AC%E9%96%8B%E6%8B%9B%E6%A8%99116_174.pdf"
   },
   {
    "school": "063",
@@ -4861,7 +5999,12 @@ window.BOARD={
    "note": "編號 26001；共 9 團行程服務（見附件活動列表）；遞交 2026-09-11 至 09-25 12:00，交馬場大馬路 389 號中學部；10/07 公佈判給結果。",
    "label": "已公佈判給結果",
    "closed": true,
-   "id": "n06353422353"
+   "id": "n06353422353",
+   "imgs": [
+    "files/n06353422353.jpg"
+   ],
+   "src": "http://www.keangpeng.edu.mo/images/doc/2026_2027/20260911/2026_2027%E5%AD%B8%E6%A0%A1%E5%B9%B4%E5%BA%A6%E9%8F%A1%E5%B9%B3%E5%AD%B8%E6%A0%A1%E4%B8%AD%E5%AD%B8%E9%83%A8%E5%8F%83%E8%A8%AA%E6%88%96%E5%AD%B8%E7%BF%92%E4%BA%A4%E6%B5%81%E6%B4%BB%E5%8B%95%E5%85%AC%E9%96%8B%E6%8B%9B%E6%A8%99%E6%96%87%E4%BB%B6.pdf",
+   "file": "files/n06353422353.jpg"
   },
   {
    "school": "063",
@@ -4875,7 +6018,12 @@ window.BOARD={
    "note": "編號 26002；共 1 團（新加坡教育學習團）；遞交 2026-09-11 至 09-25 12:00；10/07 公佈判給結果。",
    "label": "已公佈判給結果",
    "closed": true,
-   "id": "n063bbfb6d10"
+   "id": "n063bbfb6d10",
+   "imgs": [
+    "files/n063bbfb6d10.jpg"
+   ],
+   "src": "http://www.keangpeng.edu.mo/images/doc/2026_2027/20260911/2026-2027%E5%AD%B8%E6%A0%A1%E5%B9%B4%E5%BA%A6%E9%8F%A1%E5%B9%B3%E5%AD%B8%E6%A0%A1%E4%B8%AD%E5%AD%B8%E9%83%A8%E6%A0%A1%E6%9C%AC%E5%9F%B9%E8%A8%93%E6%95%99%E5%AD%B8%E4%BA%BA%E5%93%A1%E5%A4%96%E5%87%BA%E5%8F%83%E8%A8%AA%E6%88%96%E5%AD%B8%E7%BF%92%E4%BA%A4%E6%B5%81%E5%85%AC%E9%96%8B%E6%8B%9B%E6%A8%99%E6%96%87%E4%BB%B6.pdf",
+   "file": "files/n063bbfb6d10.jpg"
   },
   {
    "school": "086",
@@ -4886,10 +6034,14 @@ window.BOARD={
    "title": "教學人員學習及弘揚中國歷史文化－上海 5 天團（6.1.1、6.1.2）",
    "url": "https://www.srleng.edu.mo/announcement/view/895",
    "note": "原招標於 7 月 11 日開標（期前招標）；校網 9 月 11 日於「招標」欄目發佈 9 月 8 日評標結果：6.1.1 及 6.1.2 均由金時代旅遊有限公司中標。",
-   "file": "https://www.srleng.edu.mo/uploads/attachment/2026/10/202610226ad98e6a7da13.pdf",
+   "file": "files/n0864fe01c1a.jpg",
    "label": "已公佈判給結果",
    "closed": true,
-   "id": "n0864fe01c1a"
+   "id": "n0864fe01c1a",
+   "imgs": [
+    "files/n0864fe01c1a.jpg"
+   ],
+   "src": "https://www.srleng.edu.mo/uploads/attachment/2026/10/202610226ad98e6a7da13.pdf"
   },
   {
    "school": "086",
@@ -4900,10 +6052,14 @@ window.BOARD={
    "title": "中華文化及科普學習－四川六天團（6.2.1，M26-0005914639）",
    "url": "https://www.srleng.edu.mo/announcement/view/895",
    "note": "與教學人員上海團同一份 9 月 8 日評標結果；6.2.1 由金時代旅遊有限公司中標。",
-   "file": "https://www.srleng.edu.mo/uploads/attachment/2026/10/202610226ad98e6a7da13.pdf",
+   "file": "files/n0860833ee75.jpg",
    "label": "已公佈判給結果",
    "closed": true,
-   "id": "n0860833ee75"
+   "id": "n0860833ee75",
+   "imgs": [
+    "files/n0860833ee75.jpg"
+   ],
+   "src": "https://www.srleng.edu.mo/uploads/attachment/2026/10/202610226ad98e6a7da13.pdf"
   },
   {
    "school": "086",
@@ -4914,10 +6070,14 @@ window.BOARD={
    "title": "中華文化及科普學習－重慶六天團（6.2.2，M26-0005920016）",
    "url": "https://www.srleng.edu.mo/announcement/view/895",
    "note": "與教學人員上海團同一份 9 月 8 日評標結果；6.2.2 由華盛國際旅遊有限公司中標。",
-   "file": "https://www.srleng.edu.mo/uploads/attachment/2026/10/202610226ad98e6a7da13.pdf",
+   "file": "files/n0861bbc9cc1.jpg",
    "label": "已公佈判給結果",
    "closed": true,
-   "id": "n0861bbc9cc1"
+   "id": "n0861bbc9cc1",
+   "imgs": [
+    "files/n0861bbc9cc1.jpg"
+   ],
+   "src": "https://www.srleng.edu.mo/uploads/attachment/2026/10/202610226ad98e6a7da13.pdf"
   },
   {
    "school": "086",
@@ -4928,10 +6088,14 @@ window.BOARD={
    "title": "中華文化及自然生態學習－西安六天團（6.2.3，M26-000592002）",
    "url": "https://www.srleng.edu.mo/announcement/view/895",
    "note": "與教學人員上海團同一份 9 月 8 日評標結果；6.2.3 由華盛國際旅遊有限公司中標。",
-   "file": "https://www.srleng.edu.mo/uploads/attachment/2026/10/202610226ad98e6a7da13.pdf",
+   "file": "files/n086a1f23308.jpg",
    "label": "已公佈判給結果",
    "closed": true,
-   "id": "n086a1f23308"
+   "id": "n086a1f23308",
+   "imgs": [
+    "files/n086a1f23308.jpg"
+   ],
+   "src": "https://www.srleng.edu.mo/uploads/attachment/2026/10/202610226ad98e6a7da13.pdf"
   },
   {
    "school": "095",
@@ -4943,10 +6107,14 @@ window.BOARD={
    "title": "更換課室及活動空間空調",
    "url": "https://www.fcp.edu.mo/xiaozhaowenjian/show/792.html",
    "note": "SC26-1190537 子項目 14.4.1（共 4 個可單獨承攬報價的子項目）；詢價期 2026-09-11 09:00 至 2026-09-21 12:00；可密封交回麻子街 99 號或電郵至 fcpmacau28576838@gmail.com（聯絡梁兆昌老師 28576838）；判給日期 2026-09-30（12 月 11 日刊載），判給日盛電業貿易行 $26,700，交貨 20 天。",
-   "file": "https://www.fcp.edu.mo/public/static/uploads/file/20261211/1796951094155213.pdf",
+   "file": "files/n095ee9c7356.jpg",
    "label": "已公佈判給結果",
    "closed": true,
-   "id": "n095ee9c7356"
+   "id": "n095ee9c7356",
+   "imgs": [
+    "files/n095ee9c7356.jpg"
+   ],
+   "src": "https://www.fcp.edu.mo/public/static/uploads/file/20261211/1796951094155213.pdf"
   },
   {
    "school": "095",
@@ -4958,10 +6126,14 @@ window.BOARD={
    "title": "更換消防安全設施",
    "url": "https://www.fcp.edu.mo/xiaozhaowenjian/show/792.html",
    "note": "SC26-1190537 子項目 14.4.2（共 4 個可單獨承攬報價的子項目）；詢價期 2026-09-11 09:00 至 2026-09-21 12:00；可密封交回麻子街 99 號或電郵至 fcpmacau28576838@gmail.com；判給日期 2026-09-30（12 月 11 日刊載），判給訊發工程策劃一人有限公司 $16,200，交貨 30 天。",
-   "file": "https://www.fcp.edu.mo/public/static/uploads/file/20261211/1796951094155213.pdf",
+   "file": "files/n095f6545a8f.jpg",
    "label": "已公佈判給結果",
    "closed": true,
-   "id": "n095f6545a8f"
+   "id": "n095f6545a8f",
+   "imgs": [
+    "files/n095f6545a8f.jpg"
+   ],
+   "src": "https://www.fcp.edu.mo/public/static/uploads/file/20261211/1796951094155213.pdf"
   },
   {
    "school": "095",
@@ -4973,10 +6145,14 @@ window.BOARD={
    "title": "增添校園滅蚊燈",
    "url": "https://www.fcp.edu.mo/xiaozhaowenjian/show/792.html",
    "note": "SC26-1190537 子項目 14.4.3（共 4 個可單獨承攬報價的子項目）；詢價期 2026-09-11 09:00 至 2026-09-21 12:00；可密封交回麻子街 99 號或電郵至 fcpmacau28576838@gmail.com；判給日期 2026-09-30（12 月 11 日刊載），判給訊發工程策劃一人有限公司 $20,800，交貨 30 天。",
-   "file": "https://www.fcp.edu.mo/public/static/uploads/file/20261211/1796951094155213.pdf",
+   "file": "files/n09542151c00.jpg",
    "label": "已公佈判給結果",
    "closed": true,
-   "id": "n09542151c00"
+   "id": "n09542151c00",
+   "imgs": [
+    "files/n09542151c00.jpg"
+   ],
+   "src": "https://www.fcp.edu.mo/public/static/uploads/file/20261211/1796951094155213.pdf"
   },
   {
    "school": "095",
@@ -4988,10 +6164,14 @@ window.BOARD={
    "title": "購置飲用水機",
    "url": "https://www.fcp.edu.mo/xiaozhaowenjian/show/792.html",
    "note": "SC26-1190537 子項目 14.4.4（共 4 個可單獨承攬報價的子項目）；詢價期 2026-09-11 09:00 至 2026-09-21 12:00；可密封交回麻子街 99 號或電郵至 fcpmacau28576838@gmail.com；判給日期 2026-09-30（12 月 11 日刊載），判給淨能量科技有限公司 $16,982，交貨 10 天。",
-   "file": "https://www.fcp.edu.mo/public/static/uploads/file/20261211/1796951094155213.pdf",
+   "file": "files/n095ba10ef2c.jpg",
    "label": "已公佈判給結果",
    "closed": true,
-   "id": "n095ba10ef2c"
+   "id": "n095ba10ef2c",
+   "imgs": [
+    "files/n095ba10ef2c.jpg"
+   ],
+   "src": "https://www.fcp.edu.mo/public/static/uploads/file/20261211/1796951094155213.pdf"
   },
   {
    "school": "049",
@@ -5002,10 +6182,14 @@ window.BOARD={
    "title": "3D 掃描器、3D 打印機、充電車及鐳射雕刻機",
    "url": "https://www.efk.edu.mo/bidding.html",
    "note": "SC26-1190841；3D 掃描器／多維掃描與全息照相方案 2 套、3D 打印機 4 套、充電車及鐳射雕刻機各 1 台；標書日期 9 月 10 日，即日起至 9 月 17 日辦公時間內截止（未列鐘點）；10 月 7 日判給藍點科普教育（掃描器、打印機、雕刻機）及祺創科技工程（充電車）。",
-   "file": "https://www.efk.edu.mo/public/static/uploads/file/20260909/1788942208495190.pdf",
+   "file": "files/n0496b2f526a.jpg",
    "label": "已公佈判給結果",
    "closed": true,
-   "id": "n0496b2f526a"
+   "id": "n0496b2f526a",
+   "imgs": [
+    "files/n0496b2f526a.jpg"
+   ],
+   "src": "https://www.efk.edu.mo/public/static/uploads/file/20260909/1788942208495190.pdf"
   },
   {
    "school": "049",
@@ -5016,10 +6200,14 @@ window.BOARD={
    "title": "人工智能實驗教室人型智能機械狗 4 套（第二次招標）",
    "url": "https://www.efk.edu.mo/bidding.html",
    "note": "SC26-1190299；人型智能機械狗 4 套，須就全部項目報價；標書日期 9 月 10 日，即日起至 9 月 17 日辦公時間內截止（未列鐘點）；10 月 7 日判給匯盈科技有限公司。",
-   "file": "https://www.efk.edu.mo/public/static/uploads/file/20260909/1788942344119378.pdf",
+   "file": "files/n049de024892.jpg",
    "label": "已公佈判給結果",
    "closed": true,
-   "id": "n049de024892"
+   "id": "n049de024892",
+   "imgs": [
+    "files/n049de024892.jpg"
+   ],
+   "src": "https://www.efk.edu.mo/public/static/uploads/file/20260909/1788942344119378.pdf"
   },
   {
    "school": "075",
@@ -5031,7 +6219,12 @@ window.BOARD={
    "note": "公開招標文件；補充資料（附件二）於 2026-09-17 上載。掃描 PDF，截標時間待核；判給結果於 2026-12-17 上載。",
    "label": "已公佈判給結果",
    "closed": true,
-   "id": "n07548bb6c6e"
+   "id": "n07548bb6c6e",
+   "imgs": [
+    "files/n07548bb6c6e.jpg"
+   ],
+   "src": "https://cdn.fuluen.edu.mo/wp-content/uploads/2026/09/20260909094829156.pdf",
+   "file": "files/n07548bb6c6e.jpg"
   },
   {
    "school": "075",
@@ -5043,7 +6236,12 @@ window.BOARD={
    "note": "公開招標文件；掃描 PDF，截標時間待核。判給結果於 2026-12-17 上載。",
    "label": "已公佈判給結果",
    "closed": true,
-   "id": "n0756d0509c0"
+   "id": "n0756d0509c0",
+   "imgs": [
+    "files/n0756d0509c0.jpg"
+   ],
+   "src": "https://cdn.fuluen.edu.mo/wp-content/uploads/2026/09/20260909094830166.pdf",
+   "file": "files/n0756d0509c0.jpg"
   },
   {
    "school": "087",
@@ -5055,10 +6253,14 @@ window.BOARD={
    "title": "高三畢業旅行北京五天文化學習團",
    "url": "https://www.esp.edu.mo/Pages/%E6%8B%9B%E6%A8%99%E5%85%AC%E5%91%8A.aspx",
    "note": "SP-2026/27002；截止時間見報價須知第 6.3 條（2026 年 9 月 29 日上午 10 時）。校方未列正式發佈日，日期取自檔案更新時間；已公佈中標結果。",
-   "file": "https://www.esp.edu.mo/Documents/2026-2027%e6%8b%9b%e6%a8%99%e5%85%ac%e5%91%8a/%e5%8c%97%e4%ba%ac%e4%ba%94%e5%a4%a9%e6%96%87%e5%8c%96%e5%ad%b8%e7%bf%92%e5%9c%98%e5%a4%96%e5%87%ba%e4%ba%a4%e6%b5%81%e6%a8%99%e6%9b%b8.pdf",
+   "file": "files/n087b072b75c.jpg",
    "label": "已公佈中標結果",
    "closed": true,
-   "id": "n087b072b75c"
+   "id": "n087b072b75c",
+   "imgs": [
+    "files/n087b072b75c.jpg"
+   ],
+   "src": "https://www.esp.edu.mo/Documents/2026-2027%e6%8b%9b%e6%a8%99%e5%85%ac%e5%91%8a/%e5%8c%97%e4%ba%ac%e4%ba%94%e5%a4%a9%e6%96%87%e5%8c%96%e5%ad%b8%e7%bf%92%e5%9c%98%e5%a4%96%e5%87%ba%e4%ba%a4%e6%b5%81%e6%a8%99%e6%9b%b8.pdf"
   },
   {
    "school": "087",
@@ -5070,10 +6272,14 @@ window.BOARD={
    "title": "小學生訪四川姊妹學校五天交流團",
    "url": "https://www.esp.edu.mo/Pages/%E6%8B%9B%E6%A8%99%E5%85%AC%E5%91%8A.aspx",
    "note": "M26-0005925305；9 月 28 日上午 10 時截止、中午 12 時開標，行程資料見 SP-2026/27001 報價方案。校方未列正式發佈日，日期取自檔案更新時間；已公佈中標結果。",
-   "file": "https://www.esp.edu.mo/Documents/2026-2027%e6%8b%9b%e6%a8%99%e5%85%ac%e5%91%8a/%e5%b0%8f%e5%ad%b8%e7%94%9f%e8%a8%aa%e5%9b%9b%e5%b7%9d%e5%a7%8a%e5%a6%b9%e5%ad%b8%e6%a0%a1%e4%ba%94%e5%a4%a9%e4%ba%a4%e6%b5%81%e5%9c%98%e6%8b%9b%e6%a8%99%e5%bb%a3%e5%91%8a.pdf",
+   "file": "files/n08708f50bf9.jpg",
    "label": "已公佈中標結果",
    "closed": true,
-   "id": "n08708f50bf9"
+   "id": "n08708f50bf9",
+   "imgs": [
+    "files/n08708f50bf9.jpg"
+   ],
+   "src": "https://www.esp.edu.mo/Documents/2026-2027%e6%8b%9b%e6%a8%99%e5%85%ac%e5%91%8a/%e5%b0%8f%e5%ad%b8%e7%94%9f%e8%a8%aa%e5%9b%9b%e5%b7%9d%e5%a7%8a%e5%a6%b9%e5%ad%b8%e6%a0%a1%e4%ba%94%e5%a4%a9%e4%ba%a4%e6%b5%81%e5%9c%98%e6%8b%9b%e6%a8%99%e5%bb%a3%e5%91%8a.pdf"
   },
   {
    "school": "087",
@@ -5085,10 +6291,14 @@ window.BOARD={
    "title": "微軟產品授權許可證",
    "url": "https://www.esp.edu.mo/Pages/%E6%8B%9B%E6%A8%99%E5%85%AC%E5%91%8A.aspx",
    "note": "A項：微軟校園授權多項產品（SharePoint、SQL Server、Windows Server、Office 365 等）年度授權。屬「2026-2027 資訊科技設備及科普設備」公開招標，供應商可自行選擇 A–I 項競投，校方按評分標準判予不同供應商；9 月 29 日上午 10 時截止、中午 12 時開標，交至會計部。校方未列正式發佈日，日期取自檔案更新時間；已公佈中標結果。",
-   "file": "https://www.esp.edu.mo/Documents/2026-2027%e6%8b%9b%e6%a8%99%e5%85%ac%e5%91%8a/2026-2027%e8%b3%87%e8%a8%8a%e7%a7%91%e6%8a%80%e8%a8%ad%e5%82%99%e5%8f%8a%e7%a7%91%e6%99%ae%e8%a8%ad%e5%82%99%e6%8b%9b%e6%a8%99V1.pdf",
+   "file": "files/n0871642d9d0.jpg",
    "label": "已公佈中標結果",
    "closed": true,
-   "id": "n0871642d9d0"
+   "id": "n0871642d9d0",
+   "imgs": [
+    "files/n0871642d9d0.jpg"
+   ],
+   "src": "https://www.esp.edu.mo/Documents/2026-2027%e6%8b%9b%e6%a8%99%e5%85%ac%e5%91%8a/2026-2027%e8%b3%87%e8%a8%8a%e7%a7%91%e6%8a%80%e8%a8%ad%e5%82%99%e5%8f%8a%e7%a7%91%e6%99%ae%e8%a8%ad%e5%82%99%e6%8b%9b%e6%a8%99V1.pdf"
   },
   {
    "school": "087",
@@ -5100,10 +6310,14 @@ window.BOARD={
    "title": "伺服器硬件保養及網絡設備授權續期",
    "url": "https://www.esp.edu.mo/Pages/%E6%8B%9B%E6%A8%99%E5%85%AC%E5%91%8A.aspx",
    "note": "B項：Sangfor NGAF54 網絡防火牆及 M5500 網絡行為管理器使用權年費。屬「2026-2027 資訊科技設備及科普設備」公開招標，供應商可自行選擇 A–I 項競投，校方按評分標準判予不同供應商；9 月 29 日上午 10 時截止、中午 12 時開標，交至會計部。校方未列正式發佈日，日期取自檔案更新時間；已公佈中標結果。",
-   "file": "https://www.esp.edu.mo/Documents/2026-2027%e6%8b%9b%e6%a8%99%e5%85%ac%e5%91%8a/2026-2027%e8%b3%87%e8%a8%8a%e7%a7%91%e6%8a%80%e8%a8%ad%e5%82%99%e5%8f%8a%e7%a7%91%e6%99%ae%e8%a8%ad%e5%82%99%e6%8b%9b%e6%a8%99V1.pdf",
+   "file": "files/n087c67b4eb3.jpg",
    "label": "已公佈中標結果",
    "closed": true,
-   "id": "n087c67b4eb3"
+   "id": "n087c67b4eb3",
+   "imgs": [
+    "files/n087c67b4eb3.jpg"
+   ],
+   "src": "https://www.esp.edu.mo/Documents/2026-2027%e6%8b%9b%e6%a8%99%e5%85%ac%e5%91%8a/2026-2027%e8%b3%87%e8%a8%8a%e7%a7%91%e6%8a%80%e8%a8%ad%e5%82%99%e5%8f%8a%e7%a7%91%e6%99%ae%e8%a8%ad%e5%82%99%e6%8b%9b%e6%a8%99V1.pdf"
   },
   {
    "school": "087",
@@ -5115,10 +6329,14 @@ window.BOARD={
    "title": "無線實物投影機",
    "url": "https://www.esp.edu.mo/Pages/%E6%8B%9B%E6%A8%99%E5%85%AC%E5%91%8A.aspx",
    "note": "C項：AVer M70W 無線實物投影機 2 台，連一年或以上維修保養。屬「2026-2027 資訊科技設備及科普設備」公開招標，供應商可自行選擇 A–I 項競投，校方按評分標準判予不同供應商；9 月 29 日上午 10 時截止、中午 12 時開標，交至會計部。校方未列正式發佈日，日期取自檔案更新時間；已公佈中標結果。",
-   "file": "https://www.esp.edu.mo/Documents/2026-2027%e6%8b%9b%e6%a8%99%e5%85%ac%e5%91%8a/2026-2027%e8%b3%87%e8%a8%8a%e7%a7%91%e6%8a%80%e8%a8%ad%e5%82%99%e5%8f%8a%e7%a7%91%e6%99%ae%e8%a8%ad%e5%82%99%e6%8b%9b%e6%a8%99V1.pdf",
+   "file": "files/n08760eb848b.jpg",
    "label": "已公佈中標結果",
    "closed": true,
-   "id": "n08760eb848b"
+   "id": "n08760eb848b",
+   "imgs": [
+    "files/n08760eb848b.jpg"
+   ],
+   "src": "https://www.esp.edu.mo/Documents/2026-2027%e6%8b%9b%e6%a8%99%e5%85%ac%e5%91%8a/2026-2027%e8%b3%87%e8%a8%8a%e7%a7%91%e6%8a%80%e8%a8%ad%e5%82%99%e5%8f%8a%e7%a7%91%e6%99%ae%e8%a8%ad%e5%82%99%e6%8b%9b%e6%a8%99V1.pdf"
   },
   {
    "school": "087",
@@ -5130,10 +6348,14 @@ window.BOARD={
    "title": "3D 打印機",
    "url": "https://www.esp.edu.mo/Pages/%E6%8B%9B%E6%A8%99%E5%85%AC%E5%91%8A.aspx",
    "note": "D項：拓竹 P2S 3D 打印機 2 台，連不少於 2 小時入校培訓及兩年上門維修保養，須為澳門授權代理。屬「2026-2027 資訊科技設備及科普設備」公開招標，供應商可自行選擇 A–I 項競投，校方按評分標準判予不同供應商；9 月 29 日上午 10 時截止、中午 12 時開標，交至會計部。校方未列正式發佈日，日期取自檔案更新時間；已公佈中標結果。",
-   "file": "https://www.esp.edu.mo/Documents/2026-2027%e6%8b%9b%e6%a8%99%e5%85%ac%e5%91%8a/2026-2027%e8%b3%87%e8%a8%8a%e7%a7%91%e6%8a%80%e8%a8%ad%e5%82%99%e5%8f%8a%e7%a7%91%e6%99%ae%e8%a8%ad%e5%82%99%e6%8b%9b%e6%a8%99V1.pdf",
+   "file": "files/n0874248db2d.jpg",
    "label": "已公佈中標結果",
    "closed": true,
-   "id": "n0874248db2d"
+   "id": "n0874248db2d",
+   "imgs": [
+    "files/n0874248db2d.jpg"
+   ],
+   "src": "https://www.esp.edu.mo/Documents/2026-2027%e6%8b%9b%e6%a8%99%e5%85%ac%e5%91%8a/2026-2027%e8%b3%87%e8%a8%8a%e7%a7%91%e6%8a%80%e8%a8%ad%e5%82%99%e5%8f%8a%e7%a7%91%e6%99%ae%e8%a8%ad%e5%82%99%e6%8b%9b%e6%a8%99V1.pdf"
   },
   {
    "school": "087",
@@ -5145,10 +6367,14 @@ window.BOARD={
    "title": "無人機學習套件",
    "url": "https://www.esp.edu.mo/Pages/%E6%8B%9B%E6%A8%99%E5%85%AC%E5%91%8A.aspx",
    "note": "E項：DR.AI Creator Wing 無人機磁吸巡線模塊 35 套，連一年保養及入校培訓。屬「2026-2027 資訊科技設備及科普設備」公開招標，供應商可自行選擇 A–I 項競投，校方按評分標準判予不同供應商；9 月 29 日上午 10 時截止、中午 12 時開標，交至會計部。校方未列正式發佈日，日期取自檔案更新時間；已公佈中標結果。",
-   "file": "https://www.esp.edu.mo/Documents/2026-2027%e6%8b%9b%e6%a8%99%e5%85%ac%e5%91%8a/2026-2027%e8%b3%87%e8%a8%8a%e7%a7%91%e6%8a%80%e8%a8%ad%e5%82%99%e5%8f%8a%e7%a7%91%e6%99%ae%e8%a8%ad%e5%82%99%e6%8b%9b%e6%a8%99V1.pdf",
+   "file": "files/n087d040e921.jpg",
    "label": "已公佈中標結果",
    "closed": true,
-   "id": "n087d040e921"
+   "id": "n087d040e921",
+   "imgs": [
+    "files/n087d040e921.jpg"
+   ],
+   "src": "https://www.esp.edu.mo/Documents/2026-2027%e6%8b%9b%e6%a8%99%e5%85%ac%e5%91%8a/2026-2027%e8%b3%87%e8%a8%8a%e7%a7%91%e6%8a%80%e8%a8%ad%e5%82%99%e5%8f%8a%e7%a7%91%e6%99%ae%e8%a8%ad%e5%82%99%e6%8b%9b%e6%a8%99V1.pdf"
   },
   {
    "school": "087",
@@ -5160,10 +6386,14 @@ window.BOARD={
    "title": "編程無人機學習套件",
    "url": "https://www.esp.edu.mo/Pages/%E6%8B%9B%E6%A8%99%E5%85%AC%E5%91%8A.aspx",
    "note": "F項：蜂群舞蹈編程賽高級套裝 15 套及 4 米、6 米識別地圖各 1 套，適用全國青少年無人機比賽。屬「2026-2027 資訊科技設備及科普設備」公開招標，供應商可自行選擇 A–I 項競投，校方按評分標準判予不同供應商；9 月 29 日上午 10 時截止、中午 12 時開標，交至會計部。校方未列正式發佈日，日期取自檔案更新時間；已公佈中標結果。",
-   "file": "https://www.esp.edu.mo/Documents/2026-2027%e6%8b%9b%e6%a8%99%e5%85%ac%e5%91%8a/2026-2027%e8%b3%87%e8%a8%8a%e7%a7%91%e6%8a%80%e8%a8%ad%e5%82%99%e5%8f%8a%e7%a7%91%e6%99%ae%e8%a8%ad%e5%82%99%e6%8b%9b%e6%a8%99V1.pdf",
+   "file": "files/n0877d4c2662.jpg",
    "label": "已公佈中標結果",
    "closed": true,
-   "id": "n0877d4c2662"
+   "id": "n0877d4c2662",
+   "imgs": [
+    "files/n0877d4c2662.jpg"
+   ],
+   "src": "https://www.esp.edu.mo/Documents/2026-2027%e6%8b%9b%e6%a8%99%e5%85%ac%e5%91%8a/2026-2027%e8%b3%87%e8%a8%8a%e7%a7%91%e6%8a%80%e8%a8%ad%e5%82%99%e5%8f%8a%e7%a7%91%e6%99%ae%e8%a8%ad%e5%82%99%e6%8b%9b%e6%a8%99V1.pdf"
   },
   {
    "school": "087",
@@ -5175,10 +6405,14 @@ window.BOARD={
    "title": "編程機械人學習套件",
    "url": "https://www.esp.edu.mo/Pages/%E6%8B%9B%E6%A8%99%E5%85%AC%E5%91%8A.aspx",
    "note": "G項：WhalesBot 鯨魚機器人 AI Module 5S 套裝 25 套、3S 套裝 24 套及地圖，連一年保養及 8 小時培訓。屬「2026-2027 資訊科技設備及科普設備」公開招標，供應商可自行選擇 A–I 項競投，校方按評分標準判予不同供應商；9 月 29 日上午 10 時截止、中午 12 時開標，交至會計部。校方未列正式發佈日，日期取自檔案更新時間；已公佈中標結果。",
-   "file": "https://www.esp.edu.mo/Documents/2026-2027%e6%8b%9b%e6%a8%99%e5%85%ac%e5%91%8a/2026-2027%e8%b3%87%e8%a8%8a%e7%a7%91%e6%8a%80%e8%a8%ad%e5%82%99%e5%8f%8a%e7%a7%91%e6%99%ae%e8%a8%ad%e5%82%99%e6%8b%9b%e6%a8%99V1.pdf",
+   "file": "files/n08784251bfb.jpg",
    "label": "已公佈中標結果",
    "closed": true,
-   "id": "n08784251bfb"
+   "id": "n08784251bfb",
+   "imgs": [
+    "files/n08784251bfb.jpg"
+   ],
+   "src": "https://www.esp.edu.mo/Documents/2026-2027%e6%8b%9b%e6%a8%99%e5%85%ac%e5%91%8a/2026-2027%e8%b3%87%e8%a8%8a%e7%a7%91%e6%8a%80%e8%a8%ad%e5%82%99%e5%8f%8a%e7%a7%91%e6%99%ae%e8%a8%ad%e5%82%99%e6%8b%9b%e6%a8%99V1.pdf"
   },
   {
    "school": "087",
@@ -5190,10 +6424,14 @@ window.BOARD={
    "title": "騰訊扣叮人工智能教學平台及課件",
    "url": "https://www.esp.edu.mo/Pages/%E6%8B%9B%E6%A8%99%E5%85%AC%E5%91%8A.aspx",
    "note": "H項：騰訊扣叮人工智能教學平台年級授權 7 套、AICG 算力實踐教學平台授權 3 套及 L2/L3/L5 課程資源。屬「2026-2027 資訊科技設備及科普設備」公開招標，供應商可自行選擇 A–I 項競投，校方按評分標準判予不同供應商；9 月 29 日上午 10 時截止、中午 12 時開標，交至會計部。校方未列正式發佈日，日期取自檔案更新時間；已公佈中標結果。",
-   "file": "https://www.esp.edu.mo/Documents/2026-2027%e6%8b%9b%e6%a8%99%e5%85%ac%e5%91%8a/2026-2027%e8%b3%87%e8%a8%8a%e7%a7%91%e6%8a%80%e8%a8%ad%e5%82%99%e5%8f%8a%e7%a7%91%e6%99%ae%e8%a8%ad%e5%82%99%e6%8b%9b%e6%a8%99V1.pdf",
+   "file": "files/n087105cd0be.jpg",
    "label": "已公佈中標結果",
    "closed": true,
-   "id": "n087105cd0be"
+   "id": "n087105cd0be",
+   "imgs": [
+    "files/n087105cd0be.jpg"
+   ],
+   "src": "https://www.esp.edu.mo/Documents/2026-2027%e6%8b%9b%e6%a8%99%e5%85%ac%e5%91%8a/2026-2027%e8%b3%87%e8%a8%8a%e7%a7%91%e6%8a%80%e8%a8%ad%e5%82%99%e5%8f%8a%e7%a7%91%e6%99%ae%e8%a8%ad%e5%82%99%e6%8b%9b%e6%a8%99V1.pdf"
   },
   {
    "school": "087",
@@ -5205,10 +6443,14 @@ window.BOARD={
    "title": "編程開發板學習套件",
    "url": "https://www.esp.edu.mo/Pages/%E6%8B%9B%E6%A8%99%E5%85%AC%E5%91%8A.aspx",
    "note": "I項：CocoPi 人工智能學習套件 35 套及教學測試場地地圖 1 套，連一年保養及入校培訓。屬「2026-2027 資訊科技設備及科普設備」公開招標，供應商可自行選擇 A–I 項競投，校方按評分標準判予不同供應商；9 月 29 日上午 10 時截止、中午 12 時開標，交至會計部。校方未列正式發佈日，日期取自檔案更新時間；已公佈中標結果。",
-   "file": "https://www.esp.edu.mo/Documents/2026-2027%e6%8b%9b%e6%a8%99%e5%85%ac%e5%91%8a/2026-2027%e8%b3%87%e8%a8%8a%e7%a7%91%e6%8a%80%e8%a8%ad%e5%82%99%e5%8f%8a%e7%a7%91%e6%99%ae%e8%a8%ad%e5%82%99%e6%8b%9b%e6%a8%99V1.pdf",
+   "file": "files/n0878620cffa.jpg",
    "label": "已公佈中標結果",
    "closed": true,
-   "id": "n0878620cffa"
+   "id": "n0878620cffa",
+   "imgs": [
+    "files/n0878620cffa.jpg"
+   ],
+   "src": "https://www.esp.edu.mo/Documents/2026-2027%e6%8b%9b%e6%a8%99%e5%85%ac%e5%91%8a/2026-2027%e8%b3%87%e8%a8%8a%e7%a7%91%e6%8a%80%e8%a8%ad%e5%82%99%e5%8f%8a%e7%a7%91%e6%99%ae%e8%a8%ad%e5%82%99%e6%8b%9b%e6%a8%99V1.pdf"
   },
   {
    "school": "108",
@@ -5219,10 +6461,14 @@ window.BOARD={
    "title": "校本部科普、電腦、電子教學系統及廣播設備（9 月）",
    "url": "https://houkong.edu.mo/hkhs/announcement/999",
    "note": "包含化學科普設備、智慧教育支援、電子教學系統使用費、教師電腦、3D 打印機及耗材與運動場廣播。10 月已公佈判給結果：智慧教育支援判給光大數碼科技，電子教學系統使用費判給 HKT Education；其餘四項流標，另於 10 月 15 日第三次招標（見另一則）。",
-   "file": "https://houkong.edu.mo/psa/uploads/ueditor/file/20260908/1788833557480668.pdf",
+   "file": "files/n10865e4b304.jpg",
    "label": "已公佈判給結果",
    "closed": true,
-   "id": "n10865e4b304"
+   "id": "n10865e4b304",
+   "imgs": [
+    "files/n10865e4b304.jpg"
+   ],
+   "src": "https://houkong.edu.mo/psa/uploads/ueditor/file/20260908/1788833557480668.pdf"
   },
   {
    "school": "108",
@@ -5233,10 +6479,14 @@ window.BOARD={
    "title": "智能科技研學、姐妹學校交流及高中畢業旅行（校本部）",
    "url": "https://houkong.edu.mo/hkhs/announcement/999",
    "note": "包括灣區研學、跟崗研修、青海及惠州文化學習、四川與山東姐妹學校交流及高中畢業旅行等 13 個子項目。10 月已公佈判給結果：6.1.1–6.1.3 判給灃順（澳門）國際旅行社，6.3.1 判給澳門中國國際旅行社，其餘判給澳門錦倫旅行社。",
-   "file": "https://houkong.edu.mo/psa/uploads/ueditor/file/20260908/1788833557480668.pdf",
+   "file": "files/n1089ba094bd.jpg",
    "label": "已公佈判給結果",
    "closed": true,
-   "id": "n1089ba094bd"
+   "id": "n1089ba094bd",
+   "imgs": [
+    "files/n1089ba094bd.jpg"
+   ],
+   "src": "https://houkong.edu.mo/psa/uploads/ueditor/file/20260908/1788833557480668.pdf"
   },
   {
    "school": "108",
@@ -5247,10 +6497,14 @@ window.BOARD={
    "title": "參訪或學習交流行程服務（附屬小學）",
    "url": "https://houkong.edu.mo/hkps/announcement/960",
    "note": "13 個子項目；10 月 21 日公佈判給結果，分別由好運旅行社、錦倫旅行社、澳門中國國際旅行社及灃順（澳門）國際旅行社獲判給。",
-   "file": "https://houkong.edu.mo/hkps/uploads/ueditor/file/20260908/1788829058408448.pdf",
+   "file": "files/n108bfa3a95d.jpg",
    "label": "已公佈判給結果",
    "closed": true,
-   "id": "n108bfa3a95d"
+   "id": "n108bfa3a95d",
+   "imgs": [
+    "files/n108bfa3a95d.jpg"
+   ],
+   "src": "https://houkong.edu.mo/hkps/uploads/ueditor/file/20260908/1788829058408448.pdf"
   },
   {
    "school": "108",
@@ -5261,10 +6515,14 @@ window.BOARD={
    "title": "參訪或學習交流行程服務（附屬英才學校）",
    "url": "https://houkong.edu.mo/psa/announcement/1206",
    "note": "118 校部；10 個子項目，判給結果文件日期為 2026 年 9 月 24 日（10 月公告），由澳門錦倫、灃順（澳門）國際及萬國旅遊集團獲判給。",
-   "file": "https://houkong.edu.mo/psa/uploads/ueditor/file/20260908/1788833557480668.pdf",
+   "file": "files/n10874987d13.jpg",
    "label": "已公佈判給結果",
    "closed": true,
-   "id": "n10874987d13"
+   "id": "n10874987d13",
+   "imgs": [
+    "files/n10874987d13.jpg"
+   ],
+   "src": "https://houkong.edu.mo/psa/uploads/ueditor/file/20260908/1788833557480668.pdf"
   },
   {
    "school": "108",
@@ -5275,10 +6533,14 @@ window.BOARD={
    "title": "參訪或學習交流行程服務（附屬幼稚園）",
    "url": "https://houkong.edu.mo/hkk/announcement/310",
    "note": "013 校部；10 月 21 日公佈判給結果：新疆歷史文化考察學習團判給灃順（澳門）國際旅行社，西安空軍軍醫大學西京醫院幼兒園交流判給澳門錦倫旅行社。",
-   "file": "https://houkong.edu.mo/hkk/uploads/ueditor/file/20260908/1788828724603659.pdf",
+   "file": "files/n108b9a1f451.jpg",
    "label": "已公佈判給結果",
    "closed": true,
-   "id": "n108b9a1f451"
+   "id": "n108b9a1f451",
+   "imgs": [
+    "files/n108b9a1f451.jpg"
+   ],
+   "src": "https://houkong.edu.mo/hkk/uploads/ueditor/file/20260908/1788828724603659.pdf"
   },
   {
    "school": "075",
@@ -5290,7 +6552,12 @@ window.BOARD={
    "note": "書面詢價文件連「詢價內容」；掃描 PDF，截標時間待核。判給結果於 2026-10-26 上載。",
    "label": "已公佈判給結果",
    "closed": true,
-   "id": "n0750b8efb6a"
+   "id": "n0750b8efb6a",
+   "imgs": [
+    "files/n0750b8efb6a.jpg"
+   ],
+   "src": "https://cdn.fuluen.edu.mo/wp-content/uploads/2026/09/20260907084003371.pdf",
+   "file": "files/n0750b8efb6a.jpg"
   },
   {
    "school": "080",
@@ -5303,7 +6570,12 @@ window.BOARD={
    "note": "邀請 4 間公司報價（澳門錦倫旅行社、環球國際旅遊、澳門中國旅行社、新粵華發展管理）；2026-09-22 判給結果：澳門錦倫旅行社有限公司獲判給（小學秋季旅行、中學秋季旅行、中學校運會及小學生／中學生多元學習活動日）。",
    "label": "已公佈判給結果",
    "closed": true,
-   "id": "n080fde527f6"
+   "id": "n080fde527f6",
+   "imgs": [
+    "files/n080fde527f6.jpg"
+   ],
+   "src": "",
+   "file": "files/n080fde527f6.jpg"
   },
   {
    "school": "087",
@@ -5315,10 +6587,14 @@ window.BOARD={
    "title": "圖書館第一次圖書購置",
    "url": "https://www.esp.edu.mo/Pages/%E6%8B%9B%E6%A8%99%E5%85%AC%E5%91%8A.aspx",
    "note": "中文圖書 1,169 項及幼班圖書 21 項；詢價期 9 月 7 日至 18 日下午 5 時，標書交回會計部，可按評分判給同一或不同供應商。已公佈中標結果。",
-   "file": "https://www.esp.edu.mo/Documents/2026-2027%e6%8b%9b%e6%a8%99%e5%85%ac%e5%91%8a/2627%e7%ac%ac%e4%b8%80%e6%ac%a1%e5%9c%96%e6%9b%b8%e6%8b%9b%e6%a8%99.pdf",
+   "file": "files/n08782885d77.jpg",
    "label": "已公佈中標結果",
    "closed": true,
-   "id": "n08782885d77"
+   "id": "n08782885d77",
+   "imgs": [
+    "files/n08782885d77.jpg"
+   ],
+   "src": "https://www.esp.edu.mo/Documents/2026-2027%e6%8b%9b%e6%a8%99%e5%85%ac%e5%91%8a/2627%e7%ac%ac%e4%b8%80%e6%ac%a1%e5%9c%96%e6%9b%b8%e6%8b%9b%e6%a8%99.pdf"
   },
   {
    "school": "088",
@@ -5330,10 +6606,14 @@ window.BOARD={
    "title": "活力校園體育課堂設備",
    "url": "http://www.santateresa.k12.edu.mo/stinfo.html",
    "note": "ST-26/27-STS001，含羽毛球及軟墊等；9 月 23 日已上載判給結果。",
-   "file": "http://www.santateresa.k12.edu.mo/doc/2627/ST2627STS001.pdf",
+   "file": "files/n0883a76b2c3.jpg",
    "label": "已公佈判給結果",
    "closed": true,
-   "id": "n0883a76b2c3"
+   "id": "n0883a76b2c3",
+   "imgs": [
+    "files/n0883a76b2c3.jpg"
+   ],
+   "src": "http://www.santateresa.k12.edu.mo/doc/2627/ST2627STS001.pdf"
   },
   {
    "school": "088",
@@ -5345,10 +6625,14 @@ window.BOARD={
    "title": "校園數位化 AI 短跑設備",
    "url": "http://www.santateresa.k12.edu.mo/stinfo.html",
    "note": "ST-26/27-STS002；與 STS001 共用同一份判給結果公告（9 月 23 日上載）。",
-   "file": "http://www.santateresa.k12.edu.mo/doc/2627/ST2627STS002.pdf",
+   "file": "files/n08813309566.jpg",
    "label": "已公佈判給結果",
    "closed": true,
-   "id": "n08813309566"
+   "id": "n08813309566",
+   "imgs": [
+    "files/n08813309566.jpg"
+   ],
+   "src": "http://www.santateresa.k12.edu.mo/doc/2627/ST2627STS002.pdf"
   },
   {
    "school": "099",
@@ -5359,10 +6643,14 @@ window.BOARD={
    "title": "高中畢業旅行及姐妹學校交流（002 校部）",
    "url": "https://www.choinong.edu.mo/bidlist.php",
    "note": "截標 2026-09-28 17:00 前交傳達室（辦公時間週一至六 09:00–12:00、14:30–17:00），開標 9 月 30 日 10:00 於會議室；10 月 15 日公佈判給結果（高中畢業旅行：澳門錦倫旅行社；姐妹學校交流：澧順(澳門)國際旅行社）。",
-   "file": "https://www.choinong.edu.mo/bids/26-27/%E8%8F%9C%E8%BE%B2%E5%AD%90%E5%BC%9F%E5%AD%B8%E6%A0%A1(002%E6%A0%A1%E9%83%A8)2026-2027%E5%B9%B4%E5%BA%A6%E5%AD%B8%E6%A0%A1%E7%99%BC%E5%B1%95%E8%A8%88%E5%8A%83%E8%B3%87%E5%8A%A9%E4%B9%8B%E9%AB%98%E4%B8%AD%E7%95%A2%E6%A5%AD%E6%97%85%E8%A1%8C%E5%8F%8A%E5%A7%90%E5%A6%B9%E5%AD%B8%E6%A0%A1%E4%BA%A4%E6%B5%81%E6%8B%9B%E6%A8%99%E6%96%87%E4%BB%B6.pdf",
+   "file": "files/n0997f6a6ddd.jpg",
    "label": "已公佈判給結果",
    "closed": true,
-   "id": "n0997f6a6ddd"
+   "id": "n0997f6a6ddd",
+   "imgs": [
+    "files/n0997f6a6ddd.jpg"
+   ],
+   "src": "https://www.choinong.edu.mo/bids/26-27/%E8%8F%9C%E8%BE%B2%E5%AD%90%E5%BC%9F%E5%AD%B8%E6%A0%A1(002%E6%A0%A1%E9%83%A8)2026-2027%E5%B9%B4%E5%BA%A6%E5%AD%B8%E6%A0%A1%E7%99%BC%E5%B1%95%E8%A8%88%E5%8A%83%E8%B3%87%E5%8A%A9%E4%B9%8B%E9%AB%98%E4%B8%AD%E7%95%A2%E6%A5%AD%E6%97%85%E8%A1%8C%E5%8F%8A%E5%A7%90%E5%A6%B9%E5%AD%B8%E6%A0%A1%E4%BA%A4%E6%B5%81%E6%8B%9B%E6%A8%99%E6%96%87%E4%BB%B6.pdf"
   },
   {
    "school": "131",
@@ -5375,7 +6663,12 @@ window.BOARD={
    "note": "ASUM/TENDER/001/2627；須對所有活動項目投標；10 月 14 日公佈判給結果。",
    "label": "已公佈判給結果",
    "closed": true,
-   "id": "n1318757106b"
+   "id": "n1318757106b",
+   "imgs": [
+    "files/n1318757106b.jpg"
+   ],
+   "src": "https://www.asum.edu.mo/uploads/ueditor/file/20260904/1788487080612175.pdf",
+   "file": "files/n1318757106b.jpg"
   },
   {
    "school": "002",
@@ -5386,10 +6679,14 @@ window.BOARD={
    "title": "參訪或學習交流（高士德校部）",
    "url": "https://coloane.puiching.edu.mo/2026-2027-%e6%be%b3-%e9%96%80-%e5%9f%b9-%e6%ad%a3-%e4%b8%ad-%e5%ad%b8-%e6%8e%a1%e8%b3%bc%e8%a8%ad%e5%82%99%e5%8f%8a%e6%9c%8d%e5%8b%99%e6%8b%9b%e6%a8%99/",
    "note": "同一招標公告的第 1 項（共 5 項）。可部分競投，須填投標項目總表，所有子項目標書放於同一信封，交至高士德大馬路 7 號培正中學總務處。開標：2026-09-24 15:00。",
-   "file": "https://coloane.puiching.edu.mo/wp-content/uploads/2026/09/1_高士德_參訪或學習交流投標須知.pdf",
+   "file": "files/n002b74dcf5d.jpg",
    "label": "已公佈判給結果",
    "closed": true,
-   "id": "n002b74dcf5d"
+   "id": "n002b74dcf5d",
+   "imgs": [
+    "files/n002b74dcf5d.jpg"
+   ],
+   "src": "https://coloane.puiching.edu.mo/wp-content/uploads/2026/09/1_高士德_參訪或學習交流投標須知.pdf"
   },
   {
    "school": "002",
@@ -5400,10 +6697,14 @@ window.BOARD={
    "title": "參訪或學習交流（路環校部）",
    "url": "https://coloane.puiching.edu.mo/2026-2027-%e6%be%b3-%e9%96%80-%e5%9f%b9-%e6%ad%a3-%e4%b8%ad-%e5%ad%b8-%e6%8e%a1%e8%b3%bc%e8%a8%ad%e5%82%99%e5%8f%8a%e6%9c%8d%e5%8b%99%e6%8b%9b%e6%a8%99/",
    "note": "同一招標公告的第 2 項（共 5 項）。可部分競投，須填投標項目總表，所有子項目標書放於同一信封，交至高士德大馬路 7 號培正中學總務處。開標：2026-09-24 15:00。",
-   "file": "https://coloane.puiching.edu.mo/wp-content/uploads/2026/09/2_路環校部_2627參訪或學習交流招標報價書方案及報價須知.pdf",
+   "file": "files/n00259fd912d.jpg",
    "label": "已公佈判給結果",
    "closed": true,
-   "id": "n00259fd912d"
+   "id": "n00259fd912d",
+   "imgs": [
+    "files/n00259fd912d.jpg"
+   ],
+   "src": "https://coloane.puiching.edu.mo/wp-content/uploads/2026/09/2_路環校部_2627參訪或學習交流招標報價書方案及報價須知.pdf"
   },
   {
    "school": "002",
@@ -5414,10 +6715,14 @@ window.BOARD={
    "title": "閱讀推廣圖書供應服務（高士德校部）",
    "url": "https://coloane.puiching.edu.mo/2026-2027-%e6%be%b3-%e9%96%80-%e5%9f%b9-%e6%ad%a3-%e4%b8%ad-%e5%ad%b8-%e6%8e%a1%e8%b3%bc%e8%a8%ad%e5%82%99%e5%8f%8a%e6%9c%8d%e5%8b%99%e6%8b%9b%e6%a8%99/",
    "note": "同一招標公告的第 3 項（共 5 項）。可部分競投，須填投標項目總表，所有子項目標書放於同一信封，交至高士德大馬路 7 號培正中學總務處。開標：2026-09-24 15:00。",
-   "file": "https://coloane.puiching.edu.mo/wp-content/uploads/2026/09/3_為澳門培正中學供應圖書服務公開招標報價書方案及報價須知.pdf",
+   "file": "files/n002299d9732.jpg",
    "label": "已公佈判給結果",
    "closed": true,
-   "id": "n002299d9732"
+   "id": "n002299d9732",
+   "imgs": [
+    "files/n002299d9732.jpg"
+   ],
+   "src": "https://coloane.puiching.edu.mo/wp-content/uploads/2026/09/3_為澳門培正中學供應圖書服務公開招標報價書方案及報價須知.pdf"
   },
   {
    "school": "002",
@@ -5428,10 +6733,14 @@ window.BOARD={
    "title": "人工智能實驗教室設備（高士德校部）",
    "url": "https://coloane.puiching.edu.mo/2026-2027-%e6%be%b3-%e9%96%80-%e5%9f%b9-%e6%ad%a3-%e4%b8%ad-%e5%ad%b8-%e6%8e%a1%e8%b3%bc%e8%a8%ad%e5%82%99%e5%8f%8a%e6%9c%8d%e5%8b%99%e6%8b%9b%e6%a8%99/",
    "note": "同一招標公告的第 4 項（共 5 項）。可部分競投，須填投標項目總表，所有子項目標書放於同一信封，交至高士德大馬路 7 號培正中學總務處。開標：2026-09-24 15:00。",
-   "file": "https://coloane.puiching.edu.mo/wp-content/uploads/2026/09/4_人工智能實驗室設備標書.pdf",
+   "file": "files/n002a931f6eb.jpg",
    "label": "已公佈判給結果",
    "closed": true,
-   "id": "n002a931f6eb"
+   "id": "n002a931f6eb",
+   "imgs": [
+    "files/n002a931f6eb.jpg"
+   ],
+   "src": "https://coloane.puiching.edu.mo/wp-content/uploads/2026/09/4_人工智能實驗室設備標書.pdf"
   },
   {
    "school": "002",
@@ -5442,10 +6751,14 @@ window.BOARD={
    "title": "小六級畢業旅行",
    "url": "https://coloane.puiching.edu.mo/2026-2027-%e6%be%b3-%e9%96%80-%e5%9f%b9-%e6%ad%a3-%e4%b8%ad-%e5%ad%b8-%e6%8e%a1%e8%b3%bc%e8%a8%ad%e5%82%99%e5%8f%8a%e6%9c%8d%e5%8b%99%e6%8b%9b%e6%a8%99/",
    "note": "同一招標公告的第 5 項（共 5 項）。可部分競投，須填投標項目總表，所有子項目標書放於同一信封，交至高士德大馬路 7 號培正中學總務處。開標：2026-09-24 15:00。",
-   "file": "https://coloane.puiching.edu.mo/wp-content/uploads/2026/09/5_小六級畢業旅行標書.pdf",
+   "file": "files/n002642f8561.jpg",
    "label": "已公佈判給結果",
    "closed": true,
-   "id": "n002642f8561"
+   "id": "n002642f8561",
+   "imgs": [
+    "files/n002642f8561.jpg"
+   ],
+   "src": "https://coloane.puiching.edu.mo/wp-content/uploads/2026/09/5_小六級畢業旅行標書.pdf"
   },
   {
    "school": "083",
@@ -5456,10 +6769,14 @@ window.BOARD={
    "title": "舞龍",
    "url": "https://www.edsf.edu.mo/index.php?id=4181",
    "note": "15.1.1（M26-0005918787）；舞龍 1 個；9 月 12 日判給維特設計建築有限公司 MOP1,500。可全部或部分項目報價，報價電郵至 macausf@edsf.edu.mo，9 月 10 日中午 12 時截止，9 月 11 日開標。",
-   "file": "https://www.edsf.edu.mo/data/upload/image/20260903/1788419508681776.pdf",
+   "file": "files/n083524f7114.jpg",
    "label": "已公佈甄選結果",
    "closed": true,
-   "id": "n083524f7114"
+   "id": "n083524f7114",
+   "imgs": [
+    "files/n083524f7114.jpg"
+   ],
+   "src": "https://www.edsf.edu.mo/data/upload/image/20260903/1788419508681776.pdf"
   },
   {
    "school": "083",
@@ -5470,10 +6787,14 @@ window.BOARD={
    "title": "智慧體育一體機",
    "url": "https://www.edsf.edu.mo/index.php?id=4181",
    "note": "15.1.2（M26-0005921048）；85 吋一體顯示屏及運動驛站等，2 台；9 月 12 日判給澳門電訊股份有限公司 MOP70,300。可全部或部分項目報價，報價電郵至 macausf@edsf.edu.mo，9 月 10 日中午 12 時截止，9 月 11 日開標。",
-   "file": "https://www.edsf.edu.mo/data/upload/image/20260903/1788419508681776.pdf",
+   "file": "files/n083abc2698f.jpg",
    "label": "已公佈甄選結果",
    "closed": true,
-   "id": "n083abc2698f"
+   "id": "n083abc2698f",
+   "imgs": [
+    "files/n083abc2698f.jpg"
+   ],
+   "src": "https://www.edsf.edu.mo/data/upload/image/20260903/1788419508681776.pdf"
   },
   {
    "school": "083",
@@ -5484,10 +6805,14 @@ window.BOARD={
    "title": "智慧校園一體機（競技π）",
    "url": "https://www.edsf.edu.mo/index.php?id=4181",
    "note": "15.1.3（M26-0005923359）；1 台；9 月 12 日判給澳門電訊股份有限公司 MOP9,078。可全部或部分項目報價，報價電郵至 macausf@edsf.edu.mo，9 月 10 日中午 12 時截止，9 月 11 日開標。",
-   "file": "https://www.edsf.edu.mo/data/upload/image/20260903/1788419508681776.pdf",
+   "file": "files/n0830fe04101.jpg",
    "label": "已公佈甄選結果",
    "closed": true,
-   "id": "n0830fe04101"
+   "id": "n0830fe04101",
+   "imgs": [
+    "files/n0830fe04101.jpg"
+   ],
+   "src": "https://www.edsf.edu.mo/data/upload/image/20260903/1788419508681776.pdf"
   },
   {
    "school": "083",
@@ -5498,10 +6823,14 @@ window.BOARD={
    "title": "智慧體育管理系統（年度校端應用費）",
    "url": "https://www.edsf.edu.mo/index.php?id=4181",
    "note": "15.1.4（M26-0005923406）；1 年；9 月 12 日判給澳門電訊股份有限公司 MOP5,137。可全部或部分項目報價，報價電郵至 macausf@edsf.edu.mo，9 月 10 日中午 12 時截止，9 月 11 日開標。",
-   "file": "https://www.edsf.edu.mo/data/upload/image/20260903/1788419508681776.pdf",
+   "file": "files/n08318757520.jpg",
    "label": "已公佈甄選結果",
    "closed": true,
-   "id": "n08318757520"
+   "id": "n08318757520",
+   "imgs": [
+    "files/n08318757520.jpg"
+   ],
+   "src": "https://www.edsf.edu.mo/data/upload/image/20260903/1788419508681776.pdf"
   },
   {
    "school": "083",
@@ -5512,10 +6841,14 @@ window.BOARD={
    "title": "體育設備（羽毛球及訓練用品）",
    "url": "https://www.edsf.edu.mo/index.php?id=4181",
    "note": "15.1.5（M26-0005925017）；羽毛球 240 個、實心球、藥球、啞鈴套裝、瑜珈墊、彈力帶、躲避球、計分牌、繩梯、拉尺及羽毛球柱；9 月 12 日判給澳門勝盈體育服裝及用品專門店 MOP9,458。可全部或部分項目報價，報價電郵至 macausf@edsf.edu.mo，9 月 10 日中午 12 時截止，9 月 11 日開標。",
-   "file": "https://www.edsf.edu.mo/data/upload/image/20260903/1788419508681776.pdf",
+   "file": "files/n0832236cdf0.jpg",
    "label": "已公佈甄選結果",
    "closed": true,
-   "id": "n0832236cdf0"
+   "id": "n0832236cdf0",
+   "imgs": [
+    "files/n0832236cdf0.jpg"
+   ],
+   "src": "https://www.edsf.edu.mo/data/upload/image/20260903/1788419508681776.pdf"
   },
   {
    "school": "083",
@@ -5526,10 +6859,14 @@ window.BOARD={
    "title": "匹克球器材",
    "url": "https://www.edsf.edu.mo/index.php?id=4181",
    "note": "15.1.6（M26-0005927666）；匹克球拍 30 個、球網 3 副、匹克球 50 個；9 月 12 日判給澳門勝盈體育服裝及用品專門店 MOP8,175。可全部或部分項目報價，報價電郵至 macausf@edsf.edu.mo，9 月 10 日中午 12 時截止，9 月 11 日開標。",
-   "file": "https://www.edsf.edu.mo/data/upload/image/20260903/1788419508681776.pdf",
+   "file": "files/n083e10ae18d.jpg",
    "label": "已公佈甄選結果",
    "closed": true,
-   "id": "n083e10ae18d"
+   "id": "n083e10ae18d",
+   "imgs": [
+    "files/n083e10ae18d.jpg"
+   ],
+   "src": "https://www.edsf.edu.mo/data/upload/image/20260903/1788419508681776.pdf"
   },
   {
    "school": "072",
@@ -5540,10 +6877,14 @@ window.BOARD={
    "title": "學生手提電腦購置（正校）",
    "url": "https://kwongtai.edu.mo/articles/4571",
    "note": "正校（023 校部）；項目 1-3：學生手提電腦 130 台、Microsoft Office 2024 LTSC 130 套、MDM 12 個月授權及安裝 130 套，全部判予同一公司；9/23 15:00 開標（6 間競投，僅瓶科技有限公司接納）；10/9 判給瓶科技有限公司 MOP 1,468,480（88 分）；9/14 更新項目要求。",
-   "file": "https://kwongtai.edu.mo/uploads/T202620270902.pdf",
+   "file": "files/n0727b633568.jpg",
    "label": "已公佈判給結果",
    "closed": true,
-   "id": "n0727b633568"
+   "id": "n0727b633568",
+   "imgs": [
+    "files/n0727b633568.jpg"
+   ],
+   "src": "https://kwongtai.edu.mo/uploads/T202620270902.pdf"
   },
   {
    "school": "068",
@@ -5557,7 +6898,12 @@ window.BOARD={
    "note": "SC26-1189532；2026 年 11 月 2 至 6 日；9 月 22 日 15:00 開標；9 月 24 日判給華盛國際旅遊有限公司。",
    "label": "已公佈判給結果",
    "closed": true,
-   "id": "n06839184a29"
+   "id": "n06839184a29",
+   "imgs": [
+    "files/n06839184a29.jpg"
+   ],
+   "src": "https://www.kljc.edu.mo/wp-content/uploads/2026/09/2627%E5%AD%B8%E5%B9%B4SC26-1189532-%E9%AB%98%E4%B8%AD%E7%95%A2%E6%A5%AD%E6%97%85%E8%A1%8C%E6%A8%99%E6%9B%B8-%E7%AB%A0.pdf",
+   "file": "files/n06839184a29.jpg"
   },
   {
    "school": "068",
@@ -5571,7 +6917,12 @@ window.BOARD={
    "note": "SC26-1189528；2026 年 12 月 19 至 22 日；10 月 5 日 15:00 開標；10 月 15 日判給環球國際旅遊有限公司。",
    "label": "已公佈判給結果",
    "closed": true,
-   "id": "n068ec0ac632"
+   "id": "n068ec0ac632",
+   "imgs": [
+    "files/n068ec0ac632.jpg"
+   ],
+   "src": "https://www.kljc.edu.mo/wp-content/uploads/2026/09/%E6%8B%9B%E6%A8%99%E6%96%87%E4%BB%B6_%E9%95%B7%E6%B2%99-%E6%95%99%E5%AD%B8%E4%BA%BA%E5%93%A1%E5%AD%B8%E7%BF%92%E5%8F%8A%E5%BC%98%E6%8F%9A%E4%B8%AD%E5%9C%8B%E6%AD%B7%E5%8F%B2%E6%96%87%E5%8C%96-1.pdf",
+   "file": "files/n068ec0ac632.jpg"
   },
   {
    "school": "068",
@@ -5583,10 +6934,14 @@ window.BOARD={
    "title": "人工智能實驗教室",
    "url": "https://www.kljc.edu.mo/wp-content/uploads/2026/09/16.1-%E4%BA%BA%E5%B7%A5%E6%99%BA%E8%83%BD%E5%AF%A6%E9%A9%97%E6%95%99%E5%AE%A4%E5%85%AC%E9%96%8B%E6%8B%9B%E6%A8%99%E6%96%87%E4%BB%B6.pdf",
    "note": "SC26-1189519；文件標題為公開招標，內文列明以公開詢價方式報價；9 月 1 日 09:00 至 9 月 24 日 16:30；9 月 29 日 10:30 開標；9 月 30 日判給展澳科技有限公司（小學及中學平台、課程及教具）。",
-   "file": "https://www.kljc.edu.mo/wp-content/uploads/2026/09/16.1-%E4%BA%BA%E5%B7%A5%E6%99%BA%E8%83%BD%E5%AF%A6%E9%A9%97%E6%95%99%E5%AE%A4%E5%85%AC%E9%96%8B%E6%8B%9B%E6%A8%99%E6%96%87%E4%BB%B6-%E9%99%84%E4%BB%B6%E4%B8%80.pdf",
+   "file": "files/n06811a7eab5.jpg",
    "label": "已公佈判給結果",
    "closed": true,
-   "id": "n06811a7eab5"
+   "id": "n06811a7eab5",
+   "imgs": [
+    "files/n06811a7eab5.jpg"
+   ],
+   "src": "https://www.kljc.edu.mo/wp-content/uploads/2026/09/16.1-%E4%BA%BA%E5%B7%A5%E6%99%BA%E8%83%BD%E5%AF%A6%E9%A9%97%E6%95%99%E5%AE%A4%E5%85%AC%E9%96%8B%E6%8B%9B%E6%A8%99%E6%96%87%E4%BB%B6-%E9%99%84%E4%BB%B6%E4%B8%80.pdf"
   },
   {
    "school": "110",
@@ -5598,10 +6953,14 @@ window.BOARD={
    "title": "綜合科學實驗室設備及用品（實驗室大型專業雪櫃）",
    "url": "https://www.dbyw.edu.mo/?page_id=40112&lang=zh",
    "note": "編號 M26-0005922912（資助項目 R26-0005922916）；校網連結標為公開招標，原件列明書面詢價；9/1-9/14 收標，9/15 開標，9/17 判給來來電器廣場有限公司購置 HITACHI 大型專業雪櫃。",
-   "file": "https://www.dbyw.edu.mo/wp-content/uploads/2026/09/2026-2027-M26-0005922912%E7%B6%9C%E5%90%88%E7%A7%91%E5%AD%B8%E5%AF%A6%E9%A9%97%E5%AE%A4%E5%AF%A6%E9%A9%97%E5%AE%A4%E8%A8%AD%E5%82%99%E5%8F%8A%E7%94%A8%E5%93%81%E5%85%AC%E9%96%8B%E6%8B%9B%E6%A8%99%E6%96%87%E4%BB%B6.pdf",
+   "file": "files/n110a9ccc44c.jpg",
    "label": "已公佈判給結果",
    "closed": true,
-   "id": "n110a9ccc44c"
+   "id": "n110a9ccc44c",
+   "imgs": [
+    "files/n110a9ccc44c.jpg"
+   ],
+   "src": "https://www.dbyw.edu.mo/wp-content/uploads/2026/09/2026-2027-M26-0005922912%E7%B6%9C%E5%90%88%E7%A7%91%E5%AD%B8%E5%AF%A6%E9%A9%97%E5%AE%A4%E5%AF%A6%E9%A9%97%E5%AE%A4%E8%A8%AD%E5%82%99%E5%8F%8A%E7%94%A8%E5%93%81%E5%85%AC%E9%96%8B%E6%8B%9B%E6%A8%99%E6%96%87%E4%BB%B6.pdf"
   },
   {
    "school": "167",
@@ -5614,7 +6973,12 @@ window.BOARD={
    "note": "SC26-1191588；涵蓋 137 生物室設備添置（M26-0005930626）及 139 物理室設備添置（M26-0005930632），可部分競投；2026-09-15 12:00 開標；2026-09-16 公佈開標結果、2026-09-23 公佈甄選結果：澳門深場科學國際有限公司及綠色環控有限公司獲判給。",
    "label": "已公佈甄選結果",
    "closed": true,
-   "id": "n1675ff0c536"
+   "id": "n1675ff0c536",
+   "imgs": [
+    "files/n1675ff0c536.jpg"
+   ],
+   "src": "https://wp.pooito.edu.mo/inquiry/wp-content/uploads/sites/5/2026/08/SC26-1191588-%E6%A0%A1%E8%88%8D%E8%88%88%E5%BB%BA%E8%88%87%E4%BF%AE%E8%91%BA%E5%8F%8A%E8%A8%AD%E5%82%99%E8%B3%BC%E7%BD%AE-%E5%85%B6%E4%BB%96%E8%A8%AD%E5%82%99%E7%89%B9%E5%88%A5%E5%AE%A4_%E5%85%AC%E4%BD%88.pdf",
+   "file": "files/n1675ff0c536.jpg"
   },
   {
    "school": "086",
@@ -5625,10 +6989,14 @@ window.BOARD={
    "title": "科普教育設備（E 類機器人擴展板及教學套裝）",
    "url": "https://www.srleng.edu.mo/announcement/view/894",
    "note": "E 類：機器人擴展板（M26-0005955771 等）；8 月 31 日公佈，9 月 2 日起收標，9 月 21 日 12:00 截止、14:10 開標。與 G 類同一公告，可分項競投，投標公司須預先透過校方連結登記；9 月 23 日開標結果、9 月 30 日評標結果（教育出版社有限公司）。",
-   "file": "https://www.srleng.edu.mo/uploads/attachment/2026/10/202610226ad98e16c5dc1.pdf",
+   "file": "files/n08672306a21.jpg",
    "label": "已公佈評標結果",
    "closed": true,
-   "id": "n08672306a21"
+   "id": "n08672306a21",
+   "imgs": [
+    "files/n08672306a21.jpg"
+   ],
+   "src": "https://www.srleng.edu.mo/uploads/attachment/2026/10/202610226ad98e16c5dc1.pdf"
   },
   {
    "school": "086",
@@ -5639,10 +7007,14 @@ window.BOARD={
    "title": "人工智能實驗教室（G 類 AI 積木機械人）",
    "url": "https://www.srleng.edu.mo/announcement/view/894",
    "note": "G 類：WhalesBot AI 積木機械人（M26-0005922408）10 套；與科普教育設備同一公告，可分項競投，須預先登記。9 月 23 日開標結果、9 月 30 日評標結果（沐賢教育有限公司）。",
-   "file": "https://www.srleng.edu.mo/uploads/attachment/2026/10/202610226ad98e19afbe5.pdf",
+   "file": "files/n086b45661e7.jpg",
    "label": "已公佈評標結果",
    "closed": true,
-   "id": "n086b45661e7"
+   "id": "n086b45661e7",
+   "imgs": [
+    "files/n086b45661e7.jpg"
+   ],
+   "src": "https://www.srleng.edu.mo/uploads/attachment/2026/10/202610226ad98e19afbe5.pdf"
   },
   {
    "school": "089",
@@ -5653,10 +7025,14 @@ window.BOARD={
    "title": "活力校園校外活動接載服務（澳門）",
    "url": "https://www.madalena.edu.mo/index.php?id=1632",
    "note": "M26-0005916364。原定 9 月 18 日截止，校方更新附件二服務明細並延長交件期至 9 月 22 日下午 3 時；9 月 24 日公佈開標結果、9 月 29 日公佈甄標結果。",
-   "file": "https://www.madalena.edu.mo/data/upload/image/20260915/1789443906264879.pdf",
+   "file": "files/n08934507dea.jpg",
    "label": "已公佈甄標結果",
    "closed": true,
-   "id": "n08934507dea"
+   "id": "n08934507dea",
+   "imgs": [
+    "files/n08934507dea.jpg"
+   ],
+   "src": "https://www.madalena.edu.mo/data/upload/image/20260915/1789443906264879.pdf"
   },
   {
    "school": "096",
@@ -5666,7 +7042,12 @@ window.BOARD={
    "title": "2026-2027 學校年度「參訪或學習交流活動」",
    "url": "https://drive.google.com/drive/folders/1-oXaELf_53kC3FtWdHqVADzr80dYI2B5?usp=sharing",
    "note": "標書存於校方 Google Drive 資料夾，未能讀取，截標時間待核。",
-   "id": "n0964ce61b2a"
+   "id": "n0964ce61b2a",
+   "imgs": [
+    "files/n0964ce61b2a.jpg"
+   ],
+   "src": "",
+   "file": "files/n0964ce61b2a.jpg"
   },
   {
    "school": "012",
@@ -5680,7 +7061,12 @@ window.BOARD={
    "note": "編號 SC26-1191726；公開招標；收標至 9/15 15:30。",
    "label": "已公佈判給結果",
    "closed": true,
-   "id": "n012bf59c872"
+   "id": "n012bf59c872",
+   "imgs": [
+    "files/n012bf59c872.jpg"
+   ],
+   "src": "https://www.louhau.edu.mo/www/bidding/h/2026-2027%E5%AD%B8%E5%B9%B4%E5%8B%9E%E6%A0%A1%E4%B8%AD%E5%AD%B8-%E6%A0%A1%E8%88%8D%E8%88%88%E5%BB%BA%E8%88%87%E4%BF%AE%E8%91%BA%E5%8F%8A%E8%A8%AD%E5%82%99%E8%B3%BC%E7%BD%AE-%E8%B3%87%E8%A8%8A%E8%A8%AD%E5%82%99-%E6%8B%9B%E6%A8%99%E5%85%A7%E5%AE%B9%E5%8F%8A%E9%A0%88%E7%9F%A5.pdf",
+   "file": "files/n012bf59c872.jpg"
   },
   {
    "school": "012",
@@ -5694,7 +7080,12 @@ window.BOARD={
    "note": "編號 SC26-1191230；可選擇競投全部或部分項目，分項處理；收標至 9/15 15:30。",
    "label": "已公佈判給結果",
    "closed": true,
-   "id": "n012a88261b0"
+   "id": "n012a88261b0",
+   "imgs": [
+    "files/n012a88261b0.jpg"
+   ],
+   "src": "https://www.louhau.edu.mo/www/bidding/h/2026-2027%E5%AD%B8%E5%B9%B4%E5%8B%9E%E6%A0%A1%E4%B8%AD%E5%AD%B8-%E5%9C%96%E6%9B%B8%E8%B3%BC%E7%BD%AE-%E6%8B%9B%E6%A8%99%E5%85%A7%E5%AE%B9%E5%8F%8A%E9%A0%88%E7%9F%A5.pdf",
+   "file": "files/n012a88261b0.jpg"
   },
   {
    "school": "012",
@@ -5708,7 +7099,12 @@ window.BOARD={
    "note": "編號 SC26-1191343；公開招標；收標至 9/15 15:30。",
    "label": "已公佈判給結果",
    "closed": true,
-   "id": "n01290415ad3"
+   "id": "n01290415ad3",
+   "imgs": [
+    "files/n01290415ad3.jpg"
+   ],
+   "src": "https://www.louhau.edu.mo/www/bidding/h/2026-2027%E5%AD%B8%E5%B9%B4%E5%8B%9E%E6%A0%A1%E4%B8%AD%E5%AD%B8-%E6%B4%BB%E5%8A%9B%E6%A0%A1%E5%9C%92-%E9%AB%94%E8%82%B2%E9%A0%85%E7%9B%AE%E8%A8%AD%E5%82%99-%E6%8B%9B%E6%A8%99%E5%85%A7%E5%AE%B9%E5%8F%8A%E9%A0%88%E7%9F%A5.pdf",
+   "file": "files/n01290415ad3.jpg"
   },
   {
    "school": "012",
@@ -5722,7 +7118,12 @@ window.BOARD={
    "note": "編號 SC26-1189791、1189786、1189785、1189790、1189793、1190647；分 3 個分項，可選擇競投全部或部分項目，決標按分項處理；9/30 公佈判給結果。",
    "label": "已公佈判給結果",
    "closed": true,
-   "id": "n012bce1718c"
+   "id": "n012bce1718c",
+   "imgs": [
+    "files/n012bce1718c.jpg"
+   ],
+   "src": "https://www.louhau.edu.mo/www/bidding/h/2026-2027%E5%AD%B8%E5%B9%B4%E5%8B%9E%E6%A0%A1%E4%B8%AD%E5%AD%B8-%E5%8F%83%E8%A8%AA%E6%88%96%E5%AD%B8%E7%BF%92%E4%BA%A4%E6%B5%81-%E6%8B%9B%E6%A8%99%E5%85%A7%E5%AE%B9%E5%8F%8A%E9%A0%88%E7%9F%A5.pdf",
+   "file": "files/n012bce1718c.jpg"
   },
   {
    "school": "012",
@@ -5736,7 +7137,12 @@ window.BOARD={
    "note": "編號 SC26-1189413；公開招標；收標至 9/15 15:30。",
    "label": "已公佈判給結果",
    "closed": true,
-   "id": "n012d977a10e"
+   "id": "n012d977a10e",
+   "imgs": [
+    "files/n012d977a10e.jpg"
+   ],
+   "src": "https://www.louhau.edu.mo/www/bidding/h/2026-2027%E5%AD%B8%E5%B9%B4%E5%8B%9E%E6%A0%A1%E4%B8%AD%E5%AD%B8-%E6%A0%A1%E6%9C%AC%E5%9F%B9%E8%A8%93-%E6%8B%9B%E6%A8%99%E5%85%A7%E5%AE%B9%E5%8F%8A%E9%A0%88%E7%9F%A5.pdf",
+   "file": "files/n012d977a10e.jpg"
   },
   {
    "school": "012",
@@ -5750,7 +7156,12 @@ window.BOARD={
    "note": "編號 SC26-1192426；公開招標；收標至 9/15 15:30。",
    "label": "已公佈判給結果",
    "closed": true,
-   "id": "n01239c2b4c9"
+   "id": "n01239c2b4c9",
+   "imgs": [
+    "files/n01239c2b4c9.jpg"
+   ],
+   "src": "https://www.louhau.edu.mo/www/bidding/h/2026-2027%E5%AD%B8%E5%B9%B4%E5%8B%9E%E6%A0%A1%E4%B8%AD%E5%AD%B8-%E6%A0%A1%E8%88%8D%E8%88%88%E5%BB%BA%E8%88%87%E4%BF%AE%E8%91%BA%E5%8F%8A%E8%A8%AD%E5%82%99%E8%B3%BC%E7%BD%AE-%E6%A0%A1%E8%88%8D%E4%BF%AE%E8%91%BA-%E6%8B%9B%E6%A8%99%E5%85%A7%E5%AE%B9%E5%8F%8A%E9%A0%88%E7%9F%A5.pdf",
+   "file": "files/n01239c2b4c9.jpg"
   },
   {
    "school": "012",
@@ -5764,7 +7175,12 @@ window.BOARD={
    "note": "編號 SC26-1191053；9/30 公佈判給結果：人工智能教具及平台已判給，但人工智能教學算力手提電腦（M26-0005919693）流標，其後重新招標。",
    "label": "已公佈判給結果",
    "closed": true,
-   "id": "n012310f64eb"
+   "id": "n012310f64eb",
+   "imgs": [
+    "files/n012310f64eb.jpg"
+   ],
+   "src": "https://www.louhau.edu.mo/www/bidding/h/2026-2027%E5%AD%B8%E5%B9%B4%E5%8B%9E%E6%A0%A1%E4%B8%AD%E5%AD%B8-%E4%BA%BA%E5%B7%A5%E6%99%BA%E8%83%BD%E5%AF%A6%E9%A9%97%E6%95%99%E5%AE%A4-%E6%8B%9B%E6%A8%99%E5%85%A7%E5%AE%B9%E5%8F%8A%E9%A0%88%E7%9F%A5.pdf",
+   "file": "files/n012310f64eb.jpg"
   },
   {
    "school": "012",
@@ -5778,7 +7194,12 @@ window.BOARD={
    "note": "涵蓋 SC26-1189903、1189904、1189890、1190330、1190327 等外訪、姐妹學校交流、校本培訓及校外研學活動；須競投全部項目；開標 9/28 14:00；判給結果已公佈。",
    "label": "已公佈判給結果",
    "closed": true,
-   "id": "n01249d5e19d"
+   "id": "n01249d5e19d",
+   "imgs": [
+    "files/n01249d5e19d.jpg"
+   ],
+   "src": "https://www.louhau.edu.mo/www/bidding/p/2026-2027%E5%AD%B8%E5%B9%B4%E6%95%99%E5%B8%AB%E5%A4%96%E8%A8%AA%E6%8B%9B%E6%A8%99%E6%A8%99%E6%9B%B8.pdf",
+   "file": "files/n01249d5e19d.jpg"
   },
   {
    "school": "063",
@@ -5792,7 +7213,12 @@ window.BOARD={
    "note": "教育基金資助項目 SC26-1189651（人工智能實驗教室）及 SC26-1189640（資訊設備購置）；可競投全部或部分項目；9/18 公佈判給結果（4 個項目分別判給光大數碼科技、國豐網絡工程、卓越科技）。",
    "label": "已公佈判給結果",
    "closed": true,
-   "id": "n0637f9fd65c"
+   "id": "n0637f9fd65c",
+   "imgs": [
+    "files/n0637f9fd65c.jpg"
+   ],
+   "src": "http://www.keangpeng.edu.mo/images/doc/primary/2026_2027/2026-2027%E5%AD%B8%E6%A0%A1%E5%B9%B4%E5%BA%A6%E9%8F%A1%E5%B9%B3%E5%AD%B8%E6%A0%A1%E5%B0%8F%E5%AD%B8%E9%83%A8%E4%BA%BA%E5%B7%A5%E6%99%BA%E8%83%BD%E5%AF%A6%E9%A9%97%E6%95%99%E5%AE%A4%E5%8F%8A%E8%B3%87%E8%A8%8A%E8%A8%AD%E5%82%99%E8%B3%BC%E7%BD%AE%E6%8B%9B%E6%A8%99%E8%AA%AA%E6%98%8E%E6%96%87%E4%BB%B6.pdf",
+   "file": "files/n0637f9fd65c.jpg"
   },
   {
    "school": "022",
@@ -5805,7 +7231,12 @@ window.BOARD={
    "note": "子項目 16.1.1.1（R26-0005949553 AI 平台及程式設計軟體）、16.1.1.3（R26-0005954170 基礎套件）、16.1.1.4（R26-0005954171 教學活動實踐件）、16.1.1.5（R26-0005955281 機器狗）；不分項判給，須就全部項目報價；8 月 25 日 09:00 起至 9 月 8 日 17:30 交傳達室，開標 9 月 9 日 16:00；9 月 14 日公佈判給結果（藍點科普教育有限公司）。",
    "label": "已公佈判給結果",
    "closed": true,
-   "id": "n02281abeeb7"
+   "id": "n02281abeeb7",
+   "imgs": [
+    "files/n02281abeeb7.jpg"
+   ],
+   "src": "https://lfpc.edu.mo/files/26_27_OB/2026-2027AI-E.pdf",
+   "file": "files/n02281abeeb7.jpg"
   },
   {
    "school": "088",
@@ -5817,10 +7248,14 @@ window.BOARD={
    "title": "特殊教育小班上下課接載服務",
    "url": "http://www.santateresa.k12.edu.mo/stinfo.html",
    "note": "STSB_2627_001B；交至青洲大馬路 568 號；校網已上載判給結果。",
-   "file": "http://www.santateresa.k12.edu.mo/doc/STSB_2627_001B.pdf",
+   "file": "files/n088a7d0eb8e.jpg",
    "label": "已公佈判給結果",
    "closed": true,
-   "id": "n088a7d0eb8e"
+   "id": "n088a7d0eb8e",
+   "imgs": [
+    "files/n088a7d0eb8e.jpg"
+   ],
+   "src": "http://www.santateresa.k12.edu.mo/doc/STSB_2627_001B.pdf"
   },
   {
    "school": "088",
@@ -5832,10 +7267,14 @@ window.BOARD={
    "title": "特殊教育小班健康早午餐供應",
    "url": "http://www.santateresa.k12.edu.mo/stinfo.html",
    "note": "STL_2627_001A，須提交一個月的餐單；校網已上載判給結果。",
-   "file": "http://www.santateresa.k12.edu.mo/doc/STL_2627_001A.pdf",
+   "file": "files/n08865f8ee25.jpg",
    "label": "已公佈判給結果",
    "closed": true,
-   "id": "n08865f8ee25"
+   "id": "n08865f8ee25",
+   "imgs": [
+    "files/n08865f8ee25.jpg"
+   ],
+   "src": "http://www.santateresa.k12.edu.mo/doc/STL_2627_001A.pdf"
   },
   {
    "school": "046",
@@ -5846,10 +7285,14 @@ window.BOARD={
    "title": "暑期資訊設備購置",
    "url": "https://www.chongtak.edu.mo/list-64/492",
    "note": "SC26-1190281；8 月 18 日 9:00 開標；8 月 19 日公佈判給結果。",
-   "file": "https://www.chongtak.edu.mo/uploads/ueditor/file/20260807/1786072727437374.pdf",
+   "file": "files/n04601a390fc.jpg",
    "label": "已公佈判給結果",
    "closed": true,
-   "id": "n04601a390fc"
+   "id": "n04601a390fc",
+   "imgs": [
+    "files/n04601a390fc.jpg"
+   ],
+   "src": "https://www.chongtak.edu.mo/uploads/ueditor/file/20260807/1786072727437374.pdf"
   },
   {
    "school": "063",
@@ -5863,7 +7306,12 @@ window.BOARD={
    "note": "可選擇競投全部或部分項目；9/1 合併判給結果：教學平台與教學套件判給展澳科技有限公司（$698,250），教學基礎設施硬件及相關平台資源判給匯盈科技有限公司（$490,656）。",
    "label": "已公佈判給結果",
    "closed": true,
-   "id": "n063b0ac8ed7"
+   "id": "n063b0ac8ed7",
+   "imgs": [
+    "files/n063b0ac8ed7.jpg"
+   ],
+   "src": "http://www.keangpeng.edu.mo/images/doc/2026_2027/202608/2026%E5%AD%B8%E6%A0%A1%E5%B9%B4%E5%BA%A6%E9%8F%A1%E5%B9%B3%E5%AD%B8%E6%A0%A1%E4%B8%AD%E5%AD%B8%E9%83%A8%E4%BA%BA%E5%B7%A5%E6%99%BA%E8%83%BD%E5%AF%A6%E9%A9%97%E6%95%99%E5%AE%A4%E8%A8%AD%E5%82%99%E8%B3%BC%E7%BD%AE_%E6%8B%9B%E6%A8%99%E8%AA%AA%E6%98%8E%E6%96%87%E4%BB%B6.pdf",
+   "file": "files/n063b0ac8ed7.jpg"
   },
   {
    "school": "063",
@@ -5877,7 +7325,12 @@ window.BOARD={
    "note": "中學部；可選擇競投全部或部分項目；校方頁面標示已結束；9/1 合併判給結果（昊天有限公司，$24,550）。",
    "label": "已公佈判給結果",
    "closed": true,
-   "id": "n0632fcf38dc"
+   "id": "n0632fcf38dc",
+   "imgs": [
+    "files/n0632fcf38dc.jpg"
+   ],
+   "src": "http://www.keangpeng.edu.mo/images/doc/2026_2027/202608/2026%E5%AD%B8%E5%B9%B4%E5%BA%A6%E9%8F%A1%E5%B9%B3%E5%AD%B8%E6%A0%A1%E4%B8%AD%E5%AD%B8%E9%83%A8%E6%9B%B4%E6%8F%9B%E5%81%A5%E5%BA%B7%E5%B7%A5%E4%BD%9C%E5%AE%A4%E6%80%A5%E6%95%91%E8%A8%AD%E5%82%99%E6%9B%B8%E9%9D%A2%E8%A9%A2%E5%83%B9%E6%96%87%E4%BB%B6.pdf",
+   "file": "files/n0632fcf38dc.jpg"
   },
   {
    "school": "063",
@@ -5891,7 +7344,12 @@ window.BOARD={
    "note": "中學部；可選擇競投全部或部分項目；9/1 合併判給結果（澳門實驗室設備有限公司，$13,301）。",
    "label": "已公佈判給結果",
    "closed": true,
-   "id": "n063dc3aca98"
+   "id": "n063dc3aca98",
+   "imgs": [
+    "files/n063dc3aca98.jpg"
+   ],
+   "src": "http://www.keangpeng.edu.mo/images/doc/2026_2027/202608/2026%E5%AD%B8%E5%B9%B4%E5%BA%A6%E9%8F%A1%E5%B9%B3%E5%AD%B8%E6%A0%A1%E4%B8%AD%E5%AD%B8%E9%83%A8%E6%B7%BB%E7%BD%AE%E5%8C%96%E5%AD%B8%E5%AE%A4%E6%95%99%E5%AD%B8%E5%AF%A6%E9%A9%97%E8%A8%AD%E5%82%99%E6%9B%B8%E9%9D%A2%E8%A9%A2%E5%83%B9%E6%96%87%E4%BB%B6.pdf",
+   "file": "files/n063dc3aca98.jpg"
   },
   {
    "school": "063",
@@ -5905,7 +7363,12 @@ window.BOARD={
    "note": "中學部；可選擇競投全部或部分項目；9/1 合併判給結果（通利琴行（澳門）有限公司，$84,976）。",
    "label": "已公佈判給結果",
    "closed": true,
-   "id": "n0631bf5eca3"
+   "id": "n0631bf5eca3",
+   "imgs": [
+    "files/n0631bf5eca3.jpg"
+   ],
+   "src": "http://www.keangpeng.edu.mo/images/doc/2026_2027/202608/2026%E5%AD%B8%E5%B9%B4%E5%BA%A6%E9%8F%A1%E5%B9%B3%E5%AD%B8%E6%A0%A1%E4%B8%AD%E5%AD%B8%E9%83%A8%E6%B7%BB%E7%BD%AE%E5%8F%8A%E6%9B%B4%E6%8F%9B%E9%9F%B3%E6%A8%82%E5%AE%A4%E6%A8%82%E5%99%A8%E8%A8%AD%E5%82%99%E6%9B%B8%E9%9D%A2%E8%A9%A2%E5%83%B9%E6%96%87%E4%BB%B6.pdf",
+   "file": "files/n0631bf5eca3.jpg"
   },
   {
    "school": "063",
@@ -5919,7 +7382,12 @@ window.BOARD={
    "note": "中學部；可選擇競投全部或部分項目；9/1 合併判給結果（澳門實驗室設備有限公司，$73,764）。",
    "label": "已公佈判給結果",
    "closed": true,
-   "id": "n063ef483100"
+   "id": "n063ef483100",
+   "imgs": [
+    "files/n063ef483100.jpg"
+   ],
+   "src": "http://www.keangpeng.edu.mo/images/doc/2026_2027/202608/2026%E5%AD%B8%E5%B9%B4%E5%BA%A6%E9%8F%A1%E5%B9%B3%E5%AD%B8%E6%A0%A1%E4%B8%AD%E5%AD%B8%E9%83%A8%E6%B7%BB%E7%BD%AE%E7%94%9F%E7%89%A9%E5%AE%A4%E6%95%99%E5%AD%B8%E5%AF%A6%E9%A9%97%E8%A8%AD%E5%82%99%E6%9B%B8%E9%9D%A2%E8%A9%A2%E5%83%B9%E6%96%87%E4%BB%B6.pdf",
+   "file": "files/n063ef483100.jpg"
   },
   {
    "school": "063",
@@ -5933,7 +7401,12 @@ window.BOARD={
    "note": "中學部；可選擇競投全部或部分項目；9/1 合併判給結果：項目 A 判給展澳科技有限公司（$160,000），項目 B、C、D 判給理晴運動用品（$46,221）。",
    "label": "已公佈判給結果",
    "closed": true,
-   "id": "n063ec7e5e40"
+   "id": "n063ec7e5e40",
+   "imgs": [
+    "files/n063ec7e5e40.jpg"
+   ],
+   "src": "http://www.keangpeng.edu.mo/images/doc/2026_2027/202608/2026%E5%AD%B8%E5%B9%B4%E5%BA%A6%E9%8F%A1%E5%B9%B3%E5%AD%B8%E6%A0%A1%E4%B8%AD%E5%AD%B8%E9%83%A8%E6%B7%BB%E7%BD%AE%E6%B4%BB%E5%8A%9B%E6%A0%A1%E5%9C%92%E9%AB%94%E8%82%B2%E9%81%8B%E5%8B%95%E7%94%A8%E5%93%81%E6%9B%B8%E9%9D%A2%E8%A9%A2%E5%83%B9%E6%96%87%E4%BB%B6.pdf",
+   "file": "files/n063ec7e5e40.jpg"
   },
   {
    "school": "063",
@@ -5947,7 +7420,12 @@ window.BOARD={
    "note": "中學部；可選擇競投全部或部分項目；9/1 合併判給結果：設備 1 判給正品電腦文儀服務（$8,050），設備 2-5 判給創理科技資源顧問（$157,200）。",
    "label": "已公佈判給結果",
    "closed": true,
-   "id": "n063faeccffe"
+   "id": "n063faeccffe",
+   "imgs": [
+    "files/n063faeccffe.jpg"
+   ],
+   "src": "http://www.keangpeng.edu.mo/images/doc/2026_2027/202608/2026%E5%AD%B8%E5%B9%B4%E5%BA%A6%E9%8F%A1%E5%B9%B3%E5%AD%B8%E6%A0%A1%E4%B8%AD%E5%AD%B8%E9%83%A8%E6%96%B0%E5%A2%9E%E8%81%B7%E6%A5%AD%E6%8A%80%E8%A1%93%E6%95%99%E8%82%B2%E6%95%99%E5%AD%B8%E8%A8%AD%E5%82%99%E6%9B%B8%E9%9D%A2%E8%A9%A2%E5%83%B9%E6%96%87%E4%BB%B6.pdf",
+   "file": "files/n063faeccffe.jpg"
   },
   {
    "school": "048",
@@ -5958,8 +7436,12 @@ window.BOARD={
    "title": "其他設備（電器）（中學部）",
    "url": "https://www.emm.edu.mo/artileDetailPage/article/msgtvbl3.html",
    "note": "2025/2026 學年；編號 SC25-1187079。招標文件取得期 2026-08-06 09:00 至 2026-08-24 17:00；交標期限 2026-08-24 17:00，須親臨交至地下大堂投標箱並填寫收集標書登記表；開標 2026-08-25 10:30 於地下層會議室；期內未見結果。",
-   "file": "https://www.emm.edu.mo/bidding/5877E3C8-22F5-1513-F0D7-A4DC87F33B9C.pdf",
-   "id": "n048148e97d4"
+   "file": "files/n048148e97d4.jpg",
+   "id": "n048148e97d4",
+   "imgs": [
+    "files/n048148e97d4.jpg"
+   ],
+   "src": "https://www.emm.edu.mo/bidding/5877E3C8-22F5-1513-F0D7-A4DC87F33B9C.pdf"
   },
   {
    "school": "048",
@@ -5970,8 +7452,12 @@ window.BOARD={
    "title": "體育設備（中學部）",
    "url": "https://www.emm.edu.mo/artileDetailPage/article/msgtozxb.html",
    "note": "2026/2027 學年；編號 SC26-1191365。招標文件取得期 2026-08-06 至 2026-08-25；交標期限 2026-08-25 17:00 於地下總務處；開標 2026-08-26 10:30 於地下會議室；期內未見結果。",
-   "file": "https://www.emm.edu.mo/bidding/B107B50A-0917-9089-5B0B-FE6436A97378.pdf",
-   "id": "n048d701d900"
+   "file": "files/n048d701d900.jpg",
+   "id": "n048d701d900",
+   "imgs": [
+    "files/n048d701d900.jpg"
+   ],
+   "src": "https://www.emm.edu.mo/bidding/B107B50A-0917-9089-5B0B-FE6436A97378.pdf"
   },
   {
    "school": "087",
@@ -5983,10 +7469,14 @@ window.BOARD={
    "title": "林家駿紀念大樓天台修葺工程",
    "url": "https://www.esp.edu.mo/Pages/%E6%8B%9B%E6%A8%99%E5%85%AC%E5%91%8A.aspx",
    "note": "招標開始日 2026 年 8 月 5 日，8 月 14 日上午 10 時截止、中午 12 時開標，須競投全部項目；校方其後宣佈流標，終止本次招標。",
-   "file": "https://www.esp.edu.mo/Documents/2025-2026%e6%8b%9b%e6%a8%99%e5%85%ac%e5%91%8a/202607/%e9%98%b2%e6%b0%b4%e5%b7%a5%e7%a8%8b%e6%8b%9b%e6%a8%99%e5%bb%a3%e5%91%8a.pdf",
+   "file": "files/n087c8ab0616.jpg",
    "label": "流標結果",
    "closed": true,
-   "id": "n087c8ab0616"
+   "id": "n087c8ab0616",
+   "imgs": [
+    "files/n087c8ab0616.jpg"
+   ],
+   "src": "https://www.esp.edu.mo/Documents/2025-2026%e6%8b%9b%e6%a8%99%e5%85%ac%e5%91%8a/202607/%e9%98%b2%e6%b0%b4%e5%b7%a5%e7%a8%8b%e6%8b%9b%e6%a8%99%e5%bb%a3%e5%91%8a.pdf"
   },
   {
    "school": "168",
@@ -5997,10 +7487,14 @@ window.BOARD={
    "title": "資訊設備（暑期）購置",
    "url": "https://www.mss.edu.mo/schoolinf/info/1473-tender2627",
    "note": "報價書編號 MSS/QUOTE/2026080501；開標 2026-08-26 13:00；判給結果 2026-08-31 公佈。",
-   "file": "https://www.mss.edu.mo/images/tender/2026080501/%E5%85%AC%E9%96%8B%E6%8B%9B%E6%A8%99%E9%82%80%E8%AB%8B%E5%87%BD_2026-2027_%E6%A0%A1%E8%88%8D%E8%88%88%E5%BB%BA%E8%88%87%E4%BF%AE%E8%91%BA%E5%8F%8A%E8%A8%AD%E5%82%99%E8%B3%BC%E7%BD%AE%20-%20[SC26-1189334]%EF%BC%8D%E8%B3%87%E8%A8%8A%E8%A8%AD%E5%82%99(%E6%9A%91%E6%9C%9F).pdf",
+   "file": "files/n168daa70695.jpg",
    "label": "已公佈判給結果",
    "closed": true,
-   "id": "n168daa70695"
+   "id": "n168daa70695",
+   "imgs": [
+    "files/n168daa70695.jpg"
+   ],
+   "src": "https://www.mss.edu.mo/images/tender/2026080501/%E5%85%AC%E9%96%8B%E6%8B%9B%E6%A8%99%E9%82%80%E8%AB%8B%E5%87%BD_2026-2027_%E6%A0%A1%E8%88%8D%E8%88%88%E5%BB%BA%E8%88%87%E4%BF%AE%E8%91%BA%E5%8F%8A%E8%A8%AD%E5%82%99%E8%B3%BC%E7%BD%AE%20-%20[SC26-1189334]%EF%BC%8D%E8%B3%87%E8%A8%8A%E8%A8%AD%E5%82%99(%E6%9A%91%E6%9C%9F).pdf"
   },
   {
    "school": "096",
@@ -6012,7 +7506,12 @@ window.BOARD={
    "note": "標書存於校方 Google Drive 資料夾，未能讀取，截標時間待核；詢價結果於 2026-10-07 公佈。",
    "label": "已公佈詢價結果",
    "closed": true,
-   "id": "n096192a6aeb"
+   "id": "n096192a6aeb",
+   "imgs": [
+    "files/n096192a6aeb.jpg"
+   ],
+   "src": "",
+   "file": "files/n096192a6aeb.jpg"
   },
   {
    "school": "054",
@@ -6023,10 +7522,14 @@ window.BOARD={
    "title": "暑期設備重招、人工智能實驗教室及體育設備（中學部）",
    "url": "https://www.puiva.edu.mo/index.php/2024-02-26-03-42-09/2024-02-26-03-20-33/1795-2026-2031",
    "note": "中學部 15 個子項目（人工智能教育套裝、AI 實驗室進階算力電腦、教學家具、體育智慧校園設備等）；開標 2026-08-25 15:00；2026-09-03 公佈招標結果，2026-09-14 再公佈體育智慧設備部分結果；其中 AI 實驗室進階算力電腦原判給因中標公司放棄執行而取消，另於 2026-09-12 重新招標。",
-   "file": "https://www.puiva.edu.mo/attachments/article/1795/2627%E5%AD%B8%E5%B9%B4%E6%9A%91%E6%9C%9F%E8%A8%AD%E5%82%99%E9%87%8D%E6%8B%9B%E3%80%81%E4%BA%BA%E5%B7%A5%E6%99%BA%E8%83%BD%E5%AF%A6%E9%A9%97%E6%95%99%E5%AE%A4%E5%8F%8A%E9%AB%94%E8%82%B2%E8%A8%AD%E5%82%99%EF%BC%88%E4%B8%AD%E5%AD%B8%E9%83%A8%EF%BC%89_%20%E5%85%AC%E9%96%8B%E6%8B%9B%E6%A8%99.pdf",
+   "file": "files/n054600b309f.jpg",
    "label": "已公佈招標結果",
    "closed": true,
-   "id": "n054600b309f"
+   "id": "n054600b309f",
+   "imgs": [
+    "files/n054600b309f.jpg"
+   ],
+   "src": "https://www.puiva.edu.mo/attachments/article/1795/2627%E5%AD%B8%E5%B9%B4%E6%9A%91%E6%9C%9F%E8%A8%AD%E5%82%99%E9%87%8D%E6%8B%9B%E3%80%81%E4%BA%BA%E5%B7%A5%E6%99%BA%E8%83%BD%E5%AF%A6%E9%A9%97%E6%95%99%E5%AE%A4%E5%8F%8A%E9%AB%94%E8%82%B2%E8%A8%AD%E5%82%99%EF%BC%88%E4%B8%AD%E5%AD%B8%E9%83%A8%EF%BC%89_%20%E5%85%AC%E9%96%8B%E6%8B%9B%E6%A8%99.pdf"
   },
   {
    "school": "054",
@@ -6037,10 +7540,14 @@ window.BOARD={
    "title": "校外活動接載服務（中學部）",
    "url": "https://www.puiva.edu.mo/index.php/2024-02-26-03-42-09/2024-02-26-03-20-33/1793-2627-116",
    "note": "涵蓋 3 項接載服務（M26-0005923140 體育項目競賽課—橫琴、M26-0005923189 餘暇活動體育項目—橫琴、M26-0005923311 高中大課分層—澳門），按每程單價報價；2026-09-03 招標結果：3 項均由振揚均安運輸服務獲判給。",
-   "file": "https://www.puiva.edu.mo/attachments/article/1793/2627%E6%A0%A1%E5%A4%96%E6%B4%BB%E5%8B%95%E6%8E%A5%E8%BC%89%E6%9C%8D%E5%8B%99116-%E6%9B%B8%E9%9D%A2%E8%A9%A2%E5%83%B9(1).pdf",
+   "file": "files/n054145d2957.jpg",
    "label": "已公佈判給結果",
    "closed": true,
-   "id": "n054145d2957"
+   "id": "n054145d2957",
+   "imgs": [
+    "files/n054145d2957.jpg"
+   ],
+   "src": "https://www.puiva.edu.mo/attachments/article/1793/2627%E6%A0%A1%E5%A4%96%E6%B4%BB%E5%8B%95%E6%8E%A5%E8%BC%89%E6%9C%8D%E5%8B%99116-%E6%9B%B8%E9%9D%A2%E8%A9%A2%E5%83%B9(1).pdf"
   },
   {
    "school": "054",
@@ -6051,10 +7558,14 @@ window.BOARD={
    "title": "教學設備及家具、體育設備（小幼部）",
    "url": "https://www.puiva.edu.mo/index.php/2024-02-26-03-42-09/2024-02-26-03-25-28/1794-2627",
    "note": "小幼部 4 個子項目（M26-0005927677 更換小學課室枱、M26-0005927835 室外親子互動設施更換、M26-0005927986 智慧體育體測及管理、M26-0005955066 智慧體育一體機—15 米折返跑設備）；開標 2026-08-25 15:00；2026-09-03 及 2026-09-14 公佈判給結果（更換小學課室枱：艾彼思(中國)有限公司；其餘：澳門電訊、新華暉工程）。",
-   "file": "https://www.puiva.edu.mo/attachments/article/1794/2627%E5%AD%B8%E5%B9%B4%E6%A0%A1%E8%88%8D%E8%88%88%E5%BB%BA%E8%88%87%E4%BF%AE%E8%91%BA%E5%8F%8A%E8%A8%AD%E5%82%99%E8%B3%BC%E7%BD%AE%20-%20%E6%95%99%E5%AD%B8%E8%A8%AD%E5%82%99%E5%8F%8A%E5%AE%B6%E5%85%B7%E3%80%81%E9%AB%94%E8%82%B2%E8%A8%AD%E5%82%99%EF%BC%88%E5%B0%8F%E5%B9%BC%E9%83%A8%EF%BC%89_%20%E5%85%AC%E9%96%8B%E6%8B%9B%E6%A8%99.pdf",
+   "file": "files/n054c3f15643.jpg",
    "label": "已公佈判給結果",
    "closed": true,
-   "id": "n054c3f15643"
+   "id": "n054c3f15643",
+   "imgs": [
+    "files/n054c3f15643.jpg"
+   ],
+   "src": "https://www.puiva.edu.mo/attachments/article/1794/2627%E5%AD%B8%E5%B9%B4%E6%A0%A1%E8%88%8D%E8%88%88%E5%BB%BA%E8%88%87%E4%BF%AE%E8%91%BA%E5%8F%8A%E8%A8%AD%E5%82%99%E8%B3%BC%E7%BD%AE%20-%20%E6%95%99%E5%AD%B8%E8%A8%AD%E5%82%99%E5%8F%8A%E5%AE%B6%E5%85%B7%E3%80%81%E9%AB%94%E8%82%B2%E8%A8%AD%E5%82%99%EF%BC%88%E5%B0%8F%E5%B9%BC%E9%83%A8%EF%BC%89_%20%E5%85%AC%E9%96%8B%E6%8B%9B%E6%A8%99.pdf"
   }
  ]
 };
