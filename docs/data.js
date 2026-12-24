@@ -1,5 +1,5 @@
 window.BOARD={
- "updated": "2026-12-24 22:42",
+ "updated": "2026-12-24 22:43",
  "start": "2026-08-01",
  "end": "2026-12-24",
  "final": false,
@@ -982,13 +982,19 @@ window.BOARD={
    "urls": [
     "http://www.houkong.edu.mo"
    ],
-   "state": "pending",
+   "state": "checked",
    "campuses": [
     "013",
     "014",
     "015",
     "118"
-   ]
+   ],
+   "sources": [
+    "https://houkong.edu.mo/announcement",
+    "https://houkong.edu.mo/announcement?p=2",
+    "https://houkong.edu.mo/announcement?p=3"
+   ],
+   "note": "已核對校本部、附屬小學、幼稚園及英才學校公告（第 1 至 3 頁）；期內 10 項採購，其中 9 項已公佈判給結果，中學部閱讀推廣未見結果。幼稚園 013 校部設備採購招標於 6 月刊出（期前），9 月判給結果不另收。"
   },
   {
    "id": "110",
@@ -1738,6 +1744,19 @@ window.BOARD={
    "note": "CDSJ5/2627/T005；可競投全部或部份項目，須親臨本校遞交。辦公日 09:30–12:00、14:00–16:00 收標，截標日只收到中午 12:00；開標 2027-01-19 10:00，投標公司須派員出席。",
    "file": "https://www.cdsj5.edu.mo/cht/images/pdf/4014/2/2627%E5%AD%B8%E5%B9%B4_%E6%A0%A1%E8%88%8D%E4%BF%AE%E8%91%BA_%E5%85%AC%E5%91%8A.pdf",
    "id": "n042c3e708e3"
+  },
+  {
+   "school": "108",
+   "method": "書面詢價",
+   "category": "圖書教材",
+   "published": "2026-12-01",
+   "basis": "詢價開始",
+   "deadline": "2026-12-11T17:00",
+   "title": "閱讀推廣紙本圖書（正校中學部）",
+   "url": "https://houkong.edu.mo/hkhs/announcement/1050",
+   "note": "SC26-1191601／M26-0005936834，可就全部或部分書目提交報價（決標按分項處理）；詢價期 12 月 1 日 11:00 至 12 月 11 日 17:00，未見判給結果。",
+   "file": "https://houkong.edu.mo/hkhs/uploads/ueditor/file/20261130/1796036029364620.pdf",
+   "id": "n1080f691089"
   },
   {
    "school": "081",
@@ -2541,6 +2560,20 @@ window.BOARD={
    "id": "n072ad552d40"
   },
   {
+   "school": "108",
+   "method": "書面詢價",
+   "category": "圖書教材",
+   "published": "2026-10-30",
+   "deadline": "2026-11-13",
+   "title": "閱讀推廣圖書購置（附屬英才學校，第一期）",
+   "url": "https://houkong.edu.mo/psa/announcement/1226",
+   "note": "可選全部或部分項目；原文寫「上午 12 時」，僅列日期。11 月 20 日公佈判給結果，三份書單分別判給星光書店、珠新圖書及一書齋。",
+   "file": "https://houkong.edu.mo/psa/uploads/ueditor/file/20261030/1793329467541763.pdf",
+   "label": "已公佈判給結果",
+   "closed": true,
+   "id": "n108838b773a"
+  },
+  {
    "school": "066",
    "method": "公開招標",
    "category": "交流及旅行",
@@ -2780,6 +2813,35 @@ window.BOARD={
    "id": "n10215afc7b5"
   },
   {
+   "school": "108",
+   "method": "書面詢價",
+   "category": "圖書教材",
+   "published": "2026-10-16",
+   "basis": "詢價開始",
+   "title": "閱讀推廣紙本圖書（附屬小學）",
+   "url": "https://houkong.edu.mo/hkps/announcement/963",
+   "note": "文件註明 2026 年 10 月 16 日 10:00 開始，截止年份寫成 2025 年，未採用有矛盾的截止日期。12 月 17 日公佈判給結果：HKPSLIB-26-27 判給星光書店，HKKDK23_26-27 判給一書齋。",
+   "file": "https://houkong.edu.mo/hkps/uploads/ueditor/file/20261016/1792112567470355.pdf",
+   "label": "已公佈判給結果",
+   "closed": true,
+   "id": "n1089f012ae9"
+  },
+  {
+   "school": "108",
+   "method": "書面詢價",
+   "category": "資訊及人工智能",
+   "published": "2026-10-16",
+   "basis": "詢價開始",
+   "deadline": "2026-10-30T12:00",
+   "title": "圖書館系統更新（附屬小學）",
+   "url": "https://houkong.edu.mo/hkps/announcement/962",
+   "note": "更換圖書館系統；12 月 17 日公佈判給結果，由書傳文博管理有限公司獲判給。",
+   "file": "https://houkong.edu.mo/hkps/uploads/ueditor/file/20261016/1792112335471835.pdf",
+   "label": "已公佈判給結果",
+   "closed": true,
+   "id": "n10886f297c3"
+  },
+  {
    "school": "131",
    "method": "書面詢價",
    "category": "圖書教材",
@@ -2791,6 +2853,20 @@ window.BOARD={
    "label": "已公佈判給結果",
    "closed": true,
    "id": "n13115d9a8bc"
+  },
+  {
+   "school": "108",
+   "method": "公開招標",
+   "category": "設備及家具",
+   "published": "2026-10-15",
+   "deadline": "2026-10-29T12:00",
+   "title": "化學科普設備、教學人員電腦、3D 打印機及運動場廣播系統（第三次招標）",
+   "url": "https://houkong.edu.mo/hkhs/announcement/1016",
+   "note": "015 校部設備購置；招標期 10 月 15 日 11:00 至 10 月 29 日 12:00，10 月 30 日 10:00 開標；11 月 4 日公佈判給：化學科普設備、3D 打印機及耗材、運動場廣播系統判給光大數碼科技，教學人員電腦判給卓越科技。",
+   "file": "https://houkong.edu.mo/hkhs/uploads/ueditor/file/20261015/1792025786634824.pdf",
+   "label": "已公佈判給結果",
+   "closed": true,
+   "id": "n108d1cde834"
   },
   {
    "school": "063",
@@ -5018,6 +5094,76 @@ window.BOARD={
    "label": "已公佈中標結果",
    "closed": true,
    "id": "n0878620cffa"
+  },
+  {
+   "school": "108",
+   "method": "公開招標",
+   "category": "設備及家具",
+   "published": "2026-09-08",
+   "deadline": "2026-09-22T12:00",
+   "title": "校本部科普、電腦、電子教學系統及廣播設備（9 月）",
+   "url": "https://houkong.edu.mo/hkhs/announcement/999",
+   "note": "包含化學科普設備、智慧教育支援、電子教學系統使用費、教師電腦、3D 打印機及耗材與運動場廣播。10 月已公佈判給結果：智慧教育支援判給光大數碼科技，電子教學系統使用費判給 HKT Education；其餘四項流標，另於 10 月 15 日第三次招標（見另一則）。",
+   "file": "https://houkong.edu.mo/psa/uploads/ueditor/file/20260908/1788833557480668.pdf",
+   "label": "已公佈判給結果",
+   "closed": true,
+   "id": "n10865e4b304"
+  },
+  {
+   "school": "108",
+   "method": "公開招標",
+   "category": "交流及旅行",
+   "published": "2026-09-08",
+   "deadline": "2026-09-22T12:00",
+   "title": "智能科技研學、姐妹學校交流及高中畢業旅行（校本部）",
+   "url": "https://houkong.edu.mo/hkhs/announcement/999",
+   "note": "包括灣區研學、跟崗研修、青海及惠州文化學習、四川與山東姐妹學校交流及高中畢業旅行等 13 個子項目。10 月已公佈判給結果：6.1.1–6.1.3 判給灃順（澳門）國際旅行社，6.3.1 判給澳門中國國際旅行社，其餘判給澳門錦倫旅行社。",
+   "file": "https://houkong.edu.mo/psa/uploads/ueditor/file/20260908/1788833557480668.pdf",
+   "label": "已公佈判給結果",
+   "closed": true,
+   "id": "n1089ba094bd"
+  },
+  {
+   "school": "108",
+   "method": "公開招標",
+   "category": "交流及旅行",
+   "published": "2026-09-08",
+   "deadline": "2026-09-22T12:00",
+   "title": "參訪或學習交流行程服務（附屬小學）",
+   "url": "https://houkong.edu.mo/hkps/announcement/960",
+   "note": "13 個子項目；10 月 21 日公佈判給結果，分別由好運旅行社、錦倫旅行社、澳門中國國際旅行社及灃順（澳門）國際旅行社獲判給。",
+   "file": "https://houkong.edu.mo/hkps/uploads/ueditor/file/20260908/1788829058408448.pdf",
+   "label": "已公佈判給結果",
+   "closed": true,
+   "id": "n108bfa3a95d"
+  },
+  {
+   "school": "108",
+   "method": "公開招標",
+   "category": "交流及旅行",
+   "published": "2026-09-08",
+   "deadline": "2026-09-22T12:00",
+   "title": "參訪或學習交流行程服務（附屬英才學校）",
+   "url": "https://houkong.edu.mo/psa/announcement/1206",
+   "note": "118 校部；10 個子項目，判給結果文件日期為 2026 年 9 月 24 日（10 月公告），由澳門錦倫、灃順（澳門）國際及萬國旅遊集團獲判給。",
+   "file": "https://houkong.edu.mo/psa/uploads/ueditor/file/20260908/1788833557480668.pdf",
+   "label": "已公佈判給結果",
+   "closed": true,
+   "id": "n10874987d13"
+  },
+  {
+   "school": "108",
+   "method": "公開招標",
+   "category": "交流及旅行",
+   "published": "2026-09-08",
+   "deadline": "2026-09-22T12:00",
+   "title": "參訪或學習交流行程服務（附屬幼稚園）",
+   "url": "https://houkong.edu.mo/hkk/announcement/310",
+   "note": "013 校部；10 月 21 日公佈判給結果：新疆歷史文化考察學習團判給灃順（澳門）國際旅行社，西安空軍軍醫大學西京醫院幼兒園交流判給澳門錦倫旅行社。",
+   "file": "https://houkong.edu.mo/hkk/uploads/ueditor/file/20260908/1788828724603659.pdf",
+   "label": "已公佈判給結果",
+   "closed": true,
+   "id": "n108b9a1f451"
   },
   {
    "school": "075",
