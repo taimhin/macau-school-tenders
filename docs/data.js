@@ -290,7 +290,12 @@ window.BOARD={
    "urls": [
     "http://www.fct.edu.mo"
    ],
-   "state": "pending"
+   "state": "checked",
+   "sources": [
+    "https://fctweb.org/2024/index.php/tenderinfo/2026-2027xue-nian-zhao-biao",
+    "https://fctweb.org/2024/index.php/tenderinfo/2026-2027xue-nian-zhao-biao/26-07-32"
+   ],
+   "note": "已核對 2026/2027 學年招標列表及 26-07-32 公告；10 月 27 日兩項圖書購置詢價（120 校部書面詢價、011 分校直接詢價）已於 11 月 17 日開標、12 月 4 日公佈判給結果；7 月 31 日第二次招標（8 月 26 日開標及判給）與 6 月 17 日第一次招標於期前發佈，不計入。"
   },
   {
    "id": "062",
@@ -1392,6 +1397,34 @@ window.BOARD={
    "label": "已公佈判給結果",
    "closed": true,
    "id": "n09066c3cf96"
+  },
+  {
+   "school": "061",
+   "method": "書面詢價",
+   "category": "圖書教材",
+   "published": "2026-10-27",
+   "deadline": "2026-11-16T12:00",
+   "title": "閱讀推廣圖書購置（中小校部 120）",
+   "url": "https://fctweb.org/2024/index.php/tenderinfo/2026-2027xue-nian-zhao-biao/26-07-32",
+   "note": "120 校部（中小學）435 項圖書，可作部分或全部報價；可親臨氹仔布拉干薩街 463 號或電郵至 fct@fct.edu.mo；開標 2026-11-17，甄選 2026-11-24；2026-12-04 公佈判給結果：活力文化書店 394 項、星光書店 22 項、珠新圖書 1 項。",
+   "file": "https://fctweb.org/2024/index.php/component/attachments?task=download&id=125",
+   "label": "已公佈判給結果",
+   "closed": true,
+   "id": "n0618686ecd3"
+  },
+  {
+   "school": "061",
+   "method": "直接詢價",
+   "category": "圖書教材",
+   "published": "2026-10-27",
+   "deadline": "2026-11-16T12:00",
+   "title": "閱讀推廣圖書購置（分校 011）",
+   "url": "https://fctweb.org/2024/index.php/tenderinfo/2026-2027xue-nian-zhao-biao/26-07-32",
+   "note": "011 校部（幼稚園）101 項圖書，可作部分或全部報價；可親臨氹仔布拉干薩街 463 號或電郵至 fct@fct.edu.mo；開標 2026-11-17，甄選 2026-11-24；2026-12-04 公佈判給結果：活力文化書店 2 項、星光書店 96 項。",
+   "file": "https://fctweb.org/2024/index.php/component/attachments?task=download&id=123",
+   "label": "已公佈判給結果",
+   "closed": true,
+   "id": "n061fdafad19"
   },
   {
    "school": "083",
