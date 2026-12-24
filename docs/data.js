@@ -1,5 +1,5 @@
 window.BOARD={
- "updated": "2026-12-24 22:14",
+ "updated": "2026-12-24 22:18",
  "start": "2026-08-01",
  "end": "2026-12-24",
  "final": false,
@@ -371,7 +371,11 @@ window.BOARD={
    "urls": [
     "http://www.xin-hua-evening.com"
    ],
-   "state": "pending"
+   "state": "checked",
+   "sources": [
+    "https://www.xin-hua-evening.com/wordpress/?page_id=13"
+   ],
+   "note": "已核對招標公告頁；期內 11 月 11 日兩項公開招標（人工智能實驗教室、參訪或學習交流）已於 12 月 8 日判給，參訪交流按 4 個外訪團分列；6 月 3 項暑期招標及 7 月判給結果屬期前，不計入。"
   },
   {
    "id": "074",
@@ -1090,6 +1094,76 @@ window.BOARD={
    "label": "流標結果",
    "closed": true,
    "id": "n087eb81cd09"
+  },
+  {
+   "school": "073",
+   "method": "公開招標",
+   "category": "資訊及人工智能",
+   "published": "2026-11-11",
+   "basis": "招標開始",
+   "deadline": "2026-11-30T18:00",
+   "title": "人工智能實驗教室",
+   "url": "https://www.xin-hua-evening.com/wordpress/wp-content/uploads/2026/11/26-27%E5%AD%B8%E5%B9%B4%E6%96%B0%E8%8F%AF%E5%A4%9C%E4%B8%AD%E5%AD%B8-%E4%BA%BA%E5%B7%A5%E6%99%BA%E8%83%BD%E5%AF%A6%E9%A9%97%E6%95%99%E5%AE%A4-%E6%8B%9B%E6%A8%99%E5%85%A7%E5%AE%B9%E5%8F%8A%E9%A0%88%E7%9F%A5.pdf",
+   "note": "SC26-1189575；公開招標，可選擇競投全部或部分項目（決標時分項處理）；交至青洲大馬路 355 號新華夜中學總務處；開標 2026-12-01 15:30；判給日期 2026-12-08，AI+視覺學習課程及設備購置（M26-0005913826）判給藍點科普教育有限公司。",
+   "label": "已公佈判給結果",
+   "closed": true,
+   "id": "n073a95f8c23"
+  },
+  {
+   "school": "073",
+   "method": "公開招標",
+   "category": "交流及旅行",
+   "published": "2026-11-11",
+   "basis": "招標開始",
+   "deadline": "2026-11-30T18:00",
+   "title": "教學人員學習及弘揚中國歷史文化—海南學習之旅",
+   "url": "https://www.xin-hua-evening.com/wordpress/wp-content/uploads/2026/11/26-27%E5%AD%B8%E5%B9%B4%E6%96%B0%E8%8F%AF%E5%A4%9C%E4%B8%AD%E5%AD%B8-%E5%8F%83%E8%A8%AA%E6%88%96%E5%AD%B8%E7%BF%92%E4%BA%A4%E6%B5%81-%E6%8B%9B%E6%A8%99%E5%85%A7%E5%AE%B9%E5%8F%8A%E9%A0%88%E7%9F%A5.pdf",
+   "note": "同一招標公告（SC26-1189564、SC26-1189565、SC26-1191543）4 個外訪團之一；可選擇競投全部或部分項目（決標時分項處理）；交至青洲大馬路 355 號總務處；開標 2026-12-01 15:30；判給日期 2026-12-08，本團（M26-0005926133）判給澧順（澳門）國際旅行社有限公司（90.64 分）。",
+   "label": "已公佈判給結果",
+   "closed": true,
+   "id": "n073e12b924d"
+  },
+  {
+   "school": "073",
+   "method": "公開招標",
+   "category": "交流及旅行",
+   "published": "2026-11-11",
+   "basis": "招標開始",
+   "deadline": "2026-11-30T18:00",
+   "title": "認識祖國、愛我中華—內蒙古歷史文化自然生態學習之旅",
+   "url": "https://www.xin-hua-evening.com/wordpress/wp-content/uploads/2026/11/26-27%E5%AD%B8%E5%B9%B4%E6%96%B0%E8%8F%AF%E5%A4%9C%E4%B8%AD%E5%AD%B8-%E5%8F%83%E8%A8%AA%E6%88%96%E5%AD%B8%E7%BF%92%E4%BA%A4%E6%B5%81-%E6%8B%9B%E6%A8%99%E5%85%A7%E5%AE%B9%E5%8F%8A%E9%A0%88%E7%9F%A5.pdf",
+   "note": "同一招標公告（SC26-1189564、SC26-1189565、SC26-1191543）4 個外訪團之一；可選擇競投全部或部分項目（決標時分項處理）；交至青洲大馬路 355 號總務處；開標 2026-12-01 15:30；判給日期 2026-12-08，本團（M26-0005926148）判給環球國際旅遊有限公司（91.0 分）。",
+   "label": "已公佈判給結果",
+   "closed": true,
+   "id": "n0738051cab8"
+  },
+  {
+   "school": "073",
+   "method": "公開招標",
+   "category": "交流及旅行",
+   "published": "2026-11-11",
+   "basis": "招標開始",
+   "deadline": "2026-11-30T18:00",
+   "title": "「職·創」學習活動—高端款待及國際烹飪藝術交流學習團",
+   "url": "https://www.xin-hua-evening.com/wordpress/wp-content/uploads/2026/11/26-27%E5%AD%B8%E5%B9%B4%E6%96%B0%E8%8F%AF%E5%A4%9C%E4%B8%AD%E5%AD%B8-%E5%8F%83%E8%A8%AA%E6%88%96%E5%AD%B8%E7%BF%92%E4%BA%A4%E6%B5%81-%E6%8B%9B%E6%A8%99%E5%85%A7%E5%AE%B9%E5%8F%8A%E9%A0%88%E7%9F%A5.pdf",
+   "note": "同一招標公告（SC26-1189564、SC26-1189565、SC26-1191543）4 個外訪團之一；可選擇競投全部或部分項目（決標時分項處理）；交至青洲大馬路 355 號總務處；開標 2026-12-01 15:30；判給日期 2026-12-08，本團（SC26-1191543／M26-0005942122）判給喜悅國際旅遊有限公司（86.25 分）。",
+   "label": "已公佈判給結果",
+   "closed": true,
+   "id": "n07353cf193a"
+  },
+  {
+   "school": "073",
+   "method": "公開招標",
+   "category": "交流及旅行",
+   "published": "2026-11-11",
+   "basis": "招標開始",
+   "deadline": "2026-11-30T18:00",
+   "title": "「職·創」學習活動—會展視覺傳播與新媒體藝術交流學習團",
+   "url": "https://www.xin-hua-evening.com/wordpress/wp-content/uploads/2026/11/26-27%E5%AD%B8%E5%B9%B4%E6%96%B0%E8%8F%AF%E5%A4%9C%E4%B8%AD%E5%AD%B8-%E5%8F%83%E8%A8%AA%E6%88%96%E5%AD%B8%E7%BF%92%E4%BA%A4%E6%B5%81-%E6%8B%9B%E6%A8%99%E5%85%A7%E5%AE%B9%E5%8F%8A%E9%A0%88%E7%9F%A5.pdf",
+   "note": "同一招標公告（SC26-1189564、SC26-1189565、SC26-1191543）4 個外訪團之一；可選擇競投全部或部分項目（決標時分項處理）；交至青洲大馬路 355 號總務處；開標 2026-12-01 15:30；判給日期 2026-12-08，本團（SC26-1191543／M26-0005942150）判給澳門葡京旅行社有限公司（89.0 分）。",
+   "label": "已公佈判給結果",
+   "closed": true,
+   "id": "n073414039c4"
   },
   {
    "school": "012",

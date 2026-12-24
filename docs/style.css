@@ -136,3 +136,9 @@ dialog h3{font-size:16px;margin:20px 0 10px}
 
 .summary{flex-wrap:wrap}.summary label{display:flex;gap:5px;align-items:center;cursor:pointer}.summary input{accent-color:var(--blue);margin:0}#sinceLabel{color:var(--link)}.row.sr>div:last-child a{display:inline-block}.row .published small{font-size:11px}.row .muted{line-height:1.65}
 @media(max-width:720px){.summary{gap:8px;font-size:12px}.published:before{content:attr(data-prefix) ' '}.published small{display:none}.row .muted{font-size:12px}.row .published{font-size:11px}}
+
+dialog.hasdoc{width:min(920px,96vw)}
+.docframe{margin:14px 0 6px;border:1px solid var(--border);border-radius:10px;overflow:hidden;background:#fff}
+.docframe iframe{display:block;width:100%;height:min(72dvh,760px);border:0;background:#fff}
+.docframe img{display:block;max-width:100%;height:auto;margin:0 auto}
+.docnote{font-size:12px;color:var(--dim);margin:0 0 10px}
