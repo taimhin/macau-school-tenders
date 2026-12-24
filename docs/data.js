@@ -542,11 +542,16 @@ window.BOARD={
    "urls": [
     "https://www.kljc.edu.mo"
    ],
-   "state": "pending",
+   "state": "checked",
    "campuses": [
     "137",
     "172"
-   ]
+   ],
+   "sources": [
+    "https://www.kljc.edu.mo/?page_id=7094",
+    "https://www.kljc.edu.mo/"
+   ],
+   "note": "已核對校方招標文件頁及相關公告 PDF；期內 7 項招標，其中 3 項已公佈判給結果。另列 7 月截止的設備及體育招標（非本期）。"
   },
   {
    "id": "069",
@@ -1520,6 +1525,18 @@ window.BOARD={
    "id": "n002afed20c8"
   },
   {
+   "school": "068",
+   "method": "書面詢價",
+   "category": "圖書教材",
+   "published": "2026-12-14",
+   "deadline": "2027-01-11T16:30",
+   "title": "閱讀推廣圖書購置",
+   "url": "https://www.kljc.edu.mo/wp-content/uploads/2026/12/SC26-1189540-%E6%BE%B3%E9%96%80%E5%B7%A5%E8%81%AF%E8%81%B7%E6%A5%AD%E6%8A%80%E8%A1%93%E4%B8%AD%E5%AD%B8%E6%9B%B8%E9%9D%A2%E8%A9%A2%E5%83%B9%E6%96%87%E4%BB%B6.pdf",
+   "note": "SC26-1189540；公告落款 2026 年 12 月 14 日，12 月 15 日 09:00 起至 2027 年 1 月 11 日 16:30 接受報價，須競投全部項目；報價交至台山李寶椿街校舍。",
+   "file": "https://www.kljc.edu.mo/wp-content/uploads/2026/12/SC26-1189540-%E6%BE%B3%E9%96%80%E5%B7%A5%E8%81%AF%E8%81%B7%E6%A5%AD%E6%8A%80%E8%A1%93%E4%B8%AD%E5%AD%B8%E6%9B%B8%E9%9D%A2%E8%A9%A2%E5%83%B9%E6%9B%B8%E5%96%AE-1.pdf",
+   "id": "n06811081ac1"
+  },
+  {
    "school": "092",
    "method": "書面詢價",
    "category": "圖書教材",
@@ -1633,6 +1650,42 @@ window.BOARD={
    "url": "https://www.louhau.edu.mo/www/bidding/h/2026-2027%E5%AD%B8%E5%B9%B4%E5%8B%9E%E6%A0%A1%E4%B8%AD%E5%AD%B8-%E5%8F%83%E8%A8%AA%E6%88%96%E5%AD%B8%E7%BF%92%E4%BA%A4%E6%B5%81-%E6%8B%9B%E6%A8%99%E5%85%A7%E5%AE%B9%E5%8F%8A%E9%A0%88%E7%9F%A5(%E7%AC%AC2%E6%AC%A1%E6%8B%9B%E6%A8%99).pdf",
    "note": "編號 SC26-1190647；項目 M26-0005920033「職‧創」人工智能科技上海學習團（6 天，40 名學生及 2 名教師）；須競投全部項目；12/28 15:30 截標。",
    "id": "n012950ff2e9"
+  },
+  {
+   "school": "068",
+   "method": "公開招標",
+   "category": "交流及旅行",
+   "published": "2026-12-07",
+   "basis": "招標開始",
+   "deadline": "2026-12-31T16:00",
+   "title": "杭州學習團行程服務",
+   "url": "https://www.kljc.edu.mo/wp-content/uploads/2026/12/6.2.1%E6%9D%AD%E5%B7%9E%E5%AD%B8%E7%BF%92%E5%9C%98%E6%8B%9B%E6%A8%99%E6%96%87%E4%BB%B6.pdf",
+   "note": "M26-0005938528（SC26-1189529）；2027 年 3 月 8 至 12 日，涵蓋交通、住宿、導遊及保險等；招標期 12 月 7 日至 12 月 31 日 16:00；2027 年 1 月 4 日 14:00 開標。",
+   "id": "n068bda3fa90"
+  },
+  {
+   "school": "068",
+   "method": "公開招標",
+   "category": "交流及旅行",
+   "published": "2026-12-07",
+   "basis": "招標開始",
+   "deadline": "2026-12-31T16:00",
+   "title": "小學深圳團行程服務",
+   "url": "https://www.kljc.edu.mo/wp-content/uploads/2026/12/6.2.2%E3%80%90M26-0005949018%E3%80%912026-2027%E5%B0%8F%E5%AD%B8%E6%B7%B1%E5%9C%B3%E5%9C%98%E6%A8%99%E6%9B%B8%E6%96%87%E4%BB%B6.pdf",
+   "note": "M26-0005949018（SC26-1189529）；2027 年 3 月 3 至 5 日；招標期 12 月 7 日至 12 月 31 日 16:00；2027 年 1 月 4 日 14:20 開標。",
+   "id": "n0681e95c47e"
+  },
+  {
+   "school": "068",
+   "method": "公開招標",
+   "category": "交流及旅行",
+   "published": "2026-12-07",
+   "basis": "招標開始",
+   "deadline": "2026-12-31T16:00",
+   "title": "職創學習活動（深圳）行程服務",
+   "url": "https://www.kljc.edu.mo/wp-content/uploads/2026/12/2026-2027-%E5%AD%B8%E5%B9%B4-SC26-1189531%E8%81%B7%E5%89%B5%E5%AD%B8%E7%BF%92%E6%B4%BB%E5%8B%95-%E6%B7%B1%E5%9C%B3-%E6%A8%99%E6%9B%B8.pdf",
+   "note": "SC26-1189531；2027 年 5 月 11 至 14 日前往深圳市寶安職業技術學校；招標期 12 月 7 日至 12 月 31 日 16:00；2027 年 1 月 4 日 14:30 開標。",
+   "id": "n0681a954555"
   },
   {
    "school": "080",
@@ -5120,6 +5173,49 @@ window.BOARD={
    "label": "已公佈判給結果",
    "closed": true,
    "id": "n0727b633568"
+  },
+  {
+   "school": "068",
+   "method": "公開招標",
+   "category": "交流及旅行",
+   "published": "2026-09-01",
+   "basis": "招標開始",
+   "deadline": "2026-09-21T16:00",
+   "title": "高中畢業旅行行程服務",
+   "url": "https://www.kljc.edu.mo/wp-content/uploads/2026/09/2627%E5%AD%B8%E5%B9%B4SC26-1189532-%E9%AB%98%E4%B8%AD%E7%95%A2%E6%A5%AD%E6%97%85%E8%A1%8C%E6%A8%99%E6%9B%B8-%E7%AB%A0.pdf",
+   "note": "SC26-1189532；2026 年 11 月 2 至 6 日；9 月 22 日 15:00 開標；9 月 24 日判給華盛國際旅遊有限公司。",
+   "label": "已公佈判給結果",
+   "closed": true,
+   "id": "n06839184a29"
+  },
+  {
+   "school": "068",
+   "method": "公開招標",
+   "category": "交流及旅行",
+   "published": "2026-09-01",
+   "basis": "招標開始",
+   "deadline": "2026-09-24T16:00",
+   "title": "教學人員中國歷史文化學習行程（長沙）",
+   "url": "https://www.kljc.edu.mo/wp-content/uploads/2026/09/%E6%8B%9B%E6%A8%99%E6%96%87%E4%BB%B6_%E9%95%B7%E6%B2%99-%E6%95%99%E5%AD%B8%E4%BA%BA%E5%93%A1%E5%AD%B8%E7%BF%92%E5%8F%8A%E5%BC%98%E6%8F%9A%E4%B8%AD%E5%9C%8B%E6%AD%B7%E5%8F%B2%E6%96%87%E5%8C%96-1.pdf",
+   "note": "SC26-1189528；2026 年 12 月 19 至 22 日；10 月 5 日 15:00 開標；10 月 15 日判給環球國際旅遊有限公司。",
+   "label": "已公佈判給結果",
+   "closed": true,
+   "id": "n068ec0ac632"
+  },
+  {
+   "school": "068",
+   "method": "公開詢價",
+   "category": "資訊及人工智能",
+   "published": "2026-09-01",
+   "basis": "詢價開始",
+   "deadline": "2026-09-24T16:30",
+   "title": "人工智能實驗教室",
+   "url": "https://www.kljc.edu.mo/wp-content/uploads/2026/09/16.1-%E4%BA%BA%E5%B7%A5%E6%99%BA%E8%83%BD%E5%AF%A6%E9%A9%97%E6%95%99%E5%AE%A4%E5%85%AC%E9%96%8B%E6%8B%9B%E6%A8%99%E6%96%87%E4%BB%B6.pdf",
+   "note": "SC26-1189519；文件標題為公開招標，內文列明以公開詢價方式報價；9 月 1 日 09:00 至 9 月 24 日 16:30；9 月 29 日 10:30 開標；9 月 30 日判給展澳科技有限公司（小學及中學平台、課程及教具）。",
+   "file": "https://www.kljc.edu.mo/wp-content/uploads/2026/09/16.1-%E4%BA%BA%E5%B7%A5%E6%99%BA%E8%83%BD%E5%AF%A6%E9%A9%97%E6%95%99%E5%AE%A4%E5%85%AC%E9%96%8B%E6%8B%9B%E6%A8%99%E6%96%87%E4%BB%B6-%E9%99%84%E4%BB%B6%E4%B8%80.pdf",
+   "label": "已公佈判給結果",
+   "closed": true,
+   "id": "n06811a7eab5"
   },
   {
    "school": "110",
