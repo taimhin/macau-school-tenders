@@ -1,5 +1,5 @@
 window.BOARD={
- "updated": "2026-12-24 22:10",
+ "updated": "2026-12-24 22:12",
  "start": "2026-08-01",
  "end": "2026-12-24",
  "final": false,
@@ -756,7 +756,11 @@ window.BOARD={
    "urls": [
     "https://www.generations.edu.mo/"
    ],
-   "state": "pending"
+   "state": "checked",
+   "sources": [
+    "https://www.generations.edu.mo/tender/"
+   ],
+   "note": "已核對招標頁；期內 2 項公開招標，均由 2026-12-08 同一份公告列出（PTA002a、PTA003），可全部或部分競投。"
   },
   {
    "id": "201",
@@ -912,6 +916,30 @@ window.BOARD={
    "url": "https://drive.google.com/drive/folders/1MCGFco_n19QCmSvgWBTosX_Xp-a7P0D2?usp=drive_link",
    "note": "標書存於校方 Google Drive 資料夾，未能讀取，截標時間待核。",
    "id": "n0965c028261"
+  },
+  {
+   "school": "200",
+   "method": "公開招標",
+   "category": "資訊及人工智能",
+   "published": "2026-12-08",
+   "deadline": "2026-12-28T17:30",
+   "title": "人工智能實驗教室",
+   "url": "https://www.generations.edu.mo/tender/",
+   "note": "編號 PTA002a-GISPR-2627。公告同時列出 PTA003 校舍修葺；可全部或部分競投，須攜公司蓋章親臨行政辦公室交標。收件時間為 09:30–12:30、14:30–17:30；開標 2026-12-29 10:00（學校禮堂）。",
+   "file": "https://generations-edu-mo.ap-south-1.linodeobjects.com/wp-content/uploads/2026/12/c225a9d1_1796700675.pdf",
+   "id": "n200df804f0b"
+  },
+  {
+   "school": "200",
+   "method": "公開招標",
+   "category": "校舍工程",
+   "published": "2026-12-08",
+   "deadline": "2026-12-28T17:30",
+   "title": "校舍修葺工程",
+   "url": "https://www.generations.edu.mo/tender/",
+   "note": "編號 PTA003-GISPR-2627。公告同時列出 PTA002a 人工智能實驗教室；可全部或部分競投，須攜公司蓋章親臨行政辦公室交標。收件時間為 09:30–12:30、14:30–17:30；開標 2026-12-29 11:30（學校禮堂）。",
+   "file": "https://generations-edu-mo.ap-south-1.linodeobjects.com/wp-content/uploads/2026/12/ceed5558_1796718064.pdf",
+   "id": "n200421e8223"
   },
   {
    "school": "131",
