@@ -1,5 +1,5 @@
 window.BOARD={
- "updated": "2026-12-24 22:13",
+ "updated": "2026-12-24 22:14",
  "start": "2026-08-01",
  "end": "2026-12-24",
  "final": false,
@@ -388,7 +388,11 @@ window.BOARD={
    "urls": [
     "http://www.fuluen.edu.mo"
    ],
-   "state": "pending"
+   "state": "partial",
+   "sources": [
+    "https://fuluen.edu.mo/pages/408"
+   ],
+   "note": "已核對學校「招標文件」頁（資料來自校方後台 API）；期內 6 項採購：人工智能實驗教室、資訊設備、參訪或學習交流行程服務、活力校園體育設備（公開招標），閱讀推廣紙本圖書、生物室設備添置（書面詢價）。各 PDF 為掃描影像，截標時間未能讀取；發布日按校方上載檔案日期。6 月及 7 月暑期招標屬期前，不計入。"
   },
   {
    "id": "080",
@@ -1111,6 +1115,18 @@ window.BOARD={
    "id": "n012a28a9ddd"
   },
   {
+   "school": "075",
+   "method": "書面詢價",
+   "category": "圖書教材",
+   "published": "2026-11-06",
+   "title": "閱讀推廣（紙本圖書）購置（書面詢價）",
+   "url": "https://cdn.fuluen.edu.mo/wp-content/uploads/2026/11/20261106100259296.pdf",
+   "note": "書面詢價文件連「26-27 書單」擬購置書單；掃描 PDF，截標時間待核。判給結果於 2026-12-03 上載。",
+   "label": "已公佈判給結果",
+   "closed": true,
+   "id": "n0750152fe8a"
+  },
+  {
    "school": "046",
    "method": "公開招標",
    "category": "交流及旅行",
@@ -1616,6 +1632,18 @@ window.BOARD={
    "id": "n0060ac46f98"
   },
   {
+   "school": "075",
+   "method": "公開招標",
+   "category": "資訊及人工智能",
+   "published": "2026-09-30",
+   "title": "校舍興建與修葺及設備購置－資訊設備（公開招標）",
+   "url": "https://cdn.fuluen.edu.mo/wp-content/uploads/2026/09/20260930074502436.pdf",
+   "note": "公開招標文件；掃描 PDF，截標時間待核。判給結果於 2026-11-27 上載。",
+   "label": "已公佈判給結果",
+   "closed": true,
+   "id": "n0752adca957"
+  },
+  {
    "school": "168",
    "method": "書面詢價",
    "category": "交流及旅行",
@@ -1738,6 +1766,18 @@ window.BOARD={
    "label": "已公佈判給結果",
    "closed": true,
    "id": "n0121152c744"
+  },
+  {
+   "school": "075",
+   "method": "公開招標",
+   "category": "交流及旅行",
+   "published": "2026-09-19",
+   "title": "獲學校發展資助計劃資助之「參訪或學習交流活動」行程服務（公開招標）",
+   "url": "https://cdn.fuluen.edu.mo/wp-content/uploads/2026/09/20260919073208525.pdf",
+   "note": "公開招標文件；掃描 PDF，截標時間待核。判給結果於 2026-11-27 上載。",
+   "label": "已公佈判給結果",
+   "closed": true,
+   "id": "n075f115bc13"
   },
   {
    "school": "089",
@@ -1967,6 +2007,30 @@ window.BOARD={
    "id": "n088260e2092"
   },
   {
+   "school": "075",
+   "method": "公開招標",
+   "category": "資訊及人工智能",
+   "published": "2026-09-09",
+   "title": "學校發展資助計劃－人工智能實驗教室（公開招標）",
+   "url": "https://cdn.fuluen.edu.mo/wp-content/uploads/2026/09/20260909094829156.pdf",
+   "note": "公開招標文件；補充資料（附件二）於 2026-09-17 上載。掃描 PDF，截標時間待核；判給結果於 2026-12-17 上載。",
+   "label": "已公佈判給結果",
+   "closed": true,
+   "id": "n07548bb6c6e"
+  },
+  {
+   "school": "075",
+   "method": "公開招標",
+   "category": "體育用品",
+   "published": "2026-09-09",
+   "title": "學校發展資助計劃－活力校園體育設備（公開招標）",
+   "url": "https://cdn.fuluen.edu.mo/wp-content/uploads/2026/09/20260909094830166.pdf",
+   "note": "公開招標文件；掃描 PDF，截標時間待核。判給結果於 2026-12-17 上載。",
+   "label": "已公佈判給結果",
+   "closed": true,
+   "id": "n0756d0509c0"
+  },
+  {
    "school": "087",
    "method": "招標",
    "category": "交流及旅行",
@@ -2130,6 +2194,18 @@ window.BOARD={
    "label": "已公佈中標結果",
    "closed": true,
    "id": "n0878620cffa"
+  },
+  {
+   "school": "075",
+   "method": "書面詢價",
+   "category": "科普及教學設備",
+   "published": "2026-09-07",
+   "title": "校舍興建與修葺及設備購置－生物室設備添置（書面詢價）",
+   "url": "https://cdn.fuluen.edu.mo/wp-content/uploads/2026/09/20260907084003371.pdf",
+   "note": "書面詢價文件連「詢價內容」；掃描 PDF，截標時間待核。判給結果於 2026-10-26 上載。",
+   "label": "已公佈判給結果",
+   "closed": true,
+   "id": "n0750b8efb6a"
   },
   {
    "school": "087",
