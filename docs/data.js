@@ -1,5 +1,5 @@
 window.BOARD={
- "updated": "2026-12-24 22:19",
+ "updated": "2026-12-24 22:20",
  "start": "2026-08-01",
  "end": "2026-12-24",
  "final": false,
@@ -130,13 +130,17 @@ window.BOARD={
     "http://caritaskg.wixsite.com/homepage",
     "http://www.brito.edu.mo"
    ],
-   "state": "pending",
+   "state": "failed",
    "campuses": [
     "074",
     "121",
     "177",
     "189"
-   ]
+   ],
+   "sources": [
+    "https://www.brito.edu.mo/"
+   ],
+   "note": "官網 brito.edu.mo 被 Cloudflare 攔截（403）；另一連結 caritaskg.wixsite.com 未能連線，未能核對。"
   },
   {
    "id": "018",
