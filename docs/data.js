@@ -1,5 +1,5 @@
 window.BOARD={
- "updated": "2026-12-24 21:50",
+ "updated": "2026-12-24 21:51",
  "start": "2026-08-01",
  "end": "2026-12-24",
  "final": false,
@@ -187,7 +187,11 @@ window.BOARD={
    "urls": [
     "http://www.fatima.edu.mo"
    ],
-   "state": "pending"
+   "state": "checked",
+   "sources": [
+    "https://www.fatima.edu.mo/zh-Hant/notices"
+   ],
+   "note": "已核對學校通告（招標標籤）。另有「校舍修葺及設備購置公開招標（非暑期項目）」判給結果（9 月 22 日），但網上未見期內原招標公告，不計入。"
   },
   {
    "id": "046",
@@ -872,6 +876,20 @@ window.BOARD={
    "label": "已公佈判給結果",
    "closed": true,
    "id": "n0915ea4f79f"
+  },
+  {
+   "school": "044",
+   "method": "公開招標",
+   "category": "交流及旅行",
+   "published": "2026-09-16",
+   "deadline": "2026-10-10T16:30",
+   "title": "2026/2027 學年參訪或學習交流（高中畢業旅行及多條交流行程）",
+   "url": "https://www.fatima.edu.mo/zh-Hant/notices/ca8e0c66-7bf0-4da7-b1e2-87d8f7d3c527",
+   "note": "報價期至 2026-10-10 16:30，10 月 13 日 11:45 開標；按項目類別報價可分別判給。附件 1 列多條行程（高中畢業旅行、教學人員及學生學習交流團等），以澳門元報價，密封送交學校；聯絡劉素貞副校長 28266990。",
+   "file": "https://cdn.fatima.edu.mo/notices/ca8e0c66-7bf0-4da7-b1e2-87d8f7d3c527/annexes/%EF%BC%88%E6%A8%99%E6%9B%B8%EF%BC%892026-2027%E5%8F%83%E8%A8%AA%E6%88%96%E5%AD%B8%E7%BF%92%E4%BA%A4%E6%B5%81%E5%85%AC%E9%96%8B%E6%8B%9B%E6%A8%99.pdf",
+   "label": "已公佈判給結果",
+   "closed": true,
+   "id": "n04409e3c011"
   },
   {
    "school": "002",
